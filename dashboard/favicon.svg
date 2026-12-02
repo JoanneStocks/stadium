@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Stadium Intelligence Icon">
+  <rect width="64" height="64" rx="14" fill="#141923" />
+  
+  <ellipse cx="32" cy="34" rx="22" ry="15" fill="none" stroke="#b81d24" stroke-width="4.5" />
+  
+  <ellipse cx="32" cy="34" rx="13" ry="8" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.85" />
+  
+  <rect x="24" y="29" width="3.5" height="9" rx="1" fill="#ffffff" />
+  <rect x="30.25" y="25" width="3.5" height="13" rx="1" fill="#b81d24" />
+  <rect x="36.5" y="27" width="3.5" height="11" rx="1" fill="#ffffff" />
+</svg>

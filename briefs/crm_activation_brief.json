@@ -1,0 +1,61 @@
+{
+  "purpose": "CRM & Digital Manager Handoff Brief (Intelligence & Measurement Layer)",
+  "data_disclaimer": "Synthetic demonstration dataset; no live club data.",
+  "consultation_handoff": {
+    "target_cohort": "Non-Season-Card Match-by-Match Regulars in Away-Affected Upper Blocks",
+    "estimated_missed_supporters_if_season_card_only": 628,
+    "recurring_companion_groups_to_preserve": 291,
+    "blocks_losing_roof_cover_under_proposal": [
+      "NR-U1",
+      "NR-U2",
+      "NR-V1"
+    ],
+    "recommended_crm_input_action": "Include 8+ match non-season-card regulars and linked companion groups in consultation outreach; capture preferences on roof cover, standing/sightlines, and companion seating.",
+    "measurement_guardrail": "Hold out 10% control cohort where feasible to measure response & satisfaction lift."
+  },
+  "audience_hygiene_handoff": {
+    "cohort": "Single-Fixture Free/Basic Rival Buyers (e.g., 1-match Arsenal fixture pattern)",
+    "count": 289,
+    "recommended_crm_input_action": "Down-weight in home-stand relocation consultations and avoid heavy home-loyalty journeys; keep fixture-relevant or general seasonal membership comms strictly consent-gated."
+  },
+  "facility_and_matchday_handoff": {
+    "high_pressure_toilet_blocks": [
+      {
+        "block_id": "NR-U1",
+        "stand": "North River Stand",
+        "ht_womens_est_wait_mins": 22.6,
+        "portable_unit_candidate": "Gate 4 Perimeter / Adjacent Plaza"
+      },
+      {
+        "block_id": "NR-U2",
+        "stand": "North River Stand",
+        "ht_womens_est_wait_mins": 15.3,
+        "portable_unit_candidate": "Gate 4 Perimeter / Adjacent Plaza"
+      },
+      {
+        "block_id": "NR-V1",
+        "stand": "North River Stand",
+        "ht_womens_est_wait_mins": 16.8,
+        "portable_unit_candidate": "Gate 5 Fan Zone Edge"
+      },
+      {
+        "block_id": "NR-L3",
+        "stand": "North River Stand",
+        "ht_womens_est_wait_mins": 1.0,
+        "portable_unit_candidate": "Gate 4 South Approach"
+      },
+      {
+        "block_id": "NR-L4",
+        "stand": "North River Stand",
+        "ht_womens_est_wait_mins": 0.4,
+        "portable_unit_candidate": "Gate 5 Fan Zone Edge"
+      }
+    ],
+    "recommended_operations_and_crm_input": "Share half-time women's cubicle pressure & portable unit candidates (adjacent gates/fan zone) with matchday operations; use CRM opt-ins only for relevant matchday/group updates."
+  },
+  "supporter_group_referrals": {
+    "strictly_consent_gated": true,
+    "opted_in_records_exported": 1309,
+    "export_file": "briefs/supporter_group_referrals_opted_in.csv"
+  }
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stadium Supporter & Facility Intelligence — Synthetic Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="badge">Synthetic Data Prototype</span>
+        <h1>Stadium Supporter &amp; Facility Intelligence</h1>
+        <p class="subtitle">
+          Behavioural purchase discovery, half-time concourse pressure modelling, and consent-gated CRM handoff briefs
+        </p>
+      </div>
+      <div class="meta-note">
+        <strong>Portfolio Demo</strong>
+        <span>Joanne Stocks · Data &amp; AI</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="disclaimer-banner">
+      <strong>Prototype &amp; Synthetic Data Notice:</strong> This dashboard illustrates a selection of analytical considerations and decision outputs that could be included in a supporter-intelligence view—not a final design or a complete picture of everything a production dashboard would contain. Built with simulated stadium stands (<em>North River Stand</em> blocks <code>NR-U1</code>, <code>NR-U2</code>, <code>NR-V1</code>, <code>NR-L3</code>, <code>NR-L4</code> alongside West, East, and South Stands) and standardised tiers (<code>Season Card</code>, <code>Pro</code>, <code>Plus</code>, <code>Core</code>, <code>Basic</code>, <code>Junior</code>, <code>International</code>).
+    </section>
+
+    <!-- KPI Summary Row -->
+    <section class="kpi-grid" id="kpi-grid">
+      <div class="kpi-card">
+        <span class="kpi-label">Missed Regulars (Affected Blocks)</span>
+        <strong class="kpi-value" id="kpi-blind-spot">—</strong>
+        <span class="kpi-detail">8+ match buyers without Season Cards</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Companion Groups at Risk</span>
+        <strong class="kpi-value" id="kpi-companion-groups">—</strong>
+        <span class="kpi-detail">Linked matchday clusters in NR-U1/U2/V1</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Peak HT Women's Queue Wait</span>
+        <strong class="kpi-value" id="kpi-peak-wait">—</strong>
+        <span class="kpi-detail">Legacy North River upper concourse</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Single-Fixture Rival Buyers</span>
+        <strong class="kpi-value" id="kpi-rival-buyers">—</strong>
+        <span class="kpi-detail">Basic-tier 1-match opponent pattern</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Consent-Verified Group Referrals</span>
+        <strong class="kpi-value" id="kpi-consented-referrals">—</strong>
+        <span class="kpi-detail">Explicit opt-in only for CRM/community handoff</span>
+      </div>
+    </section>
+
+    <!-- Filter Controls -->
+    <section class="controls-bar">
+      <div class="control-group">
+        <label for="stand-filter">Filter by Stand</label>
+        <select id="stand-filter">
+          <option value="ALL">All Stands (4-Stand View)</option>
+          <option value="North River Stand">North River Stand (Consultation Focus)</option>
+          <option value="West Stand">West Stand (Modern Benchmark)</option>
+          <option value="East Stand">East Stand</option>
+          <option value="South Stand">South Stand</option>
+        </select>
+      </div>
+      <div class="control-group checkbox-group">
+        <label>
+          <input type="checkbox" id="affected-only-toggle" />
+          Show away-change affected blocks only
+        </label>
+      </div>
+    </section>
+
+    <!-- Block Consultation & Facility Intelligence Table -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>1. Block-Level Consultation Gap, Sightline &amp; Half-Time Facility Pressure</h2>
+        <p>Compares Season-Card-only consultation reach against behavioural match-by-match regulars, relocation shelter/sightline trade-offs, and women's half-time cubicle bottlenecks.</p>
+      </div>
+      <div class="table-wrap">
+        <table id="blocks-table">
+          <thead>
+            <tr>
+              <th>Block</th>
+              <th>Stand &amp; Tier</th>
+              <th>Season Card Avg</th>
+              <th>Missed Regulars (8+)</th>
+              <th>Companion Groups</th>
+              <th>Roof / Safe Standing</th>
+              <th>Relocation Trade-Off</th>
+              <th>Women's Cubicles (Nominal / Eff.)</th>
+              <th>Est. HT Wait</th>
+              <th>Portable Relief Candidate</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Two-Column Insights: Supporter Segments & CRM Handoff Brief -->
+    <section class="two-col">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>2. Behavioural Supporter Segmentation</h2>
+          <p>Separates committed match-by-match regulars from single-fixture Basic rival buyers and remote International accounts.</p>
+        </div>
+        <div class="table-wrap">
+          <table id="segments-table">
+            <thead>
+              <tr>
+                <th>Behavioural Segment</th>
+                <th>Tier</th>
+                <th>Supporters</th>
+                <th>Avg Matches</th>
+                <th>Consult Weight</th>
+                <th>Group Opt-Ins</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2>3. CRM &amp; Digital Manager Decision Brief</h2>
+          <p>Structured intelligence &amp; measurement outputs (leaving campaign scheduling, copy, and execution to CRM &amp; Digital Manager).</p>
+        </div>
+        <div id="brief-container" class="brief-box">
+          Loading brief...
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>Synthetic Stadium Supporter &amp; Facility Intelligence Prototype · Built with Python, SQL/CSV &amp; Static Web UI</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

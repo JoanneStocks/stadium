@@ -1,0 +1,45 @@
+# Stadium Supporter & Facility Intelligence
+
+I built this prototype to explore how a Digital & Data Lead can use behavioural ticketing data, stand/concourse metadata, and consent-first data governance to make supporter consultations, matchday operations, and CRM decision-making more accurate.
+
+> **Prototype & Synthetic Data Notice:** This repository is an illustrative prototype showing examples of the analytical considerations, data joins, and decision outputs that could inform a supporter-intelligence dashboard—not a final production design or a complete picture of everything my dashboards would include or look like in practice. All stadium stands and blocks (`NR-U1`, `NR-U2`, `NR-V1`, `NR-L3`, `NR-L4`, alongside West, East, and South Stands), membership tiers (`Season Card`, `Pro`, `Plus`, `Core`, `Basic`, `Junior`, `International`), fixtures, and supporter records are synthetic and generated deterministically for demonstration purposes, with no live or proprietary club data used.
+
+## The Business Case & Problem I Wanted to Solve
+
+When organisations plan seating changes, stand reconfigurations, or facility improvements, consultation and audience segmentation often lean heavily on static account labels—such as who holds a Season Card in a given block or what membership tier sits on a profile. That misses a lot of real-world nuance.
+
+In practice, a supporter who buys match-by-match across most of a season in a specific upper block—often alongside the same friends or family—can be just as affected by seat or stand changes as a Season Card holder, yet never appear on a season-ticket consultation list. Conversely, a free or `Basic` account used once a season for a specific high-profile fixture (such as a local resident buying solely when a visiting rival team from their childhood town comes to play)looks very different in behaviour from a committed home regular, and treating both identically can skew consultation weighting or CRM journeys.
+
+There is also an operational and supporter-experience dimension that rarely gets joined up with audience data. Older stands often come with trade-offs around roof shelter, safe standing, unobstructed sightlines (such as front rows views blocked through goal netting and lower-tier steward or camera opperator positioning). Legacy stands have limited women's toilet facilities with recurring out-of-service issues, which can create long half-time queues compared with supporter's experiences in newer stands. Joining seat/block attributes with attendance helps surface where temporary relief (such as portable facilities near a nearby gate or fan zone) could ease pressure. There is also the option for supporters who might welcome a connection to affiliated supporter communities to opt in.
+
+## How This Feeds the CRM & Digital Manager
+
+This project is deliberately scoped to the **fan intelligence, segmentation logic, measurement guardrails, and decision-handoff layer**—the inputs a **CRM & Digital Manager** needs—rather than building campaign calendars, email/push copy, or marketing automation journeys.
+
+Specifically, the pipeline produces:
+- **Consultation & relocation insight:** Highlights non-season-card regulars (`8+` matches) and recurring companion groups in affected upper blocks (`NR-U1`, `NR-U2`, `NR-V1`), alongside shelter and sightline trade-offs when proposed moves point toward uncovered lower-tier blocks (`NR-L3`, `NR-L4`).
+- **Audience hygiene signals:** Flags single-fixture `Basic` rival buyers and low-attendance remote accounts so CRM and consultation workflows can separate one-off fixture demand from regular home supporter engagement.
+- **Facility & matchday pressure estimates:** Models half-time women's toilet demand, out-of-service risk, and queue wait times under legacy capacity, whilst pairing high-pressure blocks with nearby gate or fan-zone mitigation alternatives.
+- **Handoff briefs & consent-gated referrals:** Exports structured briefs (`briefs/crm_activation_brief.json` and `briefs/crm_activation_brief.md`) with A/B holdout measurement notes for CRM/Digital teams, plus a strictly consent-gated export (`briefs/supporter_group_referrals_opted_in.csv`) limited to supporters where `consent_supporter_groups == True`.
+
+## Live Dashboard & Repository Structure
+
+The live view at [stadium.joannestocks.com](https://stadium.joannestocks.com) demonstrates one lightweight way of surfacing these outputs for stakeholders; in a production setting, layout, visual hierarchy, and KPI views would be shaped around specific team workflows, BI tooling, and user feedback.
+
+- `src/generate_data.py` — Generates synthetic 4-stand block metadata, fixtures, supporter profiles/consents, and match-by-match ticket transactions.
+- `src/intelligence.py` — Computes supporter segments, consultation weights, block-level consultation gaps, relocation shelter flags, and half-time women's cubicle queue estimates.
+- `src/handoff.py` — Builds the CRM & Digital Manager handoff brief and consent-verified supporter-group referral file.
+- `dashboard/` — Static web dashboard (`index.html`, `styles.css`, `app.js`) reading pre-generated JSON outputs from `dashboard/data/`.
+
+## Running It Locally
+
+```bash
+pip install -r requirements.txt
+python src/generate_data.py
+python src/intelligence.py
+python src/handoff.py
+python -m http.server 8000 --directory dashboard
+
+## Repository Hygiene
+
+This repository includes a `.gitignore` to keep local environments, caches, and OS clutter out of version control, and an `MIT` `LICENSE` file for open reference and reuse of the synthetic prototype code.

@@ -1,0 +1,19 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE & OS clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local database / scratch files
+*.duckdb
+*.sqlite
+*.log

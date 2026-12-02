@@ -1,0 +1,13 @@
+fixture_id,opponent,is_high_demand_rival
+FX-01,Leeds United,False
+FX-02,Brighton,False
+FX-03,Wolves,False
+FX-04,Arsenal,True
+FX-05,Bournemouth,False
+FX-06,Fulham,False
+FX-07,Crystal Palace,False
+FX-08,Newcastle,True
+FX-09,Brentford,False
+FX-10,West Ham,False
+FX-11,Aston Villa,True
+FX-12,Everton,False
