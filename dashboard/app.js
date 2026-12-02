@@ -1,9 +1,9 @@
 async function loadDashboard() {
     try {
       const [blocksRes, segmentsRes, briefRes] = await Promise.all([
-        fetch("data/block_intelligence.json"),
-        fetch("data/segment_summary.json"),
-        fetch("data/crm_activation_brief.json"),
+        fetch("web-data/block_intelligence.json"),
+        fetch("web-data/segment_summary.json"),
+        fetch("web-data/crm_activation_brief.json"),
       ]);
   
       const blocks = await blocksRes.json();
