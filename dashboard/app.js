@@ -124,6 +124,11 @@ async function loadDashboard() {
     const h = brief.audience_hygiene_handoff;
     const f = brief.facility_and_matchday_handoff;
     const r = brief.supporter_group_referrals;
+    const [blocksRes, segmentsRes, briefRes] = await Promise.all([
+        fetch("web-data/block_intelligence.json"),
+        fetch("web-data/segment_summary.json"),
+        fetch("web-data/crm_activation_brief.json"),
+      ]);
   
     container.innerHTML = `
       <div class="brief-item">

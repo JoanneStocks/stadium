@@ -8,7 +8,7 @@ import pandas as pd
 def generate_crm_and_group_handoffs(
     data_dir: str = "data",
     briefs_dir: str = "briefs",
-    dashboard_data_dir: str = "dashboard/data",
+    dashboard_data_dir: str = "dashboard/web-data",
 ) -> dict[str, object]:
     in_path = Path(data_dir)
     out_path = Path(briefs_dir)

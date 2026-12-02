@@ -8,7 +8,7 @@ import pandas as pd
 
 def run_intelligence(
     data_dir: str = "data",
-    dashboard_data_dir: str = "dashboard/data",
+    dashboard_data_dir: str = "dashboard/web-data",
     half_time_window_mins: float = 15.0,
     half_time_toilet_visit_rate: float = 0.32,
     avg_service_time_secs: float = 55.0,
