@@ -276,3 +276,6 @@ if __name__ == "__main__":
         "portable_unit_candidate",
     ]
     print(outputs["block_intelligence"][cols].to_string(index=False))
+
+    if __name__ == "__main__":
+        run_intelligence()

@@ -64,11 +64,11 @@ function renderKPIs(blocks, brief) {
     brief.crm_inputs?.supporter_group_referral_list?.opted_in_supporters_count ??
     0;
 
-  document.getElementById("kpi-missed-regulars").textContent = missedRegulars;
+  document.getElementById("kpi-blind-spot").textContent = missedRegulars;
   document.getElementById("kpi-companion-groups").textContent = companionGroups;
-  document.getElementById("kpi-womens-wait").textContent = `${peakWait.toFixed(1)} mins`;
+  document.getElementById("kpi-peak-wait").textContent = `${peakWait.toFixed(1)} mins`;
   document.getElementById("kpi-rival-buyers").textContent = rivalCount;
-  document.getElementById("kpi-group-optins").textContent = groupOptIns;
+  document.getElementById("kpi-consented-referrals").textContent = groupOptIns;
 }
 
 function renderBlocksTable(blocks) {

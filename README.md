@@ -31,6 +31,18 @@ The live view at [stadium.joannestocks.com](https://stadium.joannestocks.com) de
 - `src/handoff.py` — Builds the CRM & Digital Manager handoff brief and consent-verified supporter-group referral file.
 - `dashboard/` — Static web dashboard (`index.html`, `styles.css`, `app.js`) reading pre-generated JSON outputs from `dashboard/data/`.
 
+## Dashboard KPI & Metrics Reference
+
+Each top-level KPI card in `dashboard/index.html` maps to a matching DOM element ID in `dashboard/app.js` and a pre-generated JSON field in `dashboard/web-data/`:
+
+| DOM Element ID | Dashboard Card Title | Source File & Field | Definition |
+|---|---|---|---|
+| `kpi-overlooked-regulars` | Overlooked Regulars (Affected Blocks) | `block_intelligence.json` (`non_sc_regulars_8plus`) | Supporters attending 8+ home matches without a Season Card in blocks affected by away-allocation changes |
+| `kpi-companion-groups` | Companion Groups at Risk | `block_intelligence.json` (`companion_groups_count`) | Linked multi-seat matchday clusters in affected upper blocks (`NR-U1`, `NR-U2`, `NR-V1`) |
+| `kpi-peak-wait` | Peak HT Women's Queue Wait | `block_intelligence.json` (`est_ht_womens_queue_wait_mins`) | Maximum estimated half-time women's concourse queue wait (minutes) across stadium blocks |
+| `kpi-rival-buyers` | Single-Fixture Rival Buyers | `crm_activation_brief.json` (`crm_inputs.audience_hygiene_and_bot_flagging.count`) | Basic-tier accounts showing a single-fixture opponent-purchase pattern |
+| `kpi-consented-referrals` | Consent-Verified Group Referrals | `crm_activation_brief.json` (`crm_inputs.supporter_group_referral_list.opted_in_supporters_count`) | Supporters with explicit opt-in consent (`consent_supporter_groups == True`) for CRM/community handoff |
+
 ## Running It Locally
 
 ```bash
@@ -39,6 +51,7 @@ python src/generate_data.py
 python src/intelligence.py
 python src/handoff.py
 python -m http.server 8000 --directory dashboard
+```
 
 ## Repository Hygiene
 
