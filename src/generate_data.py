@@ -368,6 +368,61 @@ def generate_synthetic_data(
                 else rng.choice(all_block_ids)
             )
             row_num = int(rng.integers(1, 28))
+            tier = sup["membership_tier"]
+            is_nr_high_demand = blk_used in ("NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4")
+            if tier == "season_card":
+                purchase_window = "Season Card Allocation"
+            elif tier == "pro":
+                if is_nr_high_demand:
+                    purchase_window = str(rng.choice(["Ticket Exchange / General Resale", "Pro Window"], p=[0.62, 0.38]))
+                else:
+                    purchase_window = str(rng.choice(["Pro Window", "Ticket Exchange / General Resale"], p=[0.84, 0.16]))
+            elif tier == "plus":
+                if is_nr_high_demand:
+                    purchase_window = str(rng.choice(["Ticket Exchange / General Resale", "Plus Window"], p=[0.74, 0.26]))
+                else:
+                    purchase_window = str(rng.choice(["Plus Window", "Ticket Exchange / General Resale"], p=[0.76, 0.24]))
+            elif tier == "core":
+                purchase_window = str(rng.choice(["Core Window", "Ticket Exchange / General Resale"], p=[0.64, 0.36]))
+            else:
+                purchase_window = "Ticket Exchange / General Resale"
+
+            tier = sup["membership_tier"]
+            is_nr_high_demand = blk_used in ("NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4")
+            if tier == "season_card":
+                purchase_window = "Season Card Allocation"
+            elif tier == "pro":
+                if is_nr_high_demand:
+                    purchase_window = str(rng.choice(["Ticket Exchange / General Resale", "Pro Window"], p=_p([0.62, 0.38])))
+                else:
+                    purchase_window = str(rng.choice(["Pro Window", "Ticket Exchange / General Resale"], p=_p([0.84, 0.16])))
+            elif tier == "plus":
+                if is_nr_high_demand:
+                    purchase_window = str(rng.choice(["Ticket Exchange / General Resale", "Plus Window"], p=_p([0.74, 0.26])))
+                else:
+                    purchase_window = str(rng.choice(["Plus Window", "Ticket Exchange / General Resale"], p=_p([0.76, 0.24])))
+            elif tier == "core":
+                purchase_window = str(rng.choice(["Core Window", "Ticket Exchange / General Resale"], p=_p([0.64, 0.36])))
+            else:
+                purchase_window = "Ticket Exchange / General Resale"
+            tier = sup["membership_tier"]
+            is_nr_high_demand = blk_used in ("NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4")
+            if tier == "season_card":
+                purchase_window = "Season Card Allocation"
+            elif tier == "pro":
+                if is_nr_high_demand:
+                    purchase_window = str(rng.choice(["Ticket Exchange / General Resale", "Pro Window"], p=_p([0.62, 0.38])))
+                else:
+                    purchase_window = str(rng.choice(["Pro Window", "Ticket Exchange / General Resale"], p=_p([0.84, 0.16])))
+            elif tier == "plus":
+                if is_nr_high_demand:
+                    purchase_window = str(rng.choice(["Ticket Exchange / General Resale", "Plus Window"], p=_p([0.74, 0.26])))
+                else:
+                    purchase_window = str(rng.choice(["Plus Window", "Ticket Exchange / General Resale"], p=_p([0.76, 0.24])))
+            elif tier == "core":
+                purchase_window = str(rng.choice(["Core Window", "Ticket Exchange / General Resale"], p=_p([0.64, 0.36])))
+            else:
+                purchase_window = "Ticket Exchange / General Resale"
             tx_rows.append(
                 {
                     "ticket_id": f"TIX-{tx_counter:06d}",
@@ -379,6 +434,9 @@ def generate_synthetic_data(
                     "is_front_row": row_num <= 2,
                     "companion_group_id": comp_grp,
                     "is_season_card_seat": arch == "season_holder",
+                    "purchase_window": purchase_window,
+                    "purchase_window": purchase_window,
+                    "purchase_window": purchase_window,
                 }
             )
             tx_counter += 1

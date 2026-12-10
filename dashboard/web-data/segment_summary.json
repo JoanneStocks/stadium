@@ -2,79 +2,79 @@
   {
     "supporter_segment": "home_supporter",
     "membership_tier": "basic",
-    "supporters": 255,
-    "avg_matches": 3.05,
-    "opt_in_group_referrals": 77
+    "supporters": 250,
+    "avg_matches": 3.04,
+    "opt_in_group_referrals": 64
   },
   {
     "supporter_segment": "home_supporter",
     "membership_tier": "core",
     "supporters": 689,
-    "avg_matches": 2.45,
+    "avg_matches": 2.53,
     "opt_in_group_referrals": 196
   },
   {
     "supporter_segment": "home_supporter",
     "membership_tier": "junior",
     "supporters": 308,
-    "avg_matches": 4.09,
+    "avg_matches": 4.02,
     "opt_in_group_referrals": 85
   },
   {
     "supporter_segment": "home_supporter",
     "membership_tier": "plus",
     "supporters": 405,
-    "avg_matches": 2.56,
+    "avg_matches": 2.48,
     "opt_in_group_referrals": 107
   },
   {
     "supporter_segment": "home_supporter",
     "membership_tier": "pro",
     "supporters": 296,
-    "avg_matches": 2.57,
+    "avg_matches": 2.62,
     "opt_in_group_referrals": 96
   },
   {
     "supporter_segment": "international",
     "membership_tier": "international",
     "supporters": 226,
-    "avg_matches": 0.15,
+    "avg_matches": 0.11,
     "opt_in_group_referrals": 74
   },
   {
     "supporter_segment": "non_season_card_regular",
     "membership_tier": "basic",
     "supporters": 68,
-    "avg_matches": 9.9,
+    "avg_matches": 10.01,
     "opt_in_group_referrals": 18
   },
   {
     "supporter_segment": "non_season_card_regular",
     "membership_tier": "core",
     "supporters": 182,
-    "avg_matches": 9.96,
+    "avg_matches": 9.98,
     "opt_in_group_referrals": 59
   },
   {
     "supporter_segment": "non_season_card_regular",
     "membership_tier": "plus",
     "supporters": 319,
-    "avg_matches": 10.1,
+    "avg_matches": 10.02,
     "opt_in_group_referrals": 103
   },
   {
     "supporter_segment": "non_season_card_regular",
     "membership_tier": "pro",
     "supporters": 244,
-    "avg_matches": 10.09,
+    "avg_matches": 9.96,
     "opt_in_group_referrals": 71
   },
   {
     "supporter_segment": "recurring_single_fixture",
     "membership_tier": "basic",
-    "supporters": 290,
+    "supporters": 294,
     "avg_matches": 1.0,
-    "opt_in_group_referrals": 88
+    "opt_in_group_referrals": 93
   },
   {
     "supporter_segment": "season_card_holder",
@@ -86,8 +86,8 @@
   {
     "supporter_segment": "single_or_rare_buyer",
     "membership_tier": "basic",
-    "supporters": 117,
+    "supporters": 118,
     "avg_matches": 1.0,
-    "opt_in_group_referrals": 25
+    "opt_in_group_referrals": 33
   }
 ]

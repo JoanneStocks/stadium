@@ -29,7 +29,6 @@
       <strong>Prototype &amp; Synthetic Data Notice:</strong> This dashboard illustrates a selection of analytical considerations and decision outputs that could be included in a supporter-intelligence view—not a final design or a complete picture of everything a production dashboard would contain. Built with simulated stadium stands (<em>North River Stand</em> blocks <code>NR-U1</code>, <code>NR-U2</code>, <code>NR-V1</code>, <code>NR-L3</code>, <code>NR-L4</code> alongside West, East, and South Stands) and standardised tiers (<code>Season Card</code>, <code>Pro</code>, <code>Plus</code>, <code>Core</code>, <code>Basic</code>, <code>Junior</code>, <code>International</code>).
     </section>
 
-    <!-- KPI Summary Row -->
     <section class="kpi-grid" id="kpi-grid">
       <div class="kpi-card">
         <span class="kpi-label">Overlooked Regulars (Affected Blocks)</span>
@@ -58,7 +57,6 @@
       </div>
     </section>
 
-    <!-- Filter Controls -->
     <section class="controls-bar">
       <div class="control-group">
         <label for="stand-filter">Filter by Stand</label>
@@ -83,35 +81,51 @@
       </div>
     </section>
 
-    <!-- Block Consultation & Facility Intelligence Table -->
-    <section class="panel">
-      <div class="panel-header">
-        <h2>1. Block-Level Consultation Gap, Sightline &amp; Half-Time Facility Pressure</h2>
-        <p>Compares Season-Card-only consultation reach against behavioural match-by-match regulars, relocation shelter/sightline trade-offs, and women's half-time cubicle bottlenecks.</p>
+    <section class="wide-split">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>1. Block-Level Consultation Gap, Sightline &amp; Half-Time Facility Pressure</h2>
+          <p>Compares Season-Card-only consultation reach against behavioural match-by-match regulars, relocation trade-offs, and women's half-time cubicle bottlenecks.</p>
+        </div>
+        <div class="table-wrap">
+          <table id="blocks-table">
+            <thead>
+              <tr>
+                <th>Block</th>
+                <th>Stand &amp; Tier</th>
+                <th>Season Card Avg</th>
+                <th>Missed Regulars (8+)</th>
+                <th>Companion Groups</th>
+                <th>Roof / Safe Standing</th>
+                <th>Relocation Trade-Off</th>
+                <th>Women's Cubicles (Total / Working)</th>
+                <th>Est. HT Wait</th>
+                <th>Portaloos</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
       </div>
-      <div class="table-wrap">
-        <table id="blocks-table">
-          <thead>
-            <tr>
-              <th>Block</th>
-              <th>Stand &amp; Tier</th>
-              <th>Season Card Avg</th>
-              <th>Missed Regulars (8+)</th>
-              <th>Companion Groups</th>
-              <th>Roof / Safe Standing</th>
-              <th>Relocation Trade-Off</th>
-              <th>Women's Cubicles (Total / Working)</th>
-              <th>Est. HT Wait</th>
-              <th>Portaloos</th>
-            </tr>
-          </thead>
-          <tbody></tbody>
-        </table>
+
+      <div class="panel" id="stand-visual-panel">
+        <div class="panel-header">
+          <h2>Interactive Stand &amp; Block Visual</h2>
+          <p>Toggle metrics or click a stand bar to cross-filter the dashboard.</p>
+        </div>
+        <div class="chart-controls">
+          <button type="button" class="chart-pill active" data-stand-metric="capacity">Seat Capacity</button>
+          <button type="button" class="chart-pill" data-stand-metric="wait">Avg HT Wait (mins)</button>
+          <button type="button" class="chart-pill" data-stand-metric="regulars">Missed Regulars (8+)</button>
+        </div>
+        <div id="stand-bar-chart"></div>
+        <div id="stand-chart-readout" class="chart-readout">
+          Hover over a bar for stand details, or click a stand to filter the table and KPIs.
+        </div>
       </div>
     </section>
 
-    <!-- Two-Column Insights: Supporter Segments & CRM Handoff Brief -->
-    <section class="two-col">
+    <section class="wide-split">
       <div class="panel">
         <div class="panel-header">
           <h2>2. Behavioural Supporter Segmentation</h2>
@@ -133,13 +147,63 @@
         </div>
       </div>
 
+      <div class="panel" id="segment-visual-panel">
+        <div class="panel-header">
+          <h2>Interactive Supporter Mix Visual</h2>
+          <p>Compare supporter volume, fan-group opt-ins, and average attendance by segment.</p>
+        </div>
+        <div class="chart-controls">
+          <button type="button" class="chart-pill seg-pill active" data-seg-metric="supporters">Supporters</button>
+          <button type="button" class="chart-pill seg-pill" data-seg-metric="opt_ins">Fan Group Opt-Ins</button>
+          <button type="button" class="chart-pill seg-pill" data-seg-metric="avg_matches">Avg Matches</button>
+        </div>
+        <div id="segment-bar-chart"></div>
+        <div id="segment-chart-readout" class="chart-readout">
+          Hover over a segment bar to inspect supporter count, attendance frequency, and opt-ins.
+        </div>
+      </div>
+    </section>
+
+    <section class="wide-split">
       <div class="panel">
         <div class="panel-header">
           <h2>3. CRM &amp; Digital Manager Decision Brief</h2>
           <p>Supporter and matchday facility summary for CRM and matchday planning.</p>
         </div>
-        <div id="brief-container" class="brief-box">
+        <div id="brief-panel" class="brief-box">
           Loading brief...
+        </div>
+      </div>
+
+      <div class="panel" id="supporter-lookup-panel">
+        <div class="panel-header">
+          <h2>4. Single Supporter Journey &amp; Sales Window Lookup</h2>
+          <p>Inspect an individual supporter&apos;s season attendance, seating locations, and whether Pro/Plus members secured priority windows or relied on Ticket Exchange / General Resale.</p>
+        </div>
+        <div class="controls-bar" style="margin-bottom: 0.85rem;">
+          <div class="control-group" style="width: 100%;">
+            <label for="supporter-select">Select Supporter ID</label>
+            <select id="supporter-select">
+              <option value="">Loading supporter profiles...</option>
+            </select>
+          </div>
+        </div>
+        <div id="supporter-summary-badges" style="margin-bottom: 0.85rem;">
+          <span class="kpi-detail">Choose a supporter to view their match-by-match purchase window breakdown.</span>
+        </div>
+        <div class="table-wrap">
+          <table id="supporter-matches-table">
+            <thead>
+              <tr>
+                <th>Fixture</th>
+                <th>Opponent</th>
+                <th>Stand &amp; Block</th>
+                <th>Row</th>
+                <th>Sales Window Purchased</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
         </div>
       </div>
     </section>

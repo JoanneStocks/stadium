@@ -26,8 +26,12 @@ async function loadDashboard() {
 
     renderKPIs(blocksData, briefData);
     renderBlocksTable(blocksData);
+  renderStandChart(blocksData);
+  renderSegmentChart(segmentsData);
     renderSegmentsTable(segmentsData);
     renderBrief(briefData);
+  renderStandChart(blocksData);
+  renderSegmentChart(segmentsData);
   } catch (err) {
     console.error("Dashboard load error:", err);
     const panel =
@@ -279,6 +283,8 @@ function renderBrief(brief) {
 function handleFilterChange() {
   renderKPIs(blocksData, briefData);
   renderBlocksTable(blocksData);
+  renderStandChart(blocksData);
+  renderSegmentChart(segmentsData);
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -291,4 +297,194 @@ document.addEventListener("DOMContentLoaded", () => {
   affectedEl?.addEventListener("change", handleFilterChange);
 
   loadDashboard();
+});
+
+
+let activeStandMetric = "capacity";
+let activeSegMetric = "supporters";
+
+function renderStandChart(blocks) {
+  const container = document.getElementById("stand-bar-chart");
+  const readout = document.getElementById("stand-chart-readout");
+  if (!container) return;
+
+  const selectedStand = document.getElementById("stand-filter")?.value ?? "ALL";
+  const standMap = new Map();
+
+  for (const b of blocks ?? []) {
+    const stand = b.stand ?? "Unknown";
+    if (!standMap.has(stand)) {
+      standMap.set(stand, {
+        stand,
+        capacity: 0,
+        regulars: 0,
+        waits: [],
+        blocks: 0,
+      });
+    }
+    const item = standMap.get(stand);
+    item.capacity += Number(b.capacity ?? 0);
+    item.regulars += Number(b.non_sc_regulars_8plus ?? b.missed_regulars_8plus ?? 0);
+    if (typeof b.ht_womens_est_wait_mins === "number") {
+      item.waits.push(b.ht_womens_est_wait_mins);
+    }
+    item.blocks += 1;
+  }
+
+  const rows = Array.from(standMap.values()).map((r) => ({
+    ...r,
+    avgWait: r.waits.length ? Number((r.waits.reduce((a, b) => a + b, 0) / r.waits.length).toFixed(1)) : 0,
+  }));
+
+  if (!rows.length) {
+    container.innerHTML = `<p class="muted">No stand rows available.</p>`;
+    return;
+  }
+
+  const getValue = (r) =>
+    activeStandMetric === "wait" ? r.avgWait : activeStandMetric === "regulars" ? r.regulars : r.capacity;
+
+  const maxVal = Math.max(...rows.map(getValue), 1);
+
+  container.innerHTML = rows
+    .map((r) => {
+      const val = getValue(r);
+      const pct = Math.max(4, Math.round((val / maxVal) * 100));
+      const valLabel =
+        activeStandMetric === "wait"
+          ? `${r.avgWait.toFixed(1)} mins`
+          : activeStandMetric === "regulars"
+          ? `${r.regulars.toLocaleString()} regulars`
+          : `${r.capacity.toLocaleString()} seats`;
+      const isHighWait = activeStandMetric === "wait" && r.avgWait >= 4.2;
+      const fillColor = isHighWait ? "#b81d24" : "#1f4e3d";
+      const selectedClass = selectedStand !== "ALL" && selectedStand === r.stand ? "is-selected" : "";
+
+      return `
+        <div class="bar-item ${selectedClass}"
+             data-stand="${r.stand}"
+             data-info="${r.stand}: ${r.capacity.toLocaleString()} seats · Avg HT wait ${r.avgWait.toFixed(1)}m · ${r.regulars.toLocaleString()} missed regulars (8+)"
+             style="cursor:pointer;">
+          <div class="bar-header">
+            <strong>${r.stand}</strong>
+            <span>${valLabel}</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:${pct}%; background:${fillColor};"></div>
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+
+  container.querySelectorAll(".bar-item").forEach((el) => {
+    el.addEventListener("mouseenter", () => {
+      if (readout) readout.textContent = el.dataset.info ?? "";
+    });
+    el.addEventListener("click", () => {
+      const standSelect = document.getElementById("stand-filter");
+      if (!standSelect) return;
+      const clicked = el.dataset.stand;
+      standSelect.value = standSelect.value === clicked ? "ALL" : clicked;
+      handleFilterChange();
+    });
+  });
+}
+
+function renderSegmentChart(segments) {
+  const container = document.getElementById("segment-bar-chart");
+  const readout = document.getElementById("segment-chart-readout");
+  if (!container) return;
+
+  const segMap = new Map();
+  for (const s of segments ?? []) {
+    const key = s.supporter_segment ?? "unknown";
+    if (!segMap.has(key)) {
+      segMap.set(key, {
+        segment: key,
+        supporters: 0,
+        optIns: 0,
+        weightedMatches: 0,
+      });
+    }
+    const g = segMap.get(key);
+    const cnt = Number(s.supporters ?? 0);
+    g.supporters += cnt;
+    g.optIns += Number(s.opt_in_group_referrals ?? 0);
+    g.weightedMatches += cnt * Number(s.avg_matches ?? 0);
+  }
+
+  const rows = Array.from(segMap.values())
+    .map((g) => ({
+      ...g,
+      avgMatches: g.supporters > 0 ? Number((g.weightedMatches / g.supporters).toFixed(1)) : 0,
+    }))
+    .sort((a, b) => {
+      if (activeSegMetric === "opt_ins") return b.optIns - a.optIns;
+      if (activeSegMetric === "avg_matches") return b.avgMatches - a.avgMatches;
+      return b.supporters - a.supporters;
+    });
+
+  if (!rows.length) {
+    container.innerHTML = `<p class="muted">No segment data available.</p>`;
+    return;
+  }
+
+  const getVal = (r) =>
+    activeSegMetric === "opt_ins" ? r.optIns : activeSegMetric === "avg_matches" ? r.avgMatches : r.supporters;
+
+  const maxVal = Math.max(...rows.map(getVal), 1);
+
+  container.innerHTML = rows
+    .map((r) => {
+      const val = getVal(r);
+      const pct = Math.max(4, Math.round((val / maxVal) * 100));
+      const label = r.segment.replaceAll("_", " ");
+      const valText =
+        activeSegMetric === "opt_ins"
+          ? `${r.optIns.toLocaleString()} opt-ins`
+          : activeSegMetric === "avg_matches"
+          ? `${r.avgMatches.toFixed(1)} matches`
+          : `${r.supporters.toLocaleString()} supporters`;
+
+      return `
+        <div class="bar-item"
+             data-info="${label}: ${r.supporters.toLocaleString()} supporters · ${r.avgMatches.toFixed(1)} avg matches · ${r.optIns.toLocaleString()} fan-group opt-ins">
+          <div class="bar-header">
+            <strong>${label}</strong>
+            <span>${valText}</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:${pct}%; background:${activeSegMetric === "opt_ins" ? "#1d4ed8" : "#1f4e3d"};"></div>
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+
+  container.querySelectorAll(".bar-item").forEach((el) => {
+    el.addEventListener("mouseenter", () => {
+      if (readout) readout.textContent = el.dataset.info ?? "";
+    });
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("[data-stand-metric]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-stand-metric]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeStandMetric = btn.dataset.standMetric;
+      renderStandChart(blocksData);
+    });
+  });
+
+  document.querySelectorAll(".seg-pill[data-seg-metric]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".seg-pill[data-seg-metric]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeSegMetric = btn.dataset.segMetric;
+      renderSegmentChart(segmentsData);
+    });
+  });
 });

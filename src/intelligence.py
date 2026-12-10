@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import json
 import math
+
 from pathlib import Path
+
 import pandas as pd
 import numpy as np
 
@@ -214,6 +216,26 @@ def run_intelligence(
         (block_df["ht_womens_est_wait_mins"] >= 4.2)
     )
 
+    # Pro/Plus priority-window vs Ticket Exchange / General Resale reliance per block
+    tx_with_tier = tx.merge(supporters[["supporter_id", "membership_tier"]], on="supporter_id", how="left")
+    pp_tx = tx_with_tier[tx_with_tier["membership_tier"].isin(["pro", "plus"])].copy()
+    pp_tx["is_resale"] = pp_tx["purchase_window"] == "Ticket Exchange / General Resale"
+    pp_by_block = (
+        pp_tx.groupby("block_id", as_index=False)
+        .agg(
+            pro_plus_tickets=("ticket_id", "count"),
+            pro_plus_resale_tickets=("is_resale", "sum"),
+        )
+    )
+    block_df = block_df.merge(pp_by_block, on="block_id", how="left")
+    block_df["pro_plus_tickets"] = block_df["pro_plus_tickets"].fillna(0).astype(int)
+    block_df["pro_plus_resale_tickets"] = block_df["pro_plus_resale_tickets"].fillna(0).astype(int)
+    block_df["pro_plus_resale_pct"] = np.where(
+        block_df["pro_plus_tickets"] > 0,
+        ((block_df["pro_plus_resale_tickets"] / block_df["pro_plus_tickets"]) * 100.0).round(0),
+        0.0,
+    ).astype(int)
+
     # Relocation friction flag for affected upper-tier blocks moving to uncovered lower tier
     reloc_lookup = blocks.set_index("block_id")["roof_covered"].to_dict()
     block_df["relocation_loses_roof_cover"] = block_df["proposed_relocation_block"].apply(
@@ -243,6 +265,76 @@ def run_intelligence(
         dash_path / "segment_summary.json",
         _records_from_dataframe(segment_summary),
     )
+
+    # Export representative supporter profiles for Single Supporter Journey & Purchase Window Lookup
+    date_candidates = [c for c in ("fixture_date", "match_date", "date", "kickoff_date", "round", "week") if c in fixtures.columns]
+    fx_date_col = date_candidates[0] if date_candidates else None
+    fx_keep = ["fixture_id"] + ([fx_date_col] if fx_date_col else [])
+    tx_enriched = (
+        tx.merge(fixtures[fx_keep], on="fixture_id", how="left")
+        .merge(blocks[["block_id", "stand"]], on="block_id", how="left")
+    )
+    if fx_date_col:
+        tx_enriched["match_date"] = tx_enriched[fx_date_col].astype(str)
+    else:
+        tx_enriched["match_date"] = "" 
+    tx_enriched = tx_enriched.sort_values(["supporter_id", "match_date", "fixture_id"])
+
+    # Pick high-signal supporters: Pro/Plus members forced onto Ticket Exchange in North River, plus other tiers
+    pro_nr = sup_df[
+        (sup_df["membership_tier"] == "pro")
+        & (sup_df["preferred_block_id"].str.startswith("NR-"))
+        & (sup_df["matches_attended"] >= 6)
+    ].head(15)
+    plus_nr = sup_df[
+        (sup_df["membership_tier"] == "plus")
+        & (sup_df["preferred_block_id"].str.startswith("NR-"))
+        & (sup_df["matches_attended"] >= 6)
+    ].head(12)
+    core_reg = sup_df[
+        (sup_df["membership_tier"] == "core")
+        & (sup_df["matches_attended"] >= 8)
+    ].head(10)
+    sc_holders = sup_df[sup_df["membership_tier"] == "season_card"].head(8)
+    other_tiers = sup_df[sup_df["membership_tier"].isin(["basic", "junior", "international"])].head(10)
+
+    sample_sups = pd.concat([pro_nr, plus_nr, core_reg, sc_holders, other_tiers]).drop_duplicates("supporter_id")
+    tx_grouped = {sid: grp for sid, grp in tx_enriched[tx_enriched["supporter_id"].isin(sample_sups["supporter_id"])].groupby("supporter_id")}
+
+    profiles_payload = []
+    for _, srow in sample_sups.iterrows():
+        sid = srow["supporter_id"]
+        stx = tx_grouped.get(sid, pd.DataFrame())
+        matches_list = []
+        resale_count = 0
+        for _, mrow in stx.iterrows():
+            pw = str(mrow["purchase_window"])
+            if pw == "Ticket Exchange / General Resale":
+                resale_count += 1
+            matches_list.append(
+                {
+                    "fixture_id": mrow["fixture_id"],
+                    "match_date": str(mrow["match_date"]),
+                    "opponent": mrow["opponent"],
+                    "stand": mrow["stand"],
+                    "block_id": mrow["block_id"],
+                    "row_number": int(mrow["row_number"]),
+                    "purchase_window": pw,
+                }
+            )
+        profiles_payload.append(
+            {
+                "supporter_id": sid,
+                "membership_tier": srow["membership_tier"],
+                "supporter_segment": srow["supporter_segment"],
+                "preferred_block_id": srow["preferred_block_id"],
+                "matches_attended": len(matches_list),
+                "resale_purchases": resale_count,
+                "matches": matches_list,
+            }
+        )
+
+    _write_json(dash_path / "supporter_profiles.json", profiles_payload)
 
     return {
         "block_intelligence": block_df,
