@@ -15,7 +15,9 @@ async function loadDashboard() {
     ]);
 
     if (!blocksRes.ok || !segmentsRes.ok || !briefRes.ok) {
-      throw new Error("Dashboard JSON files not found.");
+      throw new Error(
+        `JSON fetch failed (blocks=${blocksRes.status}, segments=${segmentsRes.status}, brief=${briefRes.status})`
+      );
     }
 
     blocksData = await blocksRes.json();
@@ -27,29 +29,37 @@ async function loadDashboard() {
     renderSegmentsTable(segmentsData);
     renderBrief(briefData);
   } catch (err) {
-    document.getElementById("brief-panel").innerHTML = `
-      <p class="muted">Unable to load JSON files. Run <code>python src/generate_data.py</code>,
-      <code>python src/intelligence.py</code>, and <code>python src/handoff.py</code> first,
-      then serve via a local web server or Hostinger.</p>
-    `;
+    console.error("Dashboard load error:", err);
+    const panel =
+      document.getElementById("brief-panel") ||
+      document.getElementById("decision-brief") ||
+      document.querySelector(".brief-panel");
+
+    if (panel) {
+      panel.innerHTML = `
+        <p class="muted">Unable to load JSON files (${err.message}). Run <code>python src/generate_data.py</code>,
+        <code>python src/intelligence.py</code>, and <code>python src/handoff.py</code> first.</p>
+      `;
+    }
   }
 }
 
 function renderKPIs(blocks, brief) {
   const affectedBlocks = blocks.filter((b) => b.affected_by_away_change);
   const missedRegulars = affectedBlocks.reduce(
-    (sum, b) => sum + b.non_sc_regulars_8plus,
+    (sum, b) => sum + (b.hidden_regular_supporters ?? 0),
     0
   );
   const companionGroups = affectedBlocks.reduce(
-    (sum, b) => sum + b.companion_groups_count,
+    (sum, b) => sum + (b.hidden_regular_companion_groups ?? 0),
     0
   );
   const peakWait = Math.max(
-    ...blocks.map((b) => b.est_ht_womens_queue_wait_mins)
+    ...blocks.map((b) => b.ht_womens_est_wait_mins ?? 0)
   );
   const rivalCount =
-    brief.crm_inputs?.audience_hygiene_and_bot_flagging?.count ?? 0;
+    brief.crm_inputs?.audience_hygiene_and_bot_flagging?.count ??
+    blocks.reduce((sum, b) => sum + (b.single_fixture_rival_buyers ?? 0), 0);
   const groupOptIns =
     brief.crm_inputs?.supporter_group_referral_list?.opted_in_supporters_count ??
     0;
@@ -74,25 +84,42 @@ function renderBlocksTable(blocks) {
   const tbody = document.querySelector("#blocks-table tbody");
   tbody.innerHTML = filtered
     .map((b) => {
+      const wait = b.ht_womens_est_wait_mins ?? 0;
+      const pressureLevel =
+        wait >= 8 ? "High" : wait >= 4 ? "Moderate" : "Low";
       const pressureClass =
-        b.facility_pressure_level === "High"
+        pressureLevel === "High"
           ? "badge-high"
-          : b.facility_pressure_level === "Moderate"
+          : pressureLevel === "Moderate"
           ? "badge-mod"
           : "badge-low";
+
+      const shelterNote = `${b.roof_covered ? "Roofed" : "Exposed"} / ${
+        b.safe_standing ? "Safe Standing" : "Seated"
+      }`;
+      const tradeoffNote = b.proposed_relocation_block
+        ? `Move to ${b.proposed_relocation_block}${
+            b.relocation_loses_roof_cover ? " (loses roof)" : ""
+          }`
+        : b.goal_netting_sightline_issue
+        ? "Goal netting sightline risk"
+        : "Standard sightline";
+      const mitigation = b.needs_portable_womens_relief
+        ? `Add portable units (${b.portable_unit_candidate || b.nearby_gate})`
+        : "Existing concourse adequate";
 
       return `
         <tr class="${b.affected_by_away_change ? "row-highlight" : ""}">
           <td><strong>${b.block_id}</strong></td>
           <td>${b.stand} (${b.tier_level})</td>
-          <td>${b.avg_season_card_attendance.toFixed(1)}</td>
-          <td><strong>${b.non_sc_regulars_8plus}</strong></td>
-          <td>${b.companion_groups_count}</td>
-          <td>${b.roof_coverage} / ${b.safe_standing ? "Safe Standing" : "Seated"}</td>
-          <td>${b.relocation_tradeoff_note}</td>
-          <td>${b.womens_cubicles_nominal} / ${b.womens_cubicles_effective}</td>
-          <td><span class="badge ${pressureClass}">${b.est_ht_womens_queue_wait_mins.toFixed(1)}m (${b.facility_pressure_level})</span></td>
-          <td>${b.recommended_mitigation}</td>
+          <td>${(b.avg_season_card_attendees ?? 0).toFixed(1)}</td>
+          <td><strong>${b.hidden_regular_supporters ?? 0}</strong></td>
+          <td>${b.hidden_regular_companion_groups ?? 0}</td>
+          <td>${shelterNote}</td>
+          <td>${tradeoffNote}</td>
+          <td>${b.concourse_womens_cubicles ?? 0} / ${(b.effective_womens_cubicles ?? 0).toFixed(2)}</td>
+          <td><span class="badge ${pressureClass}">${wait.toFixed(1)}m (${pressureLevel})</span></td>
+          <td>${mitigation}</td>
         </tr>
       `;
     })
@@ -108,8 +135,8 @@ function renderSegmentsTable(segments) {
         <td><strong>${s.behavioural_segment}</strong></td>
         <td>${s.membership_tier}</td>
         <td>${s.supporter_count}</td>
-        <td>${s.avg_matches_attended.toFixed(1)}</td>
-        <td>${s.avg_consultation_weight.toFixed(2)}</td>
+        <td>${(s.avg_matches_attended ?? 0).toFixed(1)}</td>
+        <td>${(s.avg_consultation_weight ?? 0).toFixed(2)}</td>
         <td>${s.supporter_group_opt_ins}</td>
       </tr>
     `
@@ -143,11 +170,13 @@ function renderBrief(brief) {
   `;
 }
 
-document
-  .getElementById("stand-filter")
-  .addEventListener("change", () => renderBlocksTable(blocksData));
-document
-  .getElementById("affected-only")
-  .addEventListener("change", () => renderBlocksTable(blocksData));
+document.addEventListener("DOMContentLoaded", () => {
+  document
+    .getElementById("stand-filter")
+    ?.addEventListener("change", () => renderBlocksTable(blocksData));
+  document
+    .getElementById("affected-only")
+    ?.addEventListener("change", () => renderBlocksTable(blocksData));
 
-loadDashboard();
+  loadDashboard();
+});

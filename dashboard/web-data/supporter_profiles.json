@@ -1,0 +1,4897 @@
+[
+  {
+    "supporter_id": "SUP-00022",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 12,
+    "resale_purchases": 8,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 26,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 18,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 17,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 23,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 17,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 4,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 23,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 23,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 13,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 18,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00068",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-L4",
+    "matches_attended": 8,
+    "resale_purchases": 7,
+    "matches": [
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 15,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 19,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 17,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 3,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00077",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 10,
+    "resale_purchases": 3,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 13,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 15,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 17,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 18,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 9,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 13,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 5,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 27,
+        "purchase_window": "Pro Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00108",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 9,
+    "resale_purchases": 5,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 20,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 3,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 18,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 14,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 13,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 9,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 12,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 5,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00113",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 10,
+    "resale_purchases": 6,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 19,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 14,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 22,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 21,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 9,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 4,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 21,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00173",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 9,
+    "resale_purchases": 4,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 17,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 22,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 26,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 23,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 16,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 7,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 26,
+        "purchase_window": "Pro Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00190",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 10,
+    "resale_purchases": 7,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 15,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 12,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 3,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 26,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 7,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00200",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-L3",
+    "matches_attended": 9,
+    "resale_purchases": 8,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 17,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 5,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 27,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00221",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 8,
+    "resale_purchases": 5,
+    "matches": [
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 21,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 24,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 7,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 7,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00225",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 8,
+    "resale_purchases": 6,
+    "matches": [
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 18,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 19,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 18,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 16,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 21,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 22,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00254",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 9,
+    "resale_purchases": 5,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 12,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 3,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 18,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 1,
+        "purchase_window": "Pro Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00267",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-L4",
+    "matches_attended": 8,
+    "resale_purchases": 5,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 22,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 14,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 26,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 18,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 23,
+        "purchase_window": "Pro Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00277",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-L4",
+    "matches_attended": 8,
+    "resale_purchases": 7,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 21,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 21,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 23,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 26,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 12,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 3,
+        "purchase_window": "Pro Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00319",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 9,
+    "resale_purchases": 6,
+    "matches": [
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 27,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 18,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 22,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 14,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 7,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00323",
+    "membership_tier": "pro",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-L4",
+    "matches_attended": 12,
+    "resale_purchases": 7,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 10,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 4,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 21,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 26,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 12,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 3,
+        "purchase_window": "Pro Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 3,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 21,
+        "purchase_window": "Pro Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00011",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 11,
+    "resale_purchases": 4,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 12,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 22,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 8,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 12,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 18,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 12,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 22,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 21,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00027",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 12,
+    "resale_purchases": 10,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 15,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 7,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 3,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 3,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00047",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-L4",
+    "matches_attended": 10,
+    "resale_purchases": 9,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 9,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 25,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 27,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00057",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-L4",
+    "matches_attended": 12,
+    "resale_purchases": 11,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 19,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 17,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 2,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 3,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 26,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 12,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00062",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 11,
+    "resale_purchases": 7,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 25,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 10,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 27,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 15,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 10,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 18,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 26,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00090",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 9,
+    "resale_purchases": 8,
+    "matches": [
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 4,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 15,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 17,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 27,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00094",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 11,
+    "resale_purchases": 9,
+    "matches": [
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 14,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 17,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 4,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 17,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 23,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00097",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 9,
+    "resale_purchases": 6,
+    "matches": [
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 18,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 2,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 21,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 16,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 8,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 26,
+        "purchase_window": "Plus Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00141",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 12,
+    "resale_purchases": 9,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 26,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 9,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 16,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 21,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 14,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 27,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 2,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 1,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 17,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00172",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-L3",
+    "matches_attended": 10,
+    "resale_purchases": 8,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 16,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 15,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 22,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 18,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 23,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00177",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-L3",
+    "matches_attended": 12,
+    "resale_purchases": 10,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 12,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 4,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 21,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 17,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 22,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 23,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 6,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00210",
+    "membership_tier": "plus",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 11,
+    "resale_purchases": 7,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 23,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 24,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 16,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 15,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 26,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 2,
+        "purchase_window": "Plus Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 21,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00020",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 12,
+    "resale_purchases": 3,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 14,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 23,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 3,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 13,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 16,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 14,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 3,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 14,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 27,
+        "purchase_window": "Core Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00054",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 12,
+    "resale_purchases": 7,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 6,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 23,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 22,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 23,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 23,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 22,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 24,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 9,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00061",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 9,
+    "resale_purchases": 5,
+    "matches": [
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 11,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 24,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 4,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 14,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 17,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00118",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 12,
+    "resale_purchases": 5,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 9,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 9,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 14,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 25,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 20,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 22,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 3,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 27,
+        "purchase_window": "Core Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00165",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 11,
+    "resale_purchases": 4,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 16,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 27,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 24,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 25,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 7,
+        "purchase_window": "Core Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00212",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 11,
+    "resale_purchases": 4,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 10,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 6,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 18,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 3,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 11,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 11,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 3,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 14,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 3,
+        "purchase_window": "Core Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00234",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 8,
+    "resale_purchases": 4,
+    "matches": [
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 12,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 22,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 10,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 27,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 10,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Core Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00244",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 9,
+    "resale_purchases": 7,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 1,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 12,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 17,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 2,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 14,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 16,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 23,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00274",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 8,
+    "resale_purchases": 1,
+    "matches": [
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 21,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 26,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 26,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 14,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 8,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 15,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 27,
+        "purchase_window": "Core Window"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00285",
+    "membership_tier": "core",
+    "supporter_segment": "non_season_card_regular",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 12,
+    "resale_purchases": 5,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 25,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 12,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 3,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 4,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 19,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 23,
+        "purchase_window": "Core Window"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 25,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 27,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00005",
+    "membership_tier": "season_card",
+    "supporter_segment": "season_card_holder",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 12,
+    "resale_purchases": 0,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00009",
+    "membership_tier": "season_card",
+    "supporter_segment": "season_card_holder",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 12,
+    "resale_purchases": 0,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 5,
+        "purchase_window": "Season Card Allocation"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00016",
+    "membership_tier": "season_card",
+    "supporter_segment": "season_card_holder",
+    "preferred_block_id": "WS-C2",
+    "matches_attended": 12,
+    "resale_purchases": 0,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00018",
+    "membership_tier": "season_card",
+    "supporter_segment": "season_card_holder",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 12,
+    "resale_purchases": 0,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 2,
+        "purchase_window": "Season Card Allocation"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00026",
+    "membership_tier": "season_card",
+    "supporter_segment": "season_card_holder",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 12,
+    "resale_purchases": 0,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 6,
+        "purchase_window": "Season Card Allocation"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00028",
+    "membership_tier": "season_card",
+    "supporter_segment": "season_card_holder",
+    "preferred_block_id": "ES-B4",
+    "matches_attended": 12,
+    "resale_purchases": 0,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 24,
+        "purchase_window": "Season Card Allocation"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00029",
+    "membership_tier": "season_card",
+    "supporter_segment": "season_card_holder",
+    "preferred_block_id": "NR-U2",
+    "matches_attended": 12,
+    "resale_purchases": 0,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-U2",
+        "row_number": 8,
+        "purchase_window": "Season Card Allocation"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00036",
+    "membership_tier": "season_card",
+    "supporter_segment": "season_card_holder",
+    "preferred_block_id": "NR-V1",
+    "matches_attended": 12,
+    "resale_purchases": 0,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-02",
+        "match_date": "",
+        "opponent": "Brighton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-07",
+        "match_date": "",
+        "opponent": "Crystal Palace",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-08",
+        "match_date": "",
+        "opponent": "Newcastle",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-09",
+        "match_date": "",
+        "opponent": "Brentford",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "North River Stand",
+        "block_id": "NR-V1",
+        "row_number": 4,
+        "purchase_window": "Season Card Allocation"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00001",
+    "membership_tier": "basic",
+    "supporter_segment": "recurring_single_fixture",
+    "preferred_block_id": "SS-D1",
+    "matches_attended": 1,
+    "resale_purchases": 1,
+    "matches": [
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "South Stand",
+        "block_id": "SS-D1",
+        "row_number": 2,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00003",
+    "membership_tier": "basic",
+    "supporter_segment": "home_supporter",
+    "preferred_block_id": "NR-L4",
+    "matches_attended": 2,
+    "resale_purchases": 2,
+    "matches": [
+      {
+        "fixture_id": "FX-01",
+        "match_date": "",
+        "opponent": "Leeds United",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 27,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00006",
+    "membership_tier": "international",
+    "supporter_segment": "international",
+    "preferred_block_id": "WS-C2",
+    "matches_attended": 0,
+    "resale_purchases": 0,
+    "matches": []
+  },
+  {
+    "supporter_id": "SUP-00007",
+    "membership_tier": "basic",
+    "supporter_segment": "recurring_single_fixture",
+    "preferred_block_id": "WS-C2",
+    "matches_attended": 1,
+    "resale_purchases": 1,
+    "matches": [
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "West Stand",
+        "block_id": "WS-C2",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00008",
+    "membership_tier": "basic",
+    "supporter_segment": "recurring_single_fixture",
+    "preferred_block_id": "NR-U1",
+    "matches_attended": 1,
+    "resale_purchases": 1,
+    "matches": [
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-U1",
+        "row_number": 20,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00012",
+    "membership_tier": "junior",
+    "supporter_segment": "home_supporter",
+    "preferred_block_id": "ES-B4",
+    "matches_attended": 4,
+    "resale_purchases": 4,
+    "matches": [
+      {
+        "fixture_id": "FX-03",
+        "match_date": "",
+        "opponent": "Wolves",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 13,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 22,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-06",
+        "match_date": "",
+        "opponent": "Fulham",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 8,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-11",
+        "match_date": "",
+        "opponent": "Aston Villa",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 3,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00014",
+    "membership_tier": "basic",
+    "supporter_segment": "recurring_single_fixture",
+    "preferred_block_id": "NR-L3",
+    "matches_attended": 1,
+    "resale_purchases": 1,
+    "matches": [
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "North River Stand",
+        "block_id": "NR-L3",
+        "row_number": 1,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00019",
+    "membership_tier": "basic",
+    "supporter_segment": "home_supporter",
+    "preferred_block_id": "SS-D1",
+    "matches_attended": 3,
+    "resale_purchases": 3,
+    "matches": [
+      {
+        "fixture_id": "FX-05",
+        "match_date": "",
+        "opponent": "Bournemouth",
+        "stand": "North River Stand",
+        "block_id": "NR-L4",
+        "row_number": 15,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-10",
+        "match_date": "",
+        "opponent": "West Ham",
+        "stand": "South Stand",
+        "block_id": "SS-D1",
+        "row_number": 24,
+        "purchase_window": "Ticket Exchange / General Resale"
+      },
+      {
+        "fixture_id": "FX-12",
+        "match_date": "",
+        "opponent": "Everton",
+        "stand": "South Stand",
+        "block_id": "SS-D1",
+        "row_number": 19,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00021",
+    "membership_tier": "basic",
+    "supporter_segment": "recurring_single_fixture",
+    "preferred_block_id": "NR-L4",
+    "matches_attended": 1,
+    "resale_purchases": 1,
+    "matches": [
+      {
+        "fixture_id": "FX-04",
+        "match_date": "",
+        "opponent": "Arsenal",
+        "stand": "East Stand",
+        "block_id": "ES-B4",
+        "row_number": 10,
+        "purchase_window": "Ticket Exchange / General Resale"
+      }
+    ]
+  },
+  {
+    "supporter_id": "SUP-00023",
+    "membership_tier": "international",
+    "supporter_segment": "international",
+    "preferred_block_id": "SS-D1",
+    "matches_attended": 0,
+    "resale_purchases": 0,
+    "matches": []
+  }
+]

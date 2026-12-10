@@ -1,9 +1,42 @@
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
-import numpy as np
 import pandas as pd
+
+import numpy as np
+
+# Replace NaN with None so Python serialises them as valid JSON `null`
+block_records = block_summary.replace({np.nan: None}).to_dict(orient="records")
+segment_records = segment_summary.replace({np.nan: None}).to_dict(orient="records")
+
+with open(f"{dashboard_data_dir}/block_intelligence.json", "w") as f:
+    json.dump(block_records, f, indent=2, allow_nan=False)
+
+with open(f"{dashboard_data_dir}/segment_summary.json", "w") as f:
+    json.dump(segment_records, f, indent=2, allow_nan=False)
+
+
+def _clean_value(val):
+    if val is None or pd.isna(val):
+        return None
+    if isinstance(val, float) and (math.isnan(val) or math.isinf(val)):
+        return None
+    return val
+
+
+def _records_from_dataframe(df: pd.DataFrame) -> list[dict]:
+    return [
+        {key: _clean_value(value) for key, value in row.items()}
+        for row in df.to_dict(orient="records")
+    ]
+
+
+def _write_json(path: Path, payload) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, allow_nan=False)
 
 
 def run_intelligence(
@@ -212,9 +245,11 @@ def run_intelligence(
     block_df.to_csv(in_path / "block_intelligence.csv", index=False)
     sup_df.to_csv(in_path / "supporter_segments.csv", index=False)
 
-    # Export dashboard-ready JSONs
-    with open(dash_path / "block_intelligence.json", "w", encoding="utf-8") as f:
-        json.dump(block_df.to_dict(orient="records"), f, indent=2)
+ # Export dashboard-ready JSONs with clean null values (no NaN)
+    _write_json(
+        dash_path / "block_intelligence.json",
+        _records_from_dataframe(block_df),
+    )
 
     segment_summary = (
         sup_df.groupby(["supporter_segment", "membership_tier"], as_index=False)
@@ -226,8 +261,11 @@ def run_intelligence(
         )
     )
     segment_summary["avg_matches"] = segment_summary["avg_matches"].round(2)
-    with open(dash_path / "segment_summary.json", "w", encoding="utf-8") as f:
-        json.dump(segment_summary.to_dict(orient="records"), f, indent=2)
+
+    _write_json(
+        dash_path / "segment_summary.json",
+        _records_from_dataframe(segment_summary),
+    )
 
     return {
         "block_intelligence": block_df,
