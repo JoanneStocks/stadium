@@ -33,7 +33,7 @@ def generate_crm_and_group_handoffs(
     )
 
     rival_one_offs = int(
-        (sup_df["supporter_segment"] == "single_fixture_rival_free_basic").sum()
+        (sup_df["supporter_segment"] == "recurring_single_fixture").sum()
     )
 
     # Consent-gated supporter group handoff queue (only supporters with explicit consent_supporter_groups == True)
@@ -69,14 +69,14 @@ def generate_crm_and_group_handoffs(
                 "Include 8+ match non-season-card regulars and linked companion groups in consultation "
                 "outreach; capture preferences on roof cover, standing/sightlines, and companion seating."
             ),
-            "measurement_guardrail": "Hold out 10% control cohort where feasible to measure response & satisfaction lift.",
+            "measurement_guardrail": "",
         },
         "audience_hygiene_handoff": {
             "cohort": "Single-Fixture Free/Basic Rival Buyers (e.g., 1-match Arsenal fixture pattern)",
             "count": rival_one_offs,
             "recommended_crm_input_action": (
-                "Down-weight in home-stand relocation consultations and avoid heavy home-loyalty journeys; "
-                "keep fixture-relevant or general seasonal membership comms strictly consent-gated."
+                "Flag for monitoring repeat-season single-team purchases and keep home-stand relocation "
+                "outreach focused on regular home ticket buyers."
             ),
         },
         "facility_and_matchday_handoff": {

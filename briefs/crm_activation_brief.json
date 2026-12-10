@@ -11,44 +11,32 @@
       "NR-V1"
     ],
     "recommended_crm_input_action": "Include 8+ match non-season-card regulars and linked companion groups in consultation outreach; capture preferences on roof cover, standing/sightlines, and companion seating.",
-    "measurement_guardrail": "Hold out 10% control cohort where feasible to measure response & satisfaction lift."
+    "measurement_guardrail": ""
   },
   "audience_hygiene_handoff": {
     "cohort": "Single-Fixture Free/Basic Rival Buyers (e.g., 1-match Arsenal fixture pattern)",
     "count": 289,
-    "recommended_crm_input_action": "Down-weight in home-stand relocation consultations and avoid heavy home-loyalty journeys; keep fixture-relevant or general seasonal membership comms strictly consent-gated."
+    "recommended_crm_input_action": "Flag for monitoring repeat-season single-team purchases and keep home-stand relocation outreach focused on regular home ticket buyers."
   },
   "facility_and_matchday_handoff": {
     "high_pressure_toilet_blocks": [
       {
         "block_id": "NR-U1",
         "stand": "North River Stand",
-        "ht_womens_est_wait_mins": 22.6,
-        "portable_unit_candidate": "Gate 4 Perimeter / Adjacent Plaza"
+        "ht_womens_est_wait_mins": 6.0,
+        "portable_unit_candidate": "Carpark Gate 4"
       },
       {
         "block_id": "NR-U2",
         "stand": "North River Stand",
-        "ht_womens_est_wait_mins": 15.3,
-        "portable_unit_candidate": "Gate 4 Perimeter / Adjacent Plaza"
+        "ht_womens_est_wait_mins": 6.0,
+        "portable_unit_candidate": "Carpark Gate 4"
       },
       {
         "block_id": "NR-V1",
         "stand": "North River Stand",
-        "ht_womens_est_wait_mins": 16.8,
-        "portable_unit_candidate": "Gate 5 Fan Zone Edge"
-      },
-      {
-        "block_id": "NR-L3",
-        "stand": "North River Stand",
-        "ht_womens_est_wait_mins": 1.0,
-        "portable_unit_candidate": "Gate 4 South Approach"
-      },
-      {
-        "block_id": "NR-L4",
-        "stand": "North River Stand",
-        "ht_womens_est_wait_mins": 0.4,
-        "portable_unit_candidate": "Gate 5 Fan Zone Edge"
+        "ht_womens_est_wait_mins": 6.0,
+        "portable_unit_candidate": "Carpark Gate 5"
       }
     ],
     "recommended_operations_and_crm_input": "Share half-time women's cubicle pressure & portable unit candidates (adjacent gates/fan zone) with matchday operations; use CRM opt-ins only for relevant matchday/group updates."

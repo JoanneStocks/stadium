@@ -10,11 +10,9 @@
 - **Guidance:** Separate from core home-stand consultation weighting and home-loyalty journeys.
 
 ## 3. Half-Time Women's Cubicle Pressure & Portable Relief Candidates
-- **NR-U1 (North River Stand)**: Est. wait ~22.6 mins -> Candidate: *Gate 4 Perimeter / Adjacent Plaza*
-- **NR-U2 (North River Stand)**: Est. wait ~15.3 mins -> Candidate: *Gate 4 Perimeter / Adjacent Plaza*
-- **NR-V1 (North River Stand)**: Est. wait ~16.8 mins -> Candidate: *Gate 5 Fan Zone Edge*
-- **NR-L3 (North River Stand)**: Est. wait ~1.0 mins -> Candidate: *Gate 4 South Approach*
-- **NR-L4 (North River Stand)**: Est. wait ~0.4 mins -> Candidate: *Gate 5 Fan Zone Edge*
+- **NR-U1 (North River Stand)**: Est. wait ~6.0 mins -> Candidate: *Carpark Gate 4*
+- **NR-U2 (North River Stand)**: Est. wait ~6.0 mins -> Candidate: *Carpark Gate 4*
+- **NR-V1 (North River Stand)**: Est. wait ~6.0 mins -> Candidate: *Carpark Gate 5*
 
 ## 4. Consent-Gated Supporter Group Referrals
 - **Opted-in supporter records exported:** 1309 (only where `consent_supporter_groups == True`)

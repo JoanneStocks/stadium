@@ -45,81 +45,157 @@ async function loadDashboard() {
 }
 
 function renderKPIs(blocks, brief) {
-  const affectedBlocks = blocks.filter((b) => b.affected_by_away_change);
-  const missedRegulars = affectedBlocks.reduce(
-    (sum, b) => sum + (b.hidden_regular_supporters ?? 0),
+  const standFilter = document.getElementById("stand-filter")?.value ?? "ALL";
+  const standLabel = standFilter === "ALL" ? "All Stands" : standFilter;
+  const scopedBlocks = getFilteredBlocks(blocks);
+  const affectedBlocks = scopedBlocks.filter((b) => Boolean(b.is_away_change_affected));
+
+  const regularSource = scopedBlocks;
+  const overlookedRegulars = regularSource.reduce(
+    (sum, b) => sum + Number(b.hidden_regular_supporters ?? 0),
     0
   );
-  const companionGroups = affectedBlocks.reduce(
-    (sum, b) => sum + (b.hidden_regular_companion_groups ?? 0),
+  const companionGroups = regularSource.reduce(
+    (sum, b) => sum + Number(b.hidden_regular_companion_groups ?? 0),
     0
   );
-  const peakWait = Math.max(
-    ...blocks.map((b) => b.ht_womens_est_wait_mins ?? 0)
+
+  const waitSource = scopedBlocks.length ? scopedBlocks : blocks;
+  const validWaits = waitSource
+    .map((b) => ({ wait: Number(b.ht_womens_est_wait_mins), blockId: b.block_id ?? "", stand: b.stand ?? "" }))
+    .filter((x) => Number.isFinite(x.wait));
+  const avgWait = validWaits.length
+    ? validWaits.reduce((sum, x) => sum + x.wait, 0) / validWaits.length
+    : 0;
+  const peakBlock = validWaits.reduce(
+    (best, x) => (!best || x.wait > best.wait ? x : best),
+    null
   );
-  const rivalCount =
-    brief.crm_inputs?.audience_hygiene_and_bot_flagging?.count ??
-    blocks.reduce((sum, b) => sum + (b.single_fixture_rival_buyers ?? 0), 0);
+
+  const standRivalCount = scopedBlocks.reduce(
+    (sum, b) => sum + Number(b.single_fixture_rival_buyers ?? 0),
+    0
+  );
+  const briefRivalCount =
+    brief?.audience_hygiene_handoff?.count ??
+    brief?.crm_inputs?.audience_hygiene_and_bot_flagging?.count ??
+    0;
+  const rivalCount = standFilter === "ALL" ? briefRivalCount : standRivalCount;
+
   const groupOptIns =
-    brief.crm_inputs?.supporter_group_referral_list?.opted_in_supporters_count ??
+    brief?.supporter_group_referrals?.opted_in_records_exported ??
+    brief?.supporter_group_referrals?.opted_in_supporters_count ??
+    brief?.supporter_group_referrals?.count ??
     0;
 
-  document.getElementById("kpi-blind-spot").textContent = missedRegulars;
+  const cards = Array.from(document.querySelectorAll("#kpi-grid .kpi-card"));
+  const setCard = (card, title, detail) => {
+    if (!card) return;
+    const labelEl = card.querySelector(".kpi-label");
+    const detailEl = card.querySelector(".kpi-detail");
+    if (labelEl) labelEl.textContent = title;
+    if (detailEl) detailEl.textContent = detail;
+  };
+
+  setCard(
+    cards[0],
+    standFilter === "ALL"
+      ? "Missed Regulars (8+)"
+      : `Missed Regulars (8+ in ${standLabel})`,
+    standFilter === "ALL"
+      ? "8+ match buyers without Season Cards across stands"
+      : `8+ match buyers without Season Cards in ${standLabel}`
+  );
+
+  setCard(
+    cards[1],
+    standFilter === "ALL"
+      ? "Companion Groups at Risk"
+      : `Companion Groups (${standLabel})`,
+    standFilter === "ALL"
+      ? "Linked matchday groups across stands"
+      : `Linked matchday groups in ${standLabel}`
+  );
+
+  setCard(
+    cards[2],
+    standFilter === "ALL"
+      ? "Avg HT Women's Queue Wait"
+      : `Avg HT Women's Wait (${standLabel})`,
+    peakBlock?.blockId
+      ? `Peak ${peakBlock.wait.toFixed(1)} mins in ${peakBlock.blockId}`
+      : "Average half-time concourse queue"
+  );
+
+  setCard(
+    cards[3],
+    standFilter === "ALL"
+      ? "Recurring Single-Fixture Buyers"
+      : `Single-Fixture Buyers (${standLabel})`,
+    standFilter === "ALL"
+      ? "Flagged for repeat-season single-team monitoring"
+      : `1-match buyers flagged in ${standLabel}`
+  );
+
+  setCard(
+    cards[4],
+    "Fan Group Opt-Ins",
+    standFilter === "ALL"
+      ? "Supporters opted in to affiliated fan group updates"
+      : "Stadium-wide opt-in count for fan group updates"
+  );
+
+  document.getElementById("kpi-overlooked-regulars").textContent = overlookedRegulars;
   document.getElementById("kpi-companion-groups").textContent = companionGroups;
-  document.getElementById("kpi-peak-wait").textContent = `${peakWait.toFixed(1)} mins`;
+  document.getElementById("kpi-peak-wait").textContent = `${avgWait.toFixed(1)} mins`;
   document.getElementById("kpi-rival-buyers").textContent = rivalCount;
   document.getElementById("kpi-consented-referrals").textContent = groupOptIns;
 }
 
 function renderBlocksTable(blocks) {
-  const standFilter = document.getElementById("stand-filter").value;
-  const affectedOnly = document.getElementById("affected-only").checked;
-
-  const filtered = blocks.filter((b) => {
-    const matchesStand = standFilter === "ALL" || b.stand === standFilter;
-    const matchesAffected = !affectedOnly || b.affected_by_away_change;
-    return matchesStand && matchesAffected;
-  });
-
+  const filtered = getFilteredBlocks(blocks);
   const tbody = document.querySelector("#blocks-table tbody");
   tbody.innerHTML = filtered
     .map((b) => {
-      const wait = b.ht_womens_est_wait_mins ?? 0;
+      const scAvg = Number(b.avg_season_card_attendees ?? 0);
+      const overlookedCount = Number(b.hidden_regular_supporters ?? 0);
+      const groupsCount = Number(b.hidden_regular_companion_groups ?? 0);
+      const roofLabel = b.roof_covered ? "Covered" : "Uncovered";
+      const seatingLabel = b.safe_standing ? "Safe Standing" : "Seated";
+      const relocTarget = b.proposed_relocation_block ?? "None";
+      const relocNote = b.relocation_loses_roof_cover
+        ? `${relocTarget} (loses roof cover)`
+        : relocTarget;
+      const cubiclesTotal = Math.round(Number(b.concourse_womens_cubicles ?? 0));
+      const cubiclesWorking = Math.round(Number(b.effective_womens_cubicles ?? 0));
+      const waitMins = Number(b.ht_womens_est_wait_mins ?? 0);
       const pressureLevel =
-        wait >= 8 ? "High" : wait >= 4 ? "Moderate" : "Low";
+        waitMins >= 4.5
+          ? "High"
+          : waitMins >= 2.5
+          ? "Moderate"
+          : "Low";
       const pressureClass =
         pressureLevel === "High"
           ? "badge-high"
           : pressureLevel === "Moderate"
           ? "badge-mod"
           : "badge-low";
-
-      const shelterNote = `${b.roof_covered ? "Roofed" : "Exposed"} / ${
-        b.safe_standing ? "Safe Standing" : "Seated"
-      }`;
-      const tradeoffNote = b.proposed_relocation_block
-        ? `Move to ${b.proposed_relocation_block}${
-            b.relocation_loses_roof_cover ? " (loses roof)" : ""
-          }`
-        : b.goal_netting_sightline_issue
-        ? "Goal netting sightline risk"
-        : "Standard sightline";
-      const mitigation = b.needs_portable_womens_relief
-        ? `Add portable units (${b.portable_unit_candidate || b.nearby_gate})`
-        : "Existing concourse adequate";
+      const portaloo =
+        waitMins < 1.0 ? "None Required" : (b.portable_unit_candidate ?? "None Required");
 
       return `
-        <tr class="${b.affected_by_away_change ? "row-highlight" : ""}">
+        <tr class="${b.is_away_change_affected ? "row-highlight" : ""}">
           <td><strong>${b.block_id}</strong></td>
           <td>${b.stand} (${b.tier_level})</td>
-          <td>${(b.avg_season_card_attendees ?? 0).toFixed(1)}</td>
-          <td><strong>${b.hidden_regular_supporters ?? 0}</strong></td>
-          <td>${b.hidden_regular_companion_groups ?? 0}</td>
-          <td>${shelterNote}</td>
-          <td>${tradeoffNote}</td>
-          <td>${b.concourse_womens_cubicles ?? 0} / ${(b.effective_womens_cubicles ?? 0).toFixed(2)}</td>
-          <td><span class="badge ${pressureClass}">${wait.toFixed(1)}m (${pressureLevel})</span></td>
-          <td>${mitigation}</td>
+          <td>${scAvg.toFixed(1)}</td>
+          <td><strong>${overlookedCount}</strong></td>
+          <td>${groupsCount}</td>
+          <td>${roofLabel} / ${seatingLabel}</td>
+          <td>${relocNote}</td>
+          <td>${cubiclesTotal} / ${cubiclesWorking}</td>
+          <td><span class="badge ${pressureClass}">${waitMins.toFixed(1)}m (${pressureLevel})</span></td>
+          <td>${portaloo}</td>
         </tr>
       `;
     })
@@ -127,17 +203,24 @@ function renderBlocksTable(blocks) {
 }
 
 function renderSegmentsTable(segments) {
+  const segmentLabels = {
+    season_card_holder: "Season Card Holder",
+    non_season_card_regular: "Regular Match Buyer (8+)",
+    home_supporter: "Home Supporter",
+    recurring_single_fixture: "Recurring Single Fixture",
+    international: "International",
+    single_or_rare_buyer: "Single-Match Buyer (Basic)",
+  };
   const tbody = document.querySelector("#segments-table tbody");
   tbody.innerHTML = segments
     .map(
       (s) => `
       <tr>
-        <td><strong>${s.behavioural_segment}</strong></td>
+        <td><strong>${segmentLabels[s.supporter_segment] ?? s.supporter_segment}</strong></td>
         <td>${s.membership_tier}</td>
-        <td>${s.supporter_count}</td>
-        <td>${(s.avg_matches_attended ?? 0).toFixed(1)}</td>
-        <td>${(s.avg_consultation_weight ?? 0).toFixed(2)}</td>
-        <td>${s.supporter_group_opt_ins}</td>
+        <td>${s.supporters}</td>
+        <td>${(s.avg_matches ?? 0).toFixed(1)}</td>
+        <td>${s.opt_in_group_referrals}</td>
       </tr>
     `
     )
@@ -146,37 +229,47 @@ function renderSegmentsTable(segments) {
 
 function renderBrief(brief) {
   const container = document.getElementById("brief-panel");
-  const c = brief.crm_inputs.consultation_outreach;
-  const h = brief.crm_inputs.audience_hygiene_and_bot_flagging;
-  const g = brief.crm_inputs.supporter_group_referral_list;
+  const c = brief.consultation_handoff ?? {};
+  const h = brief.audience_hygiene_handoff ?? {};
+  const g = brief.supporter_group_referrals ?? {};
+  const optIns = g.opted_in_records_exported ?? g.opted_in_supporters_count ?? g.count ?? 0;
+  const exportFile = g.export_file ?? "briefs/supporter_group_referrals_opted_in.csv";
+  const roofBlocks = Array.isArray(c.blocks_losing_roof_cover_under_proposal)
+    ? c.blocks_losing_roof_cover_under_proposal.join(", ")
+    : "";
 
   container.innerHTML = `
     <div class="brief-item">
-      <h3>Consultation Outreach Input</h3>
-      <p><strong>Cohort:</strong> ${c.target_cohort}</p>
-      <p><strong>Action:</strong> ${c.recommended_crm_input_action}</p>
-      <p><strong>Measurement:</strong> ${c.measurement_guardrail}</p>
+      <h3>Consultation Outreach</h3>
+      <p><strong>Group:</strong> Match-by-match regulars (8+ games) without a Season Card in away-affected upper blocks</p>
+      ${roofBlocks ? `<p><strong>Blocks Losing Roof Cover:</strong> ${roofBlocks}</p>` : ""}
+      <p><strong>Action:</strong> Include 8+ match regulars and their linked seating groups in consultation outreach; ask about roof cover, standing/sightlines, and sitting together.</p>
     </div>
     <div class="brief-item">
-      <h3>Audience Hygiene (One-Fixture Rival Pattern)</h3>
-      <p><strong>Identified:</strong> ${h.count} accounts (${h.cohort})</p>
-      <p><strong>Action:</strong> ${h.recommended_crm_input_action}</p>
+      <h3>Single-Team Fixture Monitoring</h3>
+      <p><strong>Flagged:</strong> ${h.count ?? 0} basic-tier accounts (1-match opponent pattern)</p>
+      <p><strong>Action:</strong> Flag for monitoring repeat-season single-team purchases and keep home-stand relocation outreach focused on regular home ticket buyers.</p>
     </div>
     <div class="brief-item">
-      <h3>GDPR-Gated Supporter Group Handoff</h3>
-      <p><strong>Consent Gate:</strong> ${g.consent_gate}</p>
-      <p><strong>Verified Opt-Ins:</strong> ${g.opted_in_supporters_count} supporters (${g.export_file})</p>
+      <h3>Affiliated Fan Group Interest</h3>
+      <p><strong>Opted-In Supporters:</strong> ${optIns} supporters who opted in to hear about affiliated fan groups (${exportFile})</p>
     </div>
   `;
 }
 
+function handleFilterChange() {
+  renderKPIs(blocksData, briefData);
+  renderBlocksTable(blocksData);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
-  document
-    .getElementById("stand-filter")
-    ?.addEventListener("change", () => renderBlocksTable(blocksData));
-  document
-    .getElementById("affected-only")
-    ?.addEventListener("change", () => renderBlocksTable(blocksData));
+  const standEl = document.getElementById("stand-filter");
+  const affectedEl =
+    document.getElementById("affected-only-toggle") ||
+    document.getElementById("affected-only");
+
+  standEl?.addEventListener("change", handleFilterChange);
+  affectedEl?.addEventListener("change", handleFilterChange);
 
   loadDashboard();
 });

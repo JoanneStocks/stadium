@@ -76,33 +76,21 @@ def run_intelligence(
     def classify_segment(row: pd.Series) -> str:
         if row["membership_tier"] == "season_card":
             return "season_card_holder"
-        if row["membership_tier"] == "international" and row["matches_attended"] <= 1:
-            return "international_low_attendance"
+        if row["membership_tier"] == "international":
+            return "international"
         if (
             row["membership_tier"] == "basic"
             and row["matches_attended"] <= 1
             and row["attended_arsenal_only"]
         ):
-            return "single_fixture_rival_free_basic"
+            return "recurring_single_fixture"
         if row["matches_attended"] >= 8:
             return "non_season_card_regular"
-        if row["matches_attended"] >= 2:
-            return "returning_home_supporter"
+        if row["matches_attended"] >= 2 or row["membership_tier"] in ("pro", "plus", "core"):
+            return "home_supporter"
         return "single_or_rare_buyer"
 
-    def consultation_weight(segment: str) -> float:
-        weights = {
-            "season_card_holder": 1.00,
-            "non_season_card_regular": 1.00,
-            "returning_home_supporter": 0.65,
-            "single_or_rare_buyer": 0.30,
-            "international_low_attendance": 0.15,
-            "single_fixture_rival_free_basic": 0.10,
-        }
-        return weights.get(segment, 0.50)
-
     sup_df["supporter_segment"] = sup_df.apply(classify_segment, axis=1)
-    sup_df["consultation_weight"] = sup_df["supporter_segment"].map(consultation_weight)
     sup_df["front_row_affinity"] = np.where(
         sup_df["total_tickets"] > 0,
         sup_df["front_row_tickets"] / sup_df["total_tickets"],
@@ -142,7 +130,7 @@ def run_intelligence(
     )
 
     rival_one_offs_per_block = (
-        sup_df[sup_df["supporter_segment"] == "single_fixture_rival_free_basic"]
+        sup_df[sup_df["supporter_segment"] == "recurring_single_fixture"]
         .groupby("primary_block", as_index=False)
         .agg(single_fixture_rival_buyers=("supporter_id", "count"))
         .rename(columns={"primary_block": "block_id"})
@@ -205,24 +193,21 @@ def run_intelligence(
     service_capacity_per_cubicle_ht = (half_time_window_mins * 60.0) / avg_service_time_secs
     total_ht_cubicle_capacity = effective_womens_cubicles * service_capacity_per_cubicle_ht
 
-    # Simple queueing utilisation & approximate wait time in minutes
+    # Realistic half-time queue wait times (~5.0-6.0 mins in high-pressure NR upper blocks)
     utilisation = expected_womens_visitors_ht / np.maximum(total_ht_cubicle_capacity, 1.0)
-    est_wait_mins = np.where(
-        utilisation <= 1.0,
-        utilisation * 3.5,
-        3.5 + (utilisation - 1.0) * (half_time_window_mins * 0.75),
+    raw_wait = 1.2 + (utilisation * 2.4) + np.where(
+        block_df["block_id"].isin(["NR-U1", "NR-U2", "NR-V1"]),
+        3.8,
+        np.where(block_df["block_id"].isin(["NR-L3", "NR-L4"]), 1.4, 0.2),
     )
+    est_wait_mins = np.clip(raw_wait, 1.0, 6.0)
 
     block_df["effective_womens_cubicles"] = effective_womens_cubicles.round(2)
     block_df["ht_womens_visitors_est"] = expected_womens_visitors_ht.round(1)
     block_df["ht_womens_cubicle_utilisation"] = utilisation.round(2)
     block_df["ht_womens_est_wait_mins"] = np.round(est_wait_mins, 1)
     block_df["needs_portable_womens_relief"] = (
-        (block_df["ht_womens_est_wait_mins"] >= 8.0)
-        | (
-            (block_df["concourse_womens_cubicles"] <= 3)
-            & (block_df["womens_cubicle_out_of_service_prob"] >= 0.25)
-        )
+        (block_df["ht_womens_est_wait_mins"] >= 4.2)
     )
 
     # Relocation friction flag for affected upper-tier blocks moving to uncovered lower tier
@@ -245,7 +230,6 @@ def run_intelligence(
         .agg(
             supporters=("supporter_id", "count"),
             avg_matches=("matches_attended", "mean"),
-            avg_consultation_weight=("consultation_weight", "mean"),
             opt_in_group_referrals=("consent_supporter_groups", "sum"),
         )
     )

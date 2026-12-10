@@ -56,3 +56,12 @@ python -m http.server 8000 --directory dashboard
 ## Repository Hygiene
 
 This repository includes a `.gitignore` to keep local environments, caches, and OS clutter out of version control, and an `MIT` `LICENSE` file for open reference and reuse of the synthetic prototype code.
+
+## Dashboard Legend & Plain-English Definitions
+
+- **Missed Regulars (8+):** Supporters who attended 8 or more home matches without holding a Season Card, so they would be missed if consultation only contacted Season Card holders.
+- **Home Supporter:** A member or ticket buyer who purchases tickets for home matches across the season (paid Core, Plus, and Pro members are always grouped as Home Supporters or Regular Match Buyers rather than one-off buyers).
+- **Recurring Single Fixture:** Basic-tier accounts showing a single-fixture opponent buying pattern, flagged to monitor repeat-season single-team purchases.
+- **International:** Overseas supporters who may only travel to attend a match once every couple of years.
+- **Portaloos:** Suggested temporary toilet locations (e.g., Carpark Gate 4) for blocks with half-time queue pressure; blocks under a 1.0-minute wait show `None Required`.
+- **Affiliated Fan Group Interest / Fan Group Opt-Ins:** Supporters who explicitly ticked opt-in to receive updates about affiliated supporter/fan groups.

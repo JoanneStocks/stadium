@@ -33,13 +33,13 @@ def generate_synthetic_data(
             "front_row_unobstructed": True,
             "steward_line_obstruction_risk": "Low",
             "goal_netting_sightline_issue": False,
-            "concourse_womens_cubicles": 2,
+            "concourse_womens_cubicles": 6,
             "concourse_mens_cubicles": 8,
             "concourse_accessible_cubicles": 1,
-            "womens_cubicle_out_of_service_prob": 0.50,
+            "womens_cubicle_out_of_service_prob": 2 / 6,
             "nearby_gate": "Gate 4",
             "fan_zone_access": "Moderate (3 min walk)",
-            "portable_unit_candidate": "Gate 4 Perimeter / Adjacent Plaza",
+            "portable_unit_candidate": "Carpark Gate 4",
         },
         {
             "block_id": "NR-U2",
@@ -53,13 +53,13 @@ def generate_synthetic_data(
             "front_row_unobstructed": True,
             "steward_line_obstruction_risk": "Low",
             "goal_netting_sightline_issue": False,
-            "concourse_womens_cubicles": 2,
+            "concourse_womens_cubicles": 6,
             "concourse_mens_cubicles": 8,
             "concourse_accessible_cubicles": 1,
-            "womens_cubicle_out_of_service_prob": 0.45,
+            "womens_cubicle_out_of_service_prob": 2 / 6,
             "nearby_gate": "Gate 4",
             "fan_zone_access": "Moderate (3 min walk)",
-            "portable_unit_candidate": "Gate 4 Perimeter / Adjacent Plaza",
+            "portable_unit_candidate": "Carpark Gate 4",
         },
         {
             "block_id": "NR-V1",
@@ -73,13 +73,13 @@ def generate_synthetic_data(
             "front_row_unobstructed": True,
             "steward_line_obstruction_risk": "Low",
             "goal_netting_sightline_issue": True,
-            "concourse_womens_cubicles": 2,
+            "concourse_womens_cubicles": 6,
             "concourse_mens_cubicles": 7,
             "concourse_accessible_cubicles": 1,
-            "womens_cubicle_out_of_service_prob": 0.50,
+            "womens_cubicle_out_of_service_prob": 2 / 6,
             "nearby_gate": "Gate 5",
             "fan_zone_access": "Close (2 min walk)",
-            "portable_unit_candidate": "Gate 5 Fan Zone Edge",
+            "portable_unit_candidate": "Carpark Gate 5",
         },
         {
             "block_id": "NR-L3",
@@ -93,13 +93,13 @@ def generate_synthetic_data(
             "front_row_unobstructed": False,
             "steward_line_obstruction_risk": "High",
             "goal_netting_sightline_issue": True,
-            "concourse_womens_cubicles": 3,
+            "concourse_womens_cubicles": 6,
             "concourse_mens_cubicles": 9,
             "concourse_accessible_cubicles": 1,
-            "womens_cubicle_out_of_service_prob": 0.25,
+            "womens_cubicle_out_of_service_prob": 1 / 6,
             "nearby_gate": "Gate 4",
             "fan_zone_access": "Close (2 min walk)",
-            "portable_unit_candidate": "Gate 4 South Approach",
+            "portable_unit_candidate": "Carpark Gate 4",
         },
         {
             "block_id": "NR-L4",
@@ -113,13 +113,13 @@ def generate_synthetic_data(
             "front_row_unobstructed": False,
             "steward_line_obstruction_risk": "High",
             "goal_netting_sightline_issue": True,
-            "concourse_womens_cubicles": 3,
+            "concourse_womens_cubicles": 6,
             "concourse_mens_cubicles": 9,
             "concourse_accessible_cubicles": 1,
-            "womens_cubicle_out_of_service_prob": 0.25,
+            "womens_cubicle_out_of_service_prob": 1 / 6,
             "nearby_gate": "Gate 5",
             "fan_zone_access": "Close (2 min walk)",
-            "portable_unit_candidate": "Gate 5 Fan Zone Edge",
+            "portable_unit_candidate": "Carpark Gate 5",
         },
         # --- WEST STAND ---
         {
@@ -288,21 +288,24 @@ def generate_synthetic_data(
         arch = row["archetype"]
         if arch == "season_holder":
             blk = rng.choice(
-                affected_blocks + ["WS-C2", "ES-B4", "SS-D1"],
-                p=[0.22, 0.22, 0.18, 0.14, 0.12, 0.12],
+                ["NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4", "WS-C2", "ES-B4", "SS-D1"],
+                p=[0.16, 0.16, 0.14, 0.10, 0.08, 0.14, 0.11, 0.11],
             )
         elif arch == "match_by_match_regular":
             blk = rng.choice(
-                affected_blocks + ["NR-L3", "WS-C2", "SS-D1"],
-                p=[0.24, 0.22, 0.19, 0.15, 0.10, 0.10],
+                ["NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4", "WS-C2", "ES-B4", "SS-D1"],
+                p=[0.18, 0.18, 0.14, 0.10, 0.08, 0.12, 0.10, 0.10],
             )
         elif arch == "single_fixture_rival_buyer":
             blk = rng.choice(
-                ["NR-U1", "NR-U2", "NR-V1", "NR-L3", "ES-B4"],
-                p=[0.25, 0.25, 0.20, 0.15, 0.15],
+                ["NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4", "WS-C2", "ES-B4", "SS-D1"],
+                p=[0.16, 0.16, 0.14, 0.10, 0.10, 0.13, 0.13, 0.12],
             )
         elif arch == "junior_accompanied":
-            blk = rng.choice(["ES-B4", "WS-C2", "NR-U1"], p=[0.55, 0.25, 0.20])
+            blk = rng.choice(
+                ["ES-B4", "WS-C2", "SS-D1", "NR-U1", "NR-L3"],
+                p=[0.30, 0.25, 0.20, 0.15, 0.10],
+            )
         else:
             blk = rng.choice(all_block_ids)
         preferred_blocks.append(blk)
@@ -313,17 +316,6 @@ def generate_synthetic_data(
                 group_counter += 1
         else:
             companion_groups.append(None)
-
-    group_series = pd.Series(companion_groups)
-    for g in group_series.dropna().unique():
-        matches = group_series[group_series == g].index.tolist()
-        if len(matches) == 1 and matches[0] + 1 < n_supporters:
-            n_extra = int(rng.choice([1, 2]))
-            for offset in range(1, n_extra + 1):
-                target_idx = matches[0] + offset
-                if supporters_df.loc[target_idx, "archetype"] != "international_remote":
-                    companion_groups[target_idx] = g
-                    preferred_blocks[target_idx] = preferred_blocks[matches[0]]
 
     supporters_df["preferred_block_id"] = preferred_blocks
     supporters_df["companion_group_id"] = companion_groups

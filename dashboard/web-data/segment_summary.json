@@ -1,10 +1,44 @@
 [
   {
-    "supporter_segment": "international_low_attendance",
+    "supporter_segment": "home_supporter",
+    "membership_tier": "basic",
+    "supporters": 245,
+    "avg_matches": 3.0,
+    "opt_in_group_referrals": 66
+  },
+  {
+    "supporter_segment": "home_supporter",
+    "membership_tier": "core",
+    "supporters": 689,
+    "avg_matches": 2.55,
+    "opt_in_group_referrals": 196
+  },
+  {
+    "supporter_segment": "home_supporter",
+    "membership_tier": "junior",
+    "supporters": 308,
+    "avg_matches": 4.18,
+    "opt_in_group_referrals": 85
+  },
+  {
+    "supporter_segment": "home_supporter",
+    "membership_tier": "plus",
+    "supporters": 405,
+    "avg_matches": 2.48,
+    "opt_in_group_referrals": 107
+  },
+  {
+    "supporter_segment": "home_supporter",
+    "membership_tier": "pro",
+    "supporters": 296,
+    "avg_matches": 2.48,
+    "opt_in_group_referrals": 96
+  },
+  {
+    "supporter_segment": "international",
     "membership_tier": "international",
     "supporters": 226,
     "avg_matches": 0.15,
-    "avg_consultation_weight": 0.15,
     "opt_in_group_referrals": 74
   },
   {
@@ -12,7 +46,6 @@
     "membership_tier": "basic",
     "supporters": 68,
     "avg_matches": 10.13,
-    "avg_consultation_weight": 1.0,
     "opt_in_group_referrals": 18
   },
   {
@@ -20,7 +53,6 @@
     "membership_tier": "core",
     "supporters": 182,
     "avg_matches": 9.93,
-    "avg_consultation_weight": 1.0,
     "opt_in_group_referrals": 59
   },
   {
@@ -28,7 +60,6 @@
     "membership_tier": "plus",
     "supporters": 319,
     "avg_matches": 9.99,
-    "avg_consultation_weight": 1.0,
     "opt_in_group_referrals": 103
   },
   {
@@ -36,95 +67,27 @@
     "membership_tier": "pro",
     "supporters": 244,
     "avg_matches": 9.94,
-    "avg_consultation_weight": 1.0,
     "opt_in_group_referrals": 71
   },
   {
-    "supporter_segment": "returning_home_supporter",
+    "supporter_segment": "recurring_single_fixture",
     "membership_tier": "basic",
-    "supporters": 245,
-    "avg_matches": 3.0,
-    "avg_consultation_weight": 0.65,
-    "opt_in_group_referrals": 66
-  },
-  {
-    "supporter_segment": "returning_home_supporter",
-    "membership_tier": "core",
-    "supporters": 525,
-    "avg_matches": 3.03,
-    "avg_consultation_weight": 0.65,
-    "opt_in_group_referrals": 147
-  },
-  {
-    "supporter_segment": "returning_home_supporter",
-    "membership_tier": "junior",
-    "supporters": 308,
-    "avg_matches": 4.18,
-    "avg_consultation_weight": 0.65,
-    "opt_in_group_referrals": 85
-  },
-  {
-    "supporter_segment": "returning_home_supporter",
-    "membership_tier": "plus",
-    "supporters": 303,
-    "avg_matches": 2.97,
-    "avg_consultation_weight": 0.65,
-    "opt_in_group_referrals": 84
-  },
-  {
-    "supporter_segment": "returning_home_supporter",
-    "membership_tier": "pro",
-    "supporters": 223,
-    "avg_matches": 2.96,
-    "avg_consultation_weight": 0.65,
-    "opt_in_group_referrals": 66
+    "supporters": 289,
+    "avg_matches": 1.0,
+    "opt_in_group_referrals": 92
   },
   {
     "supporter_segment": "season_card_holder",
     "membership_tier": "season_card",
     "supporters": 1101,
     "avg_matches": 12.0,
-    "avg_consultation_weight": 1.0,
     "opt_in_group_referrals": 310
-  },
-  {
-    "supporter_segment": "single_fixture_rival_free_basic",
-    "membership_tier": "basic",
-    "supporters": 289,
-    "avg_matches": 1.0,
-    "avg_consultation_weight": 0.1,
-    "opt_in_group_referrals": 92
   },
   {
     "supporter_segment": "single_or_rare_buyer",
     "membership_tier": "basic",
     "supporters": 128,
     "avg_matches": 1.0,
-    "avg_consultation_weight": 0.3,
     "opt_in_group_referrals": 32
-  },
-  {
-    "supporter_segment": "single_or_rare_buyer",
-    "membership_tier": "core",
-    "supporters": 164,
-    "avg_matches": 1.0,
-    "avg_consultation_weight": 0.3,
-    "opt_in_group_referrals": 49
-  },
-  {
-    "supporter_segment": "single_or_rare_buyer",
-    "membership_tier": "plus",
-    "supporters": 102,
-    "avg_matches": 1.0,
-    "avg_consultation_weight": 0.3,
-    "opt_in_group_referrals": 23
-  },
-  {
-    "supporter_segment": "single_or_rare_buyer",
-    "membership_tier": "pro",
-    "supporters": 73,
-    "avg_matches": 1.0,
-    "avg_consultation_weight": 0.3,
-    "opt_in_group_referrals": 30
   }
 ]
