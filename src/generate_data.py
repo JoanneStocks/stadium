@@ -361,13 +361,14 @@ def generate_synthetic_data(
             chosen_idx = rng.choice(len(fixtures_df), size=n_matches, replace=False)
             attended = fixtures_df.iloc[np.sort(chosen_idx)]
 
+        fixed_season_row = int(rng.integers(1, 28))
         for _, fx in attended.iterrows():
             blk_used = (
                 pref_blk
                 if (arch in ("season_holder", "match_by_match_regular") or rng.random() < 0.70)
                 else rng.choice(all_block_ids)
             )
-            row_num = int(rng.integers(1, 28))
+            row_num = fixed_season_row if arch == "season_holder" else int(rng.integers(1, 28))
             tier = sup["membership_tier"]
             is_nr_high_demand = blk_used in ("NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4")
             if tier == "season_card":

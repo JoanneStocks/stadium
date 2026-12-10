@@ -324,7 +324,7 @@ function renderStandChart(blocks) {
     }
     const item = standMap.get(stand);
     item.capacity += Number(b.capacity ?? 0);
-    item.regulars += Number(b.non_sc_regulars_8plus ?? b.missed_regulars_8plus ?? 0);
+    item.regulars += Number(b.hidden_regular_supporters ?? 0);
     if (typeof b.ht_womens_est_wait_mins === "number") {
       item.waits.push(b.ht_womens_est_wait_mins);
     }
@@ -391,6 +391,20 @@ function renderStandChart(blocks) {
   });
 }
 
+
+function formatSegmentLabel(raw) {
+  if (!raw) return "unknown";
+  const labels = {
+    season_card_holder: "Season Card Holder",
+    non_season_card_regular: "Regular Match Buyer (8+)",
+    home_supporter: "Home Supporter",
+    recurring_single_fixture: "Recurring Single Fixture",
+    single_or_rare_buyer: "Single-Match Buyer (Basic)",
+    international: "International",
+  };
+  return labels[raw] ?? String(raw).replaceAll("_", " ");
+}
+
 function renderSegmentChart(segments) {
   const container = document.getElementById("segment-bar-chart");
   const readout = document.getElementById("segment-chart-readout");
@@ -439,7 +453,7 @@ function renderSegmentChart(segments) {
     .map((r) => {
       const val = getVal(r);
       const pct = Math.max(4, Math.round((val / maxVal) * 100));
-      const label = r.segment.replaceAll("_", " ");
+      const label = formatSegmentLabel(r.segment);
       const valText =
         activeSegMetric === "opt_ins"
           ? `${r.optIns.toLocaleString()} opt-ins`

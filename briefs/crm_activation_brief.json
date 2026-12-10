@@ -15,7 +15,7 @@
   },
   "audience_hygiene_handoff": {
     "cohort": "Single-Fixture Free/Basic Rival Buyers (e.g., 1-match Arsenal fixture pattern)",
-    "count": 294,
+    "count": 295,
     "recommended_crm_input_action": "Flag for monitoring repeat-season single-team purchases and keep home-stand relocation outreach focused on regular home ticket buyers."
   },
   "facility_and_matchday_handoff": {
@@ -35,7 +35,7 @@
       {
         "block_id": "NR-V1",
         "stand": "North River Stand",
-        "ht_womens_est_wait_mins": 6.0,
+        "ht_womens_est_wait_mins": 6.1,
         "portable_unit_candidate": "Carpark Gate 5"
       },
       {
