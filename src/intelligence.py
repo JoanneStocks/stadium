@@ -7,23 +7,22 @@ import pandas as pd
 import numpy as np
 
 
-def clean_value(val):
-    if val is None:
+def _clean_value(val):
+    if val is None or pd.isna(val):
         return None
-    if isinstance(val, float) and math.isnan(val):
+    if isinstance(val, float) and (math.isnan(val) or math.isinf(val)):
         return None
     return val
 
 
-def records_from_dataframe(df) -> list[dict]:
-    rows = df.to_dict(orient="records")
+def _records_from_dataframe(df: pd.DataFrame) -> list[dict]:
     return [
-        {key: clean_value(value) for key, value in row.items()}
-        for row in rows
+        {key: _clean_value(value) for key, value in row.items()}
+        for row in df.to_dict(orient="records")
     ]
 
 
-def write_json(path: Path, payload) -> None:
+def _write_json(path: Path, payload) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, allow_nan=False)
@@ -235,7 +234,7 @@ def run_intelligence(
     block_df.to_csv(in_path / "block_intelligence.csv", index=False)
     sup_df.to_csv(in_path / "supporter_segments.csv", index=False)
 
- # Export dashboard-ready JSONs with clean null values (no NaN)
+# Export dashboard-ready JSONs with clean null values (no NaN)
     _write_json(
         dash_path / "block_intelligence.json",
         _records_from_dataframe(block_df),
@@ -262,7 +261,6 @@ def run_intelligence(
         "supporter_segments": sup_df,
         "segment_summary": segment_summary,
     }
-
 
 if __name__ == "__main__":
     outputs = run_intelligence()
