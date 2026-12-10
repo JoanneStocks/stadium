@@ -150,6 +150,25 @@ function renderKPIs(blocks, brief) {
   document.getElementById("kpi-peak-wait").textContent = `${avgWait.toFixed(1)} mins`;
   document.getElementById("kpi-rival-buyers").textContent = rivalCount;
   document.getElementById("kpi-consented-referrals").textContent = groupOptIns;
+
+  const totalStadiumCap = blocks.reduce((sum, b) => sum + Number(b.capacity ?? 0), 0);
+  const scopedCap = scopedBlocks.reduce((sum, b) => sum + Number(b.capacity ?? 0), 0);
+  const capLabelEl = document.getElementById("capacity-label");
+  const capValueEl = document.getElementById("capacity-value");
+  const capDetailEl = document.getElementById("capacity-detail");
+  if (capLabelEl && capValueEl && capDetailEl) {
+    if (standFilter === "ALL") {
+      capLabelEl.textContent = "Total Stadium Sample Capacity";
+      capValueEl.textContent = `${totalStadiumCap.toLocaleString()} seats`;
+      capDetailEl.textContent = `North 1,000 · South 1,000 · East 2,000 · West 2,000 (${groupOptIns.toLocaleString()} fan-group opt-ins)`;
+    } else {
+      const sharePct = totalStadiumCap > 0 ? Math.round((scopedCap / totalStadiumCap) * 100) : 0;
+      capLabelEl.textContent = `${standLabel} Capacity`;
+      capValueEl.textContent = `${scopedCap.toLocaleString()} seats (${sharePct}% of ${totalStadiumCap.toLocaleString()})`;
+      capDetailEl.textContent = `Stadium total: ${totalStadiumCap.toLocaleString()} seats · ${groupOptIns.toLocaleString()} fan-group opt-ins across stadium`;
+    }
+  }
+
 }
 
 function renderBlocksTable(blocks) {

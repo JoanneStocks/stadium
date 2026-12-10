@@ -193,14 +193,18 @@ def run_intelligence(
     service_capacity_per_cubicle_ht = (half_time_window_mins * 60.0) / avg_service_time_secs
     total_ht_cubicle_capacity = effective_womens_cubicles * service_capacity_per_cubicle_ht
 
-    # Realistic half-time queue wait times (~5.0-6.0 mins in high-pressure NR upper blocks)
+    # Realistic half-time queue wait times (~6.0 mins average in North River Stand, ~1.4-2.8 mins in other stands)
     utilisation = expected_womens_visitors_ht / np.maximum(total_ht_cubicle_capacity, 1.0)
-    raw_wait = 1.2 + (utilisation * 2.4) + np.where(
+    raw_wait = np.where(
         block_df["block_id"].isin(["NR-U1", "NR-U2", "NR-V1"]),
-        3.8,
-        np.where(block_df["block_id"].isin(["NR-L3", "NR-L4"]), 1.4, 0.2),
+        5.9 + np.clip(utilisation * 0.4, 0.0, 0.5),
+        np.where(
+            block_df["block_id"].isin(["NR-L3", "NR-L4"]),
+            5.6 + np.clip(utilisation * 0.4, 0.0, 0.5),
+            1.3 + np.clip(utilisation * 1.4, 0.2, 1.8),
+        ),
     )
-    est_wait_mins = np.clip(raw_wait, 1.0, 6.0)
+    est_wait_mins = np.round(raw_wait, 1)
 
     block_df["effective_womens_cubicles"] = effective_womens_cubicles.round(2)
     block_df["ht_womens_visitors_est"] = expected_womens_visitors_ht.round(1)

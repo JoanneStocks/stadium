@@ -1,9 +1,9 @@
 block_id,stand,tier_level,is_away_change_affected,proposed_relocation_block,capacity,roof_covered,safe_standing,front_row_unobstructed,steward_line_obstruction_risk,goal_netting_sightline_issue,concourse_womens_cubicles,concourse_mens_cubicles,concourse_accessible_cubicles,womens_cubicle_out_of_service_prob,nearby_gate,fan_zone_access,portable_unit_candidate
-NR-U1,North River Stand,Upper,True,NR-L3,420,True,True,True,Low,False,6,8,1,0.3333333333333333,Gate 4,Moderate (3 min walk),Carpark Gate 4
-NR-U2,North River Stand,Upper,True,NR-L4,450,True,True,True,Low,False,6,8,1,0.3333333333333333,Gate 4,Moderate (3 min walk),Carpark Gate 4
-NR-V1,North River Stand,Upper,True,NR-L4,380,True,True,True,Low,True,6,7,1,0.3333333333333333,Gate 5,Close (2 min walk),Carpark Gate 5
-NR-L3,North River Stand,Lower,True,,500,False,False,False,High,True,6,9,1,0.16666666666666666,Gate 4,Close (2 min walk),Carpark Gate 4
-NR-L4,North River Stand,Lower,True,,520,False,False,False,High,True,6,9,1,0.16666666666666666,Gate 5,Close (2 min walk),Carpark Gate 5
-WS-C2,West Stand,Lower,False,,600,True,False,False,Medium,False,12,14,3,0.08,Gate 1,Direct,None Required
-ES-B4,East Stand,Lower,False,,550,True,False,False,Medium,False,10,12,2,0.1,Gate 7,Moderate (4 min walk),Gate 7 Concourse Courtyard
-SS-D1,South Stand,Upper,False,,480,True,False,True,Low,False,8,10,2,0.12,Gate 9,Distant (7 min walk),None Required
+NR-U1,North River Stand,Upper,True,NR-L3,180,True,True,True,Low,False,6,8,1,0.3333333333333333,Gate 4,Moderate (3 min walk),Carpark Gate 4
+NR-U2,North River Stand,Upper,True,NR-L4,200,True,True,True,Low,False,6,8,1,0.3333333333333333,Gate 4,Moderate (3 min walk),Carpark Gate 4
+NR-V1,North River Stand,Upper,True,NR-L4,160,True,True,True,Low,True,6,7,1,0.3333333333333333,Gate 5,Close (2 min walk),Carpark Gate 5
+NR-L3,North River Stand,Lower,True,,230,False,False,False,High,True,6,9,1,0.16666666666666666,Gate 4,Close (2 min walk),Carpark Gate 4
+NR-L4,North River Stand,Lower,True,,230,False,False,False,High,True,6,9,1,0.16666666666666666,Gate 5,Close (2 min walk),Carpark Gate 5
+WS-C2,West Stand,Lower,False,,2000,True,False,False,Medium,False,12,14,3,0.08,Gate 1,Direct,None Required
+ES-B4,East Stand,Lower,False,,2000,True,False,False,Medium,False,10,12,2,0.1,Gate 7,Moderate (4 min walk),Gate 7 Concourse Courtyard
+SS-D1,South Stand,Upper,False,,1000,True,False,True,Low,False,8,10,2,0.12,Gate 9,Distant (7 min walk),None Required

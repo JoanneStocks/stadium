@@ -27,7 +27,7 @@ def generate_synthetic_data(
             "tier_level": "Upper",
             "is_away_change_affected": True,
             "proposed_relocation_block": "NR-L3",
-            "capacity": 420,
+            "capacity": 180,
             "roof_covered": True,
             "safe_standing": True,
             "front_row_unobstructed": True,
@@ -47,7 +47,7 @@ def generate_synthetic_data(
             "tier_level": "Upper",
             "is_away_change_affected": True,
             "proposed_relocation_block": "NR-L4",
-            "capacity": 450,
+            "capacity": 200,
             "roof_covered": True,
             "safe_standing": True,
             "front_row_unobstructed": True,
@@ -67,7 +67,7 @@ def generate_synthetic_data(
             "tier_level": "Upper",
             "is_away_change_affected": True,
             "proposed_relocation_block": "NR-L4",
-            "capacity": 380,
+            "capacity": 160,
             "roof_covered": True,
             "safe_standing": True,
             "front_row_unobstructed": True,
@@ -87,7 +87,7 @@ def generate_synthetic_data(
             "tier_level": "Lower",
             "is_away_change_affected": True,
             "proposed_relocation_block": None,
-            "capacity": 500,
+            "capacity": 230,
             "roof_covered": False,
             "safe_standing": False,
             "front_row_unobstructed": False,
@@ -107,7 +107,7 @@ def generate_synthetic_data(
             "tier_level": "Lower",
             "is_away_change_affected": True,
             "proposed_relocation_block": None,
-            "capacity": 520,
+            "capacity": 230,
             "roof_covered": False,
             "safe_standing": False,
             "front_row_unobstructed": False,
@@ -128,7 +128,7 @@ def generate_synthetic_data(
             "tier_level": "Lower",
             "is_away_change_affected": False,
             "proposed_relocation_block": None,
-            "capacity": 600,
+            "capacity": 2000,
             "roof_covered": True,
             "safe_standing": False,
             "front_row_unobstructed": False,
@@ -149,7 +149,7 @@ def generate_synthetic_data(
             "tier_level": "Lower",
             "is_away_change_affected": False,
             "proposed_relocation_block": None,
-            "capacity": 550,
+            "capacity": 2000,
             "roof_covered": True,
             "safe_standing": False,
             "front_row_unobstructed": False,
@@ -170,7 +170,7 @@ def generate_synthetic_data(
             "tier_level": "Upper",
             "is_away_change_affected": False,
             "proposed_relocation_block": None,
-            "capacity": 480,
+            "capacity": 1000,
             "roof_covered": True,
             "safe_standing": False,
             "front_row_unobstructed": True,
@@ -213,7 +213,11 @@ def generate_synthetic_data(
     # 3. Supporters table (basic, core, pro, plus, junior, international, season_card)
     tiers = ["season_card", "pro", "plus", "core", "basic", "junior", "international"]
     tier_probs = [0.24, 0.12, 0.16, 0.20, 0.16, 0.07, 0.05]
-    membership_tiers = rng.choice(tiers, size=n_supporters, p=tier_probs)
+    membership_tiers = rng.choice(tiers, size=n_supporters, p=np.asarray(tier_probs, dtype=float) / np.sum(tier_probs, dtype=float))
+
+    def _p(vals):
+        arr = np.asarray(vals, dtype=float)
+        return arr / arr.sum()
 
     archetypes = []
     for t in membership_tiers:
@@ -225,29 +229,29 @@ def generate_synthetic_data(
             archetypes.append("junior_accompanied")
         elif t in ("pro", "plus"):
             archetypes.append(
-                rng.choice(["match_by_match_regular", "home_occasional"], p=[0.42, 0.58])
+                rng.choice(["match_by_match_regular", "home_occasional"], p=_p([0.42, 0.58]))
             )
         elif t == "core":
             archetypes.append(
-                rng.choice(["match_by_match_regular", "home_occasional"], p=[0.22, 0.78])
+                rng.choice(["match_by_match_regular", "home_occasional"], p=_p([0.22, 0.78]))
             )
         else:  # basic
             archetypes.append(
                 rng.choice(
                     ["single_fixture_rival_buyer", "home_occasional", "match_by_match_regular"],
-                    p=[0.45, 0.45, 0.10],
+                    p=_p([0.45, 0.45, 0.10]),
                 )
             )
 
     profile_labels = rng.choice(
         ["female", "male", "non_binary_or_other", "prefer_not_to_say"],
         size=n_supporters,
-        p=[0.28, 0.62, 0.03, 0.07],
+        p=_p([0.28, 0.62, 0.03, 0.07]),
     )
     womens_facility_sim = rng.choice(
         [True, False],
         size=n_supporters,
-        p=[0.28, 0.72],
+        p=_p([0.28, 0.72]),
     )
 
     supporters_df = pd.DataFrame(
@@ -258,23 +262,23 @@ def generate_synthetic_data(
             "profile_sex_or_gender_label": profile_labels,
             "estimated_womens_facility_user": womens_facility_sim,
             "local_nottingham_area": rng.choice(
-                [True, False], size=n_supporters, p=[0.68, 0.32]
+                [True, False], size=n_supporters, p=_p([0.68, 0.32])
             ),
             "accessibility_or_weather_sensitive": rng.choice(
-                [True, False], size=n_supporters, p=[0.18, 0.82]
+                [True, False], size=n_supporters, p=_p([0.18, 0.82])
             ),
             "consent_marketing": rng.choice(
-                [True, False], size=n_supporters, p=[0.74, 0.26]
+                [True, False], size=n_supporters, p=_p([0.74, 0.26])
             ),
             "consent_supporter_groups": rng.choice(
-                [True, False], size=n_supporters, p=[0.28, 0.72]
+                [True, False], size=n_supporters, p=_p([0.28, 0.72])
             ),
         }
     )
 
     intl_mask = supporters_df["membership_tier"] == "international"
     supporters_df.loc[intl_mask, "local_nottingham_area"] = rng.choice(
-        [True, False], size=intl_mask.sum(), p=[0.05, 0.95]
+        [True, False], size=intl_mask.sum(), p=_p([0.05, 0.95])
     )
 
     affected_blocks = ["NR-U1", "NR-U2", "NR-V1"]
@@ -289,22 +293,22 @@ def generate_synthetic_data(
         if arch == "season_holder":
             blk = rng.choice(
                 ["NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4", "WS-C2", "ES-B4", "SS-D1"],
-                p=[0.16, 0.16, 0.14, 0.10, 0.08, 0.14, 0.11, 0.11],
+                p=_p([0.16, 0.16, 0.14, 0.10, 0.08, 0.14, 0.11, 0.11]),
             )
         elif arch == "match_by_match_regular":
             blk = rng.choice(
                 ["NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4", "WS-C2", "ES-B4", "SS-D1"],
-                p=[0.18, 0.18, 0.14, 0.10, 0.08, 0.12, 0.10, 0.10],
+                p=_p([0.18, 0.18, 0.14, 0.10, 0.08, 0.12, 0.10, 0.10]),
             )
         elif arch == "single_fixture_rival_buyer":
             blk = rng.choice(
                 ["NR-U1", "NR-U2", "NR-V1", "NR-L3", "NR-L4", "WS-C2", "ES-B4", "SS-D1"],
-                p=[0.16, 0.16, 0.14, 0.10, 0.10, 0.13, 0.13, 0.12],
+                p=_p([0.16, 0.16, 0.14, 0.10, 0.10, 0.13, 0.13, 0.12]),
             )
         elif arch == "junior_accompanied":
             blk = rng.choice(
                 ["ES-B4", "WS-C2", "SS-D1", "NR-U1", "NR-L3"],
-                p=[0.30, 0.25, 0.20, 0.15, 0.10],
+                p=_p([0.30, 0.25, 0.20, 0.15, 0.10]),
             )
         else:
             blk = rng.choice(all_block_ids)

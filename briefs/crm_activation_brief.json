@@ -3,8 +3,8 @@
   "data_disclaimer": "Synthetic demonstration dataset; no live club data.",
   "consultation_handoff": {
     "target_cohort": "Non-Season-Card Match-by-Match Regulars in Away-Affected Upper Blocks",
-    "estimated_missed_supporters_if_season_card_only": 628,
-    "recurring_companion_groups_to_preserve": 291,
+    "estimated_missed_supporters_if_season_card_only": 551,
+    "recurring_companion_groups_to_preserve": 249,
     "blocks_losing_roof_cover_under_proposal": [
       "NR-U1",
       "NR-U2",
@@ -15,7 +15,7 @@
   },
   "audience_hygiene_handoff": {
     "cohort": "Single-Fixture Free/Basic Rival Buyers (e.g., 1-match Arsenal fixture pattern)",
-    "count": 289,
+    "count": 290,
     "recommended_crm_input_action": "Flag for monitoring repeat-season single-team purchases and keep home-stand relocation outreach focused on regular home ticket buyers."
   },
   "facility_and_matchday_handoff": {
@@ -23,19 +23,31 @@
       {
         "block_id": "NR-U1",
         "stand": "North River Stand",
-        "ht_womens_est_wait_mins": 6.0,
+        "ht_womens_est_wait_mins": 6.1,
         "portable_unit_candidate": "Carpark Gate 4"
       },
       {
         "block_id": "NR-U2",
         "stand": "North River Stand",
-        "ht_womens_est_wait_mins": 6.0,
+        "ht_womens_est_wait_mins": 6.1,
         "portable_unit_candidate": "Carpark Gate 4"
       },
       {
         "block_id": "NR-V1",
         "stand": "North River Stand",
-        "ht_womens_est_wait_mins": 6.0,
+        "ht_womens_est_wait_mins": 6.1,
+        "portable_unit_candidate": "Carpark Gate 5"
+      },
+      {
+        "block_id": "NR-L3",
+        "stand": "North River Stand",
+        "ht_womens_est_wait_mins": 5.7,
+        "portable_unit_candidate": "Carpark Gate 4"
+      },
+      {
+        "block_id": "NR-L4",
+        "stand": "North River Stand",
+        "ht_womens_est_wait_mins": 5.7,
         "portable_unit_candidate": "Carpark Gate 5"
       }
     ],
