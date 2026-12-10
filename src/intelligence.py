@@ -9,6 +9,7 @@ import pandas as pd
 import numpy as np
 
 
+
 def _clean_value(val):
     if val is None or pd.isna(val):
         return None
