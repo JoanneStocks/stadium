@@ -4,36 +4,26 @@ import json
 import math
 from pathlib import Path
 import pandas as pd
-
 import numpy as np
 
-# Replace NaN with None so Python serialises them as valid JSON `null`
-block_records = block_summary.replace({np.nan: None}).to_dict(orient="records")
-segment_records = segment_summary.replace({np.nan: None}).to_dict(orient="records")
 
-with open(f"{dashboard_data_dir}/block_intelligence.json", "w") as f:
-    json.dump(block_records, f, indent=2, allow_nan=False)
-
-with open(f"{dashboard_data_dir}/segment_summary.json", "w") as f:
-    json.dump(segment_records, f, indent=2, allow_nan=False)
-
-
-def _clean_value(val):
-    if val is None or pd.isna(val):
+def clean_value(val):
+    if val is None:
         return None
-    if isinstance(val, float) and (math.isnan(val) or math.isinf(val)):
+    if isinstance(val, float) and math.isnan(val):
         return None
     return val
 
 
-def _records_from_dataframe(df: pd.DataFrame) -> list[dict]:
+def records_from_dataframe(df) -> list[dict]:
+    rows = df.to_dict(orient="records")
     return [
-        {key: _clean_value(value) for key, value in row.items()}
-        for row in df.to_dict(orient="records")
+        {key: clean_value(value) for key, value in row.items()}
+        for row in rows
     ]
 
 
-def _write_json(path: Path, payload) -> None:
+def write_json(path: Path, payload) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, allow_nan=False)
