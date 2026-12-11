@@ -355,3 +355,23 @@
   font-size: 0.84rem;
   color: var(--muted);
 }
+
+/* Fit all #blocks-table columns without horizontal scroll */
+.container, .main-content, main { max-width: 1580px; width: 96%; }
+.table-wrap, .table-wrapper, .table-container { overflow-x: visible; }
+#blocks-table { width: 100%; max-width: 100%; table-layout: auto; border-collapse: collapse; }
+#blocks-table th, #blocks-table td { padding: 7px 6px; font-size: 0.8rem; white-space: normal; word-break: break-word; }
+
+/* Expand dashboard width and #blocks-table span */
+body > *, .container, .main-content, main, .dashboard-grid, .grid, .panel, .card { max-width: 100% !important; }
+body > .container, body > .main-content, main { width: 98% !important; max-width: 1800px !important; margin-left: auto !important; margin-right: auto !important; }
+.table-wrap, .table-wrapper, .table-container, [class*="table"] { overflow-x: visible !important; max-width: 100% !important; width: 100% !important; }
+#blocks-table { width: 100% !important; max-width: 100% !important; table-layout: auto !important; }
+#blocks-table th, #blocks-table td { padding: 7px 6px !important; font-size: 0.8rem !important; white-space: normal !important; }
+
+/* Full-bleed width and clean non-breaking words in #blocks-table */
+html, body, main, .container, .main-content, .dashboard-grid, .grid, .panel, .card { max-width: none !important; }
+body > .container, body > .main-content, main { width: 99% !important; margin-left: auto !important; margin-right: auto !important; }
+.table-wrap, .table-wrapper, .table-container, [class*="table"] { overflow-x: visible !important; max-width: 100% !important; width: 100% !important; }
+#blocks-table { width: 100% !important; max-width: 100% !important; table-layout: auto !important; }
+#blocks-table th, #blocks-table td { padding: 6px 6px !important; font-size: 0.78rem !important; white-space: normal !important; word-break: normal !important; overflow-wrap: normal !important; hyphens: none !important; }

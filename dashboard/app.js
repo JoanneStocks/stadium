@@ -246,11 +246,11 @@ function renderStandChart(blocks) {
   const activeStats =
     standChartSelected === "All Stands"
       ? standStats
-      : standStats.filter((s) => s.stand === standChartSelected);
+      : standStats.filter((st) => st.stand === standChartSelected);
 
-  const summaryCapacity = activeStats.reduce((sum, s) => sum + s.capacity, 0);
+  const summaryCapacity = activeStats.reduce((sum, st) => sum + st.capacity, 0);
   const summaryAvgWait = activeStats.length
-    ? activeStats.reduce((sum, s) => sum + s.avgWait, 0) / activeStats.length
+    ? activeStats.reduce((sum, st) => sum + st.avgWait, 0) / activeStats.length
     : 0;
 
   const readout = document.getElementById("stand-chart-readout");
@@ -263,50 +263,63 @@ function renderStandChart(blocks) {
 
   const noteText =
     standChartSelected === "North River Stand"
-      ? "North River Stand experiences elevated half-time queue wait times and roof-cover changes on upper blocks. Select another stand or All Stands to compare."
+      ? "North River Stand: elevated half-time women's queue waits and upper-block away-allocation changes."
       : standChartSelected === "All Stands"
-      ? "North River Stand experiences elevated half-time queue wait times due to facility pressure. Select individual stands below to inspect metrics."
+      ? "All Stands: North River shows the highest half-time queue pressure; select a stand below to compare."
       : `${standChartSelected}: ${activeStats[0]?.blocks?.length ?? 0} blocks · ${
           activeStats[0]?.affectedCount ?? 0
-        } away-change affected.`;
+        } away-change affected · standard concourse flow.`;
+
+  const isAlertAccent =
+    standChartMetric === "wait" || standChartSelected === "North River Stand";
+  const accentPrimary = isAlertAccent ? "#b91c1c" : "#15803d";
+  const accentTint = isAlertAccent ? "#fef2f2" : "#f0fdf4";
 
   const pills = ["All Stands", ...standNames].map((label) => {
     const shortLabel = label.replace(/ Stand$/i, "");
     const active = standChartSelected === label;
-    return `<button type="button" class="stand-pill-btn" data-stand="${label}" style="padding:7px 14px;border-radius:999px;border:1px solid ${
-      active ? "#2563eb" : "#e5e7eb"
-    };background:${active ? "#eff6ff" : "#f3f4f6"};color:${
+    return `<button type="button" class="stand-pill-btn" data-stand="${label}" style="padding:7px 14px;border-radius:999px;border:1.5px solid ${
+      active ? accentPrimary : "#e5e7eb"
+    };background:${active ? accentTint : "#f3f4f6"};color:${
       active ? "#111827" : "#374151"
     };font-weight:${active ? "600" : "500"};cursor:pointer;font-size:0.85rem;">${shortLabel}</button>`;
   });
 
   const maxMetric = Math.max(
     0.1,
-    ...standStats.map((s) =>
-      standChartMetric === "seats" ? s.capacity : s.avgWait
+    ...standStats.map((st) =>
+      standChartMetric === "seats" ? st.capacity : st.avgWait
     )
   );
 
   const bars = standStats
-    .map((s) => {
-      const val = standChartMetric === "seats" ? s.capacity : s.avgWait;
-      const pct = Math.max(4, Math.min(100, Math.round((val / maxMetric) * 100)));
+    .map((st) => {
+      const val = standChartMetric === "seats" ? st.capacity : st.avgWait;
+      const pct = Math.max(6, Math.min(100, Math.round((val / maxMetric) * 100)));
       const dimmed =
-        standChartSelected !== "All Stands" && standChartSelected !== s.stand;
+        standChartSelected !== "All Stands" && standChartSelected !== st.stand;
       const formattedVal =
         standChartMetric === "seats"
-          ? s.capacity.toLocaleString()
-          : `${s.avgWait.toFixed(1)}m`;
+          ? st.capacity.toLocaleString()
+          : `${st.avgWait.toFixed(1)}m`;
+      const barColor =
+        standChartMetric === "wait" && st.avgWait >= 4.0
+          ? "#b91c1c"
+          : standChartMetric === "wait"
+          ? "#15803d"
+          : st.stand === "North River Stand"
+          ? "#b91c1c"
+          : "#15803d";
 
       return `
         <div style="display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;min-width:72px;opacity:${
-          dimmed ? "0.45" : "1"
-        };">
+          dimmed ? "0.4" : "1"
+        };transition:opacity 0.15s ease;">
           <span style="font-size:0.75rem;font-variant-numeric:tabular-nums;color:#4b5563;">${formattedVal}</span>
-          <div style="width:100%;height:190px;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid #e5e7eb;padding-bottom:2px;">
-            <div style="width:42px;height:${pct}%;background:#1d63ed;border-radius:10px 10px 0 0;transition:height 0.2s ease;"></div>
+          <div style="width:100%;height:185px;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid #e5e7eb;padding-bottom:2px;">
+            <div style="width:42px;height:${pct}%;background:${barColor};border-radius:10px 10px 0 0;transition:height 0.2s ease,background-color 0.2s ease;"></div>
           </div>
-          <span style="font-size:0.8rem;color:#1f2937;text-align:center;">${s.stand}</span>
+          <span style="font-size:0.8rem;color:#1f2937;text-align:center;">${st.stand}</span>
         </div>
       `;
     })
@@ -317,33 +330,33 @@ function renderStandChart(blocks) {
       <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:12px;border-bottom:1px solid #e5e7eb;">
         <div>
           <div style="font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">SELECTED STAND</div>
-          <div style="font-size:1.35rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${standChartSelected}</div>
+          <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${standChartSelected}</div>
         </div>
         <div>
           <div style="font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">AVG HT WAIT</div>
-          <div style="font-size:1.35rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryAvgWait.toFixed(
+          <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryAvgWait.toFixed(
             1
           )} min</div>
         </div>
         <div>
           <div style="font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">TOTAL CAPACITY</div>
-          <div style="font-size:1.35rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryCapacity.toLocaleString()}</div>
+          <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryCapacity.toLocaleString()}</div>
         </div>
       </div>
-      <p style="margin:10px 0 0;font-size:0.875rem;color:#4b5563;line-height:1.45;">${noteText}</p>
+      <p style="margin:10px 0 0;font-size:0.875rem;color:#4b5563;line-height:1.45;min-height:2.9em;display:flex;align-items:center;">${noteText}</p>
     </div>
 
     <div style="font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;margin-bottom:8px;">SELECT METRIC</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;background:#f3f4f6;border-radius:999px;padding:3px;margin-bottom:16px;">
       <button type="button" data-metric="wait" style="padding:9px 14px;border-radius:999px;border:${
-        standChartMetric === "wait" ? "1.5px solid #2563eb" : "1.5px solid transparent"
+        standChartMetric === "wait" ? "1.5px solid #b91c1c" : "1.5px solid transparent"
       };background:${
     standChartMetric === "wait" ? "#ffffff" : "transparent"
   };color:#111827;font-weight:${
     standChartMetric === "wait" ? "600" : "500"
   };cursor:pointer;font-size:0.9rem;">Avg HT Women's Wait</button>
       <button type="button" data-metric="seats" style="padding:9px 14px;border-radius:999px;border:${
-        standChartMetric === "seats" ? "1.5px solid #2563eb" : "1.5px solid transparent"
+        standChartMetric === "seats" ? "1.5px solid #15803d" : "1.5px solid transparent"
       };background:${
     standChartMetric === "seats" ? "#ffffff" : "transparent"
   };color:#111827;font-weight:${
@@ -376,50 +389,151 @@ function renderStandChart(blocks) {
   });
 }
 
+let segChartMode = "supporters";
+let segChartFilter = "All";
+
 function renderSegmentChart(segments) {
   const container = document.getElementById("segment-bar-chart");
   if (!container) return;
 
   const list = Array.isArray(segments) ? segments : [];
-  const grouped = new Map();
+  const filtered =
+    segChartFilter === "All"
+      ? list
+      : list.filter((item) => (item.supporter_segment || item.segment || "") === segChartFilter);
 
-  for (const s of list) {
-    const label = s.supporter_segment || s.segment || "Unknown";
-    const count = Number(s.supporters ?? s.count ?? 0) || 0;
-    grouped.set(label, (grouped.get(label) || 0) + count);
+  const grouped = new Map();
+  for (const item of filtered) {
+    const label = item.supporter_segment || item.segment || "Unknown";
+    const cur = grouped.get(label) || { label, supporters: 0, referrals: 0, matchSum: 0, rows: 0 };
+    const sup = Number(item.supporters ?? item.count ?? 0) || 0;
+    const ref = Number(item.opt_in_group_referrals ?? 0) || 0;
+    const avgM = Number(item.avg_matches ?? 0) || 0;
+    cur.supporters += sup;
+    cur.referrals += ref;
+    cur.matchSum += avgM * Math.max(1, sup);
+    cur.rows += 1;
+    grouped.set(label, cur);
   }
 
-  const rows = Array.from(grouped.entries())
-    .map(([label, supporters]) => ({ label, supporters }))
-    .sort((a, b) => b.supporters - a.supporters);
-  const maxVal = Math.max(1, ...rows.map((r) => r.supporters));
+  const rows = Array.from(grouped.values()).map((r) => ({
+    ...r,
+    avgMatches: r.supporters > 0 ? r.matchSum / r.supporters : 0,
+  }));
+
+  const metricVal = (r) =>
+    segChartMode === "referrals" ? r.referrals : segChartMode === "matches" ? r.avgMatches : r.supporters;
+
+  rows.sort((a, b) => metricVal(b) - metricVal(a));
+
+  const totalSupporters = rows.reduce((acc, r) => acc + r.supporters, 0);
+  const totalReferrals = rows.reduce((acc, r) => acc + r.referrals, 0);
+  const weightedMatches =
+    totalSupporters > 0
+      ? rows.reduce((acc, r) => acc + r.avgMatches * r.supporters, 0) / totalSupporters
+      : 0;
 
   const readout = document.getElementById("segment-chart-readout");
   if (readout) {
-    readout.textContent = rows.length
-      ? `${rows.reduce((s, r) => s + r.supporters, 0).toLocaleString()} supporters across ${rows.length} segments`
-      : "No segment data";
+    readout.textContent = `${totalSupporters.toLocaleString()} supporters · ${totalReferrals.toLocaleString()} opt-in referrals`;
   }
 
-  if (!rows.length) {
-    container.innerHTML = '<p class="muted">No segment data available.</p>';
-    return;
-  }
+  const allSegmentNames = Array.from(
+    new Set(list.map((item) => item.supporter_segment || item.segment).filter(Boolean))
+  );
 
-  container.innerHTML = rows
+  const pills = ["All", ...allSegmentNames].map((name) => {
+    const active = segChartFilter === name;
+    const isAlert = name.includes("single") || name.includes("rival");
+    const borderCol = active ? (isAlert ? "#b91c1c" : "#15803d") : "#e5e7eb";
+    const bgCol = active ? (isAlert ? "#fef2f2" : "#f0fdf4") : "#f3f4f6";
+    return `<button type="button" data-seg-filter="${name}" style="padding:6px 12px;border-radius:999px;border:1.5px solid ${borderCol};background:${bgCol};color:#111827;font-weight:${
+      active ? "600" : "500"
+    };cursor:pointer;font-size:0.8rem;">${name}</button>`;
+  });
+
+  const maxVal = Math.max(0.1, ...rows.map((r) => metricVal(r)));
+  const bars = rows
     .map((r) => {
-      const pct = Math.max(2, Math.round((r.supporters / maxVal) * 100));
+      const val = metricVal(r);
+      const pct = Math.max(4, Math.min(100, Math.round((val / maxVal) * 100)));
+      const isAlert = r.label.includes("single") || r.label.includes("rival");
+      const barColor = isAlert ? "#b91c1c" : "#15803d";
+      const labelText =
+        segChartMode === "matches"
+          ? `${val.toFixed(1)} matches`
+          : val.toLocaleString();
       return `
-        <div class="bar-row" style="display:grid;grid-template-columns:170px 1fr auto;gap:10px;align-items:center;margin:8px 0;">
-          <span class="bar-label" style="font-size:0.875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${r.label}</span>
-          <div class="bar-track" style="background:rgba(148,163,184,0.2);border-radius:4px;height:14px;overflow:hidden;">
-            <div class="bar-fill" style="width:${pct}%;height:100%;background:#15803d;border-radius:4px;"></div>
+        <div style="display:grid;grid-template-columns:165px 1fr 84px;gap:10px;align-items:center;margin:8px 0;">
+          <span style="font-size:0.82rem;color:#1f2937;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${r.label}</span>
+          <div style="background:#f3f4f6;border-radius:999px;height:14px;overflow:hidden;">
+            <div style="width:${pct}%;height:100%;background:${barColor};border-radius:999px;transition:width 0.2s ease;"></div>
           </div>
-          <span class="bar-value" style="font-size:0.85rem;font-variant-numeric:tabular-nums;">${r.supporters.toLocaleString()}</span>
+          <span style="font-size:0.8rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#374151;text-align:right;">${labelText}</span>
         </div>
       `;
     })
     .join("");
+
+  container.innerHTML = `
+    <div style="background:#f5f6f8;border-radius:14px;padding:14px 16px;margin-bottom:14px;">
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-bottom:10px;border-bottom:1px solid #e5e7eb;">
+        <div>
+          <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">SUPPORTERS</div>
+          <div style="font-size:1.2rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${totalSupporters.toLocaleString()}</div>
+        </div>
+        <div>
+          <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">FAN GROUP OPT-INS</div>
+          <div style="font-size:1.2rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#15803d;margin-top:2px;">${totalReferrals.toLocaleString()}</div>
+        </div>
+        <div>
+          <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">AVG MATCHES</div>
+          <div style="font-size:1.2rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${weightedMatches.toFixed(1)}</div>
+        </div>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.82rem;color:#4b5563;min-height:2.4em;display:flex;align-items:center;">Green bars show regular supporter volume and opt-ins; red highlights one-off rival fixture patterns.</p>
+    </div>
+
+    <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;margin-bottom:6px;">SELECT METRIC</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);background:#f3f4f6;border-radius:999px;padding:3px;margin-bottom:12px;">
+      <button type="button" data-seg-mode="supporters" style="padding:7px 10px;border-radius:999px;border:${
+        segChartMode === "supporters" ? "1.5px solid #15803d" : "1.5px solid transparent"
+      };background:${segChartMode === "supporters" ? "#ffffff" : "transparent"};color:#111827;font-weight:${
+    segChartMode === "supporters" ? "600" : "500"
+  };cursor:pointer;font-size:0.82rem;">Supporters</button>
+      <button type="button" data-seg-mode="referrals" style="padding:7px 10px;border-radius:999px;border:${
+        segChartMode === "referrals" ? "1.5px solid #15803d" : "1.5px solid transparent"
+      };background:${segChartMode === "referrals" ? "#ffffff" : "transparent"};color:#111827;font-weight:${
+    segChartMode === "referrals" ? "600" : "500"
+  };cursor:pointer;font-size:0.82rem;">Fan Group Opt-Ins</button>
+      <button type="button" data-seg-mode="matches" style="padding:7px 10px;border-radius:999px;border:${
+        segChartMode === "matches" ? "1.5px solid #15803d" : "1.5px solid transparent"
+      };background:${segChartMode === "matches" ? "#ffffff" : "transparent"};color:#111827;font-weight:${
+    segChartMode === "matches" ? "600" : "500"
+  };cursor:pointer;font-size:0.82rem;">Avg Matches</button>
+    </div>
+
+    <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;margin-bottom:6px;">FILTER SEGMENT</div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+      ${pills.join("")}
+    </div>
+
+    <div>${bars || "<p class='muted'>No segments match filter.</p>"}</div>
+  `;
+
+  container.querySelectorAll("[data-seg-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      segChartMode = btn.getAttribute("data-seg-mode");
+      renderSegmentChart(list);
+    });
+  });
+
+  container.querySelectorAll("[data-seg-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      segChartFilter = btn.getAttribute("data-seg-filter");
+      renderSegmentChart(list);
+    });
+  });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
