@@ -237,10 +237,14 @@ function renderStandChart(blocks) {
     const avgWait = waits.length
       ? waits.reduce((a, b) => a + b, 0) / waits.length
       : 0;
+    const missedRegulars = sb.reduce(
+      (sum, b) => sum + (Number(b.non_sc_regulars_8plus ?? b.hidden_regular_supporters ?? 0) || 0),
+      0
+    );
     const affectedCount = sb.filter(
       (b) => b.affected_by_away_change ?? b.away_change_affected
     ).length;
-    return { stand, capacity, avgWait, affectedCount, blocks: sb };
+    return { stand, capacity, avgWait, missedRegulars, affectedCount, blocks: sb };
   });
 
   const activeStats =
@@ -252,26 +256,32 @@ function renderStandChart(blocks) {
   const summaryAvgWait = activeStats.length
     ? activeStats.reduce((sum, st) => sum + st.avgWait, 0) / activeStats.length
     : 0;
+  const summaryMissed = activeStats.reduce((sum, st) => sum + st.missedRegulars, 0);
 
   const readout = document.getElementById("stand-chart-readout");
   if (readout) {
-    readout.textContent =
-      standChartMetric === "seats"
-        ? `Seat Capacity · ${summaryCapacity.toLocaleString()} total seats`
-        : `Avg HT Women's Wait · ${summaryAvgWait.toFixed(1)} min avg`;
+    if (standChartMetric === "seats") {
+      readout.textContent = `Seat Capacity · ${summaryCapacity.toLocaleString()} total seats`;
+    } else if (standChartMetric === "wait") {
+      readout.textContent = `Avg HT Women's Wait · ${summaryAvgWait.toFixed(1)} min avg`;
+    } else {
+      readout.textContent = `Missed Regulars (8+) · ${summaryMissed.toLocaleString()} supporters`;
+    }
   }
 
   const noteText =
     standChartSelected === "North River Stand"
       ? "North River Stand: elevated half-time women's queue waits and upper-block away-allocation changes."
       : standChartSelected === "All Stands"
-      ? "All Stands: North River shows the highest half-time queue pressure; select a stand below to compare."
+      ? "All Stands: click a metric card or filter pill below to compare stands."
       : `${standChartSelected}: ${activeStats[0]?.blocks?.length ?? 0} blocks · ${
           activeStats[0]?.affectedCount ?? 0
-        } away-change affected · standard concourse flow.`;
+        } away-change affected · ${summaryMissed.toLocaleString()} missed regulars (8+).`;
 
   const isAlertAccent =
-    standChartMetric === "wait" || standChartSelected === "North River Stand";
+    standChartMetric === "wait" ||
+    standChartMetric === "missed" ||
+    standChartSelected === "North River Stand";
   const accentPrimary = isAlertAccent ? "#b91c1c" : "#15803d";
   const accentTint = isAlertAccent ? "#fef2f2" : "#f0fdf4";
 
@@ -285,28 +295,36 @@ function renderStandChart(blocks) {
     };font-weight:${active ? "600" : "500"};cursor:pointer;font-size:0.85rem;">${shortLabel}</button>`;
   });
 
-  const maxMetric = Math.max(
-    0.1,
-    ...standStats.map((st) =>
-      standChartMetric === "seats" ? st.capacity : st.avgWait
-    )
-  );
+  const metricVal = (st) =>
+    standChartMetric === "seats"
+      ? st.capacity
+      : standChartMetric === "wait"
+      ? st.avgWait
+      : st.missedRegulars;
+
+  const maxMetric = Math.max(0.1, ...standStats.map((st) => metricVal(st)));
 
   const bars = standStats
     .map((st) => {
-      const val = standChartMetric === "seats" ? st.capacity : st.avgWait;
+      const val = metricVal(st);
       const pct = Math.max(6, Math.min(100, Math.round((val / maxMetric) * 100)));
       const dimmed =
         standChartSelected !== "All Stands" && standChartSelected !== st.stand;
       const formattedVal =
         standChartMetric === "seats"
           ? st.capacity.toLocaleString()
-          : `${st.avgWait.toFixed(1)}m`;
-      const barColor =
-        standChartMetric === "wait" && st.avgWait >= 4.0
-          ? "#b91c1c"
           : standChartMetric === "wait"
-          ? "#15803d"
+          ? `${st.avgWait.toFixed(1)}m`
+          : st.missedRegulars.toLocaleString();
+      const barColor =
+        standChartMetric === "wait"
+          ? st.avgWait >= 4.0
+            ? "#b91c1c"
+            : "#15803d"
+          : standChartMetric === "missed"
+          ? st.missedRegulars > 0
+            ? "#b91c1c"
+            : "#15803d"
           : st.stand === "North River Stand"
           ? "#b91c1c"
           : "#15803d";
@@ -325,43 +343,47 @@ function renderStandChart(blocks) {
     })
     .join("");
 
+  const cardStyle = (key, activeBorder, activeBg) =>
+    `text-align:left;padding:10px 12px;border-radius:10px;border:1.5px solid ${
+      standChartMetric === key ? activeBorder : "transparent"
+    };background:${standChartMetric === key ? activeBg : "rgba(255,255,255,0.6)"};cursor:pointer;transition:all 0.15s ease;`;
+
   container.innerHTML = `
     <div style="background:#f5f6f8;border-radius:14px;padding:16px 18px;margin-bottom:16px;">
-      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:12px;border-bottom:1px solid #e5e7eb;">
-        <div>
-          <div style="font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">SELECTED STAND</div>
-          <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${standChartSelected}</div>
-        </div>
-        <div>
-          <div style="font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">AVG HT WAIT</div>
-          <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryAvgWait.toFixed(
-            1
-          )} min</div>
-        </div>
-        <div>
-          <div style="font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">TOTAL CAPACITY</div>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-bottom:12px;border-bottom:1px solid #e5e7eb;">
+        <button type="button" data-metric="wait" style="${cardStyle("wait", "#b91c1c", "#fef2f2")}">
+          <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">AVG HT WAIT (MINS)</div>
+          <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryAvgWait.toFixed(1)} min</div>
+        </button>
+        <button type="button" data-metric="seats" style="${cardStyle("seats", "#15803d", "#f0fdf4")}">
+          <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">TOTAL CAPACITY</div>
           <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryCapacity.toLocaleString()}</div>
-        </div>
+        </button>
+        <button type="button" data-metric="missed" style="${cardStyle("missed", "#b91c1c", "#fef2f2")}">
+          <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">MISSED REGULARS (8+)</div>
+          <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryMissed.toLocaleString()}</div>
+        </button>
       </div>
       <p style="margin:10px 0 0;font-size:0.875rem;color:#4b5563;line-height:1.45;min-height:2.9em;display:flex;align-items:center;">${noteText}</p>
     </div>
 
     <div style="font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;margin-bottom:8px;">SELECT METRIC</div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;background:#f3f4f6;border-radius:999px;padding:3px;margin-bottom:16px;">
-      <button type="button" data-metric="wait" style="padding:9px 14px;border-radius:999px;border:${
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);background:#f3f4f6;border-radius:999px;padding:3px;margin-bottom:16px;">
+      <button type="button" data-metric="wait" style="padding:8px 10px;border-radius:999px;border:${
         standChartMetric === "wait" ? "1.5px solid #b91c1c" : "1.5px solid transparent"
-      };background:${
-    standChartMetric === "wait" ? "#ffffff" : "transparent"
-  };color:#111827;font-weight:${
+      };background:${standChartMetric === "wait" ? "#ffffff" : "transparent"};color:#111827;font-weight:${
     standChartMetric === "wait" ? "600" : "500"
-  };cursor:pointer;font-size:0.9rem;">Avg HT Women's Wait</button>
-      <button type="button" data-metric="seats" style="padding:9px 14px;border-radius:999px;border:${
+  };cursor:pointer;font-size:0.84rem;">Avg HT Wait (mins)</button>
+      <button type="button" data-metric="seats" style="padding:8px 10px;border-radius:999px;border:${
         standChartMetric === "seats" ? "1.5px solid #15803d" : "1.5px solid transparent"
-      };background:${
-    standChartMetric === "seats" ? "#ffffff" : "transparent"
-  };color:#111827;font-weight:${
+      };background:${standChartMetric === "seats" ? "#ffffff" : "transparent"};color:#111827;font-weight:${
     standChartMetric === "seats" ? "600" : "500"
-  };cursor:pointer;font-size:0.9rem;">Seat Capacity</button>
+  };cursor:pointer;font-size:0.84rem;">Seat Capacity</button>
+      <button type="button" data-metric="missed" style="padding:8px 10px;border-radius:999px;border:${
+        standChartMetric === "missed" ? "1.5px solid #b91c1c" : "1.5px solid transparent"
+      };background:${standChartMetric === "missed" ? "#ffffff" : "transparent"};color:#111827;font-weight:${
+    standChartMetric === "missed" ? "600" : "500"
+  };cursor:pointer;font-size:0.84rem;">Missed Regulars (8+)</button>
     </div>
 
     <div style="font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;margin-bottom:8px;">FILTER STAND</div>
@@ -475,23 +497,28 @@ function renderSegmentChart(segments) {
     })
     .join("");
 
+  const segCardStyle = (modeKey) =>
+    `text-align:left;padding:10px 12px;border-radius:10px;border:1.5px solid ${
+      segChartMode === modeKey ? "#15803d" : "transparent"
+    };background:${segChartMode === modeKey ? "#f0fdf4" : "rgba(255,255,255,0.6)"};cursor:pointer;transition:all 0.15s ease;`;
+
   container.innerHTML = `
     <div style="background:#f5f6f8;border-radius:14px;padding:14px 16px;margin-bottom:14px;">
       <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-bottom:10px;border-bottom:1px solid #e5e7eb;">
-        <div>
+        <button type="button" data-seg-mode="supporters" style="${segCardStyle("supporters")}">
           <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">SUPPORTERS</div>
           <div style="font-size:1.2rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${totalSupporters.toLocaleString()}</div>
-        </div>
-        <div>
+        </button>
+        <button type="button" data-seg-mode="referrals" style="${segCardStyle("referrals")}">
           <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">FAN GROUP OPT-INS</div>
           <div style="font-size:1.2rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#15803d;margin-top:2px;">${totalReferrals.toLocaleString()}</div>
-        </div>
-        <div>
+        </button>
+        <button type="button" data-seg-mode="matches" style="${segCardStyle("matches")}">
           <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">AVG MATCHES</div>
           <div style="font-size:1.2rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${weightedMatches.toFixed(1)}</div>
-        </div>
+        </button>
       </div>
-      <p style="margin:8px 0 0;font-size:0.82rem;color:#4b5563;min-height:2.4em;display:flex;align-items:center;">Green bars show regular supporter volume and opt-ins; red highlights one-off rival fixture patterns.</p>
+      <p style="margin:8px 0 0;font-size:0.82rem;color:#4b5563;min-height:2.4em;display:flex;align-items:center;">Click any summary tile or pill above to switch metrics; green shows regular supporter volume and opt-ins, red highlights one-off rival fixture patterns.</p>
     </div>
 
     <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;margin-bottom:6px;">SELECT METRIC</div>
