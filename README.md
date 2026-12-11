@@ -1,3 +1,25 @@
+# Stadium Supporter & Facility Intelligence Prototype
+
+![Stadium KPIs & Block-Level Consultation Gap](assets/dashboard-top.png)
+
+![Behavioural Segmentation, Supporter Lookup & CRM Decision Brief](assets/dashboard-bottom.png)
+
+*Synthetic Stadium Supporter & Facility Intelligence Prototype · Built with Python, SQL/CSV & Static Web UI*
+
+## The Business Case & Problem I Wanted to Solve
+
+When organisations plan seating changes, stand reconfigurations, or facility improvements, consultation and audience segmentation often lean heavily on static account labels—such as who holds a Season Card in a given block or what membership tier sits on a profile. That misses a lot of real-world nuance.
+
+In practice, a supporter who buys match-by-match across most of a season in a specific upper block—often alongside the same friends or family—can be just as affected by seat or stand changes as a Season Card holder, yet never appear on a season-ticket consultation list. Conversely, a free or Basic account used once a season for a specific high-profile fixture (such as a local resident buying solely when a visiting rival team from their childhood town comes to play) looks very different in behaviour from a committed home regular, and treating both identically can skew consultation weighting or CRM journeys.
+
+There is also an operational and supporter-experience dimension that rarely gets joined up with audience data. Older stands often come with trade-offs around roof shelter, safe standing, unobstructed sightlines (such as front-row views blocked by goal netting or lower-tier steward and camera operator positioning), and concourse or toilet bottlenecks. Legacy stands can have limited women's toilet facilities with recurring out-of-service issues, creating longer half-time queues than in newer stands. Joining seat and block attributes with attendance helps surface where temporary relief—such as portable units near a nearby gate or fan zone—could ease pressure, alongside an explicit opt-in for supporters who welcome updates from affiliated supporter communities.
+
+## Alignment with Digital & Data Lead Scope
+
+- **Fan Data & Segmentation:** Joins behavioural match attendance and membership tiers with block-level facility data to identify overlooked non-Season-Card regulars (`551`), linked companion groups (`249`), and single-fixture rival buyers (`295`).
+- **Insight & Interactive Reporting:** Provides stand cross-filtering, dynamic KPIs, behavioural segmentation tables/charts, and single-supporter sales-window journey lookups.
+- **CRM & Data Activation:** Produces a CRM & Digital Manager decision brief covering consultation targeting, audience hygiene, and GDPR-gated supporter-group handoffs (`1,309` verified opt-ins).
+
 # Stadium Supporter & Facility Intelligence
 
 I built this prototype to explore how a Digital & Data Lead can use behavioural ticketing data, stand and concourse metadata, and consent-first data governance to make supporter consultations, matchday operations, and CRM decision-making more accurate.
