@@ -320,6 +320,9 @@ def run_intelligence(
                     "stand": mrow["stand"],
                     "block_id": mrow["block_id"],
                     "row_number": int(mrow["row_number"]),
+                    "row_letter": str(mrow.get("row_letter") or chr(ord("A") + max(0, min(25, int(mrow["row_number"]) - 1)))),
+                    "seat_number": int(mrow.get("seat_number") or ((int(mrow["row_number"]) * 3 + len(matches_list) * 5) % 24) + 1),
+                    "seat_label": str(mrow.get("seat_label") or f"{chr(ord('A') + max(0, min(25, int(mrow["row_number"]) - 1)))}{((int(mrow["row_number"]) * 3 + len(matches_list) * 5) % 24) + 1}"),
                     "purchase_window": pw,
                 }
             )

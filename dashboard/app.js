@@ -8,26 +8,29 @@ async function loadDashboard() {
       ? "/dashboard/web-data"
       : "web-data";
 
-    const [blocksRes, segmentsRes, briefRes] = await Promise.all([
+    const [blocksRes, segmentsRes, briefRes, profilesRes] = await Promise.all([
       fetch(`${basePath}/block_intelligence.json`),
       fetch(`${basePath}/segment_summary.json`),
       fetch(`${basePath}/crm_activation_brief.json`),
+      fetch(`${basePath}/supporter_profiles.json`),
     ]);
 
-    if (!blocksRes.ok || !segmentsRes.ok || !briefRes.ok) {
+    if (!blocksRes.ok || !segmentsRes.ok || !briefRes.ok || !profilesRes.ok) {
       throw new Error(
-        `JSON fetch failed (blocks=${blocksRes.status}, segments=${segmentsRes.status}, brief=${briefRes.status})`
+        `JSON fetch failed (blocks=${blocksRes.status}, segments=${segmentsRes.status}, brief=${briefRes.status}, profiles=${profilesRes.status})`
       );
     }
 
     blocksData = await blocksRes.json();
     segmentsData = await segmentsRes.json();
     briefData = await briefRes.json();
+    const profilesData = await profilesRes.json();
 
     renderKPIs(blocksData, briefData);
     renderBlocksTable(blocksData);
     renderSegmentsTable(segmentsData);
     renderBrief(briefData);
+    renderSupporterLookup(profilesData);
     renderStandChart(blocksData);
     renderSegmentChart(segmentsData);
   } catch (err) {
@@ -214,6 +217,59 @@ function renderBrief(brief) {
   `;
 }
 
+
+
+function renderSupporterLookup(profiles) {
+  const selectEl = document.getElementById("supporter-select");
+  const badgesEl = document.getElementById("supporter-summary-badges");
+  const tbodyEl = document.querySelector("#supporter-matches-table tbody");
+  if (!selectEl || !tbodyEl) return;
+
+  const list = Array.isArray(profiles) ? profiles : [];
+  if (!list.length) {
+    selectEl.innerHTML = `<option value="">No supporter profiles found</option>`;
+    return;
+  }
+
+  selectEl.innerHTML = list
+    .map(
+      (p) =>
+        `<option value="${p.supporter_id}">${p.supporter_id} (${p.membership_tier} · ${p.supporter_segment})</option>`
+    )
+    .join("");
+
+  const updateView = (supporterId) => {
+    const profile = list.find((p) => p.supporter_id === supporterId) || list[0];
+    if (badgesEl) {
+      badgesEl.innerHTML = `
+        <span class="badge">Tier: ${profile.membership_tier || "-"}</span>
+        <span class="badge">Segment: ${profile.supporter_segment || "-"}</span>
+        <span class="badge">Preferred Block: ${profile.preferred_block_id || "-"}</span>
+        <span class="badge">Matches: ${profile.matches_attended ?? 0}</span>
+        <span class="badge">Resale Purchases: ${profile.resale_purchases ?? 0}</span>
+      `;
+    }
+
+    const matches = Array.isArray(profile.matches) ? profile.matches : [];
+    tbodyEl.innerHTML = matches
+      .map((m) => {
+        const standBlock = [m.stand, m.block_id].filter(Boolean).join(" · ") || "-";
+        return `
+          <tr>
+            <td><strong>${m.fixture_id || "-"}</strong></td>
+            <td>${m.opponent || "-"}</td>
+            <td>${standBlock}</td>
+            <td><strong>${m.seat_label || "-"}</strong></td>
+            <td>${m.purchase_window || "-"}</td>
+          </tr>
+        `;
+      })
+      .join("");
+  };
+
+  selectEl.onchange = () => updateView(selectEl.value);
+  updateView(selectEl.value);
+}
 
 let standChartMetric = "seats";
 let standChartSelected = "All Stands";

@@ -14,7 +14,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 7,
+        "seat_label": "J7"
       },
       {
         "fixture_id": "FX-02",
@@ -23,7 +26,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 18,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "R",
+        "seat_number": 14,
+        "seat_label": "R14"
       },
       {
         "fixture_id": "FX-03",
@@ -32,7 +38,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 23,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "W",
+        "seat_number": 12,
+        "seat_label": "W12"
       },
       {
         "fixture_id": "FX-04",
@@ -41,7 +50,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 8,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "H",
+        "seat_number": 22,
+        "seat_label": "H22"
       },
       {
         "fixture_id": "FX-05",
@@ -50,7 +62,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "K",
+        "seat_number": 14,
+        "seat_label": "K14"
       },
       {
         "fixture_id": "FX-08",
@@ -59,7 +74,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 8,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "H",
+        "seat_number": 12,
+        "seat_label": "H12"
       },
       {
         "fixture_id": "FX-09",
@@ -68,7 +86,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 21,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "U",
+        "seat_number": 10,
+        "seat_label": "U10"
       },
       {
         "fixture_id": "FX-10",
@@ -77,7 +98,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 9,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "I",
+        "seat_number": 5,
+        "seat_label": "I5"
       },
       {
         "fixture_id": "FX-11",
@@ -86,7 +110,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 19,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "S",
+        "seat_number": 18,
+        "seat_label": "S18"
       }
     ]
   },
@@ -105,7 +132,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 12,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "L",
+        "seat_number": 14,
+        "seat_label": "L14"
       },
       {
         "fixture_id": "FX-03",
@@ -114,7 +144,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 21,
+        "seat_label": "D21"
       },
       {
         "fixture_id": "FX-04",
@@ -123,7 +156,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 15,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "O",
+        "seat_number": 13,
+        "seat_label": "O13"
       },
       {
         "fixture_id": "FX-05",
@@ -132,7 +168,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 2,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "B",
+        "seat_number": 5,
+        "seat_label": "B5"
       },
       {
         "fixture_id": "FX-06",
@@ -141,7 +180,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 7,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "G",
+        "seat_number": 3,
+        "seat_label": "G3"
       },
       {
         "fixture_id": "FX-07",
@@ -150,7 +192,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 13,
+        "seat_label": "X13"
       },
       {
         "fixture_id": "FX-08",
@@ -159,7 +204,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 23,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "W",
+        "seat_number": 17,
+        "seat_label": "W17"
       },
       {
         "fixture_id": "FX-09",
@@ -168,7 +216,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 15,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "O",
+        "seat_number": 24,
+        "seat_label": "O24"
       },
       {
         "fixture_id": "FX-11",
@@ -177,7 +228,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 13,
+        "seat_label": "Y13"
       },
       {
         "fixture_id": "FX-12",
@@ -186,7 +240,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 23,
+        "seat_label": "J23"
       }
     ]
   },
@@ -205,7 +262,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 19,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "S",
+        "seat_number": 12,
+        "seat_label": "S12"
       },
       {
         "fixture_id": "FX-03",
@@ -214,7 +274,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 8,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "H",
+        "seat_number": 10,
+        "seat_label": "H10"
       },
       {
         "fixture_id": "FX-06",
@@ -223,7 +286,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 21,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "U",
+        "seat_number": 8,
+        "seat_label": "U8"
       },
       {
         "fixture_id": "FX-07",
@@ -232,7 +298,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 25,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "Y",
+        "seat_number": 3,
+        "seat_label": "Y3"
       },
       {
         "fixture_id": "FX-09",
@@ -241,7 +310,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 4,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "D",
+        "seat_number": 19,
+        "seat_label": "D19"
       },
       {
         "fixture_id": "FX-10",
@@ -250,7 +322,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 14,
+        "seat_label": "X14"
       },
       {
         "fixture_id": "FX-11",
@@ -259,7 +334,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 6,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "F",
+        "seat_number": 15,
+        "seat_label": "F15"
       },
       {
         "fixture_id": "FX-12",
@@ -268,7 +346,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 20,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "T",
+        "seat_number": 16,
+        "seat_label": "T16"
       }
     ]
   },
@@ -287,7 +368,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "R",
+        "seat_number": 10,
+        "seat_label": "R10"
       },
       {
         "fixture_id": "FX-02",
@@ -296,7 +380,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 21,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "U",
+        "seat_number": 2,
+        "seat_label": "U2"
       },
       {
         "fixture_id": "FX-03",
@@ -305,7 +392,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 11,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "K",
+        "seat_number": 3,
+        "seat_label": "K3"
       },
       {
         "fixture_id": "FX-06",
@@ -314,7 +404,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 26,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "Z",
+        "seat_number": 7,
+        "seat_label": "Z7"
       },
       {
         "fixture_id": "FX-07",
@@ -323,7 +416,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "R",
+        "seat_number": 14,
+        "seat_label": "R14"
       },
       {
         "fixture_id": "FX-08",
@@ -332,7 +428,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 17,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "Q",
+        "seat_number": 18,
+        "seat_label": "Q18"
       },
       {
         "fixture_id": "FX-09",
@@ -341,7 +440,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 13,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "M",
+        "seat_number": 13,
+        "seat_label": "M13"
       },
       {
         "fixture_id": "FX-10",
@@ -350,7 +452,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 26,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 11,
+        "seat_label": "Z11"
       },
       {
         "fixture_id": "FX-11",
@@ -359,7 +464,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 20,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "T",
+        "seat_number": 24,
+        "seat_label": "T24"
       },
       {
         "fixture_id": "FX-12",
@@ -368,7 +476,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 2,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "B",
+        "seat_number": 1,
+        "seat_label": "B1"
       }
     ]
   },
@@ -387,7 +498,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 17,
+        "seat_label": "D17"
       },
       {
         "fixture_id": "FX-02",
@@ -396,7 +510,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 4,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "D",
+        "seat_number": 24,
+        "seat_label": "D24"
       },
       {
         "fixture_id": "FX-03",
@@ -405,7 +522,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 1,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "A",
+        "seat_number": 22,
+        "seat_label": "A22"
       },
       {
         "fixture_id": "FX-04",
@@ -414,7 +534,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 1,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "A",
+        "seat_number": 5,
+        "seat_label": "A5"
       },
       {
         "fixture_id": "FX-07",
@@ -423,7 +546,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 11,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "K",
+        "seat_number": 18,
+        "seat_label": "K18"
       },
       {
         "fixture_id": "FX-08",
@@ -432,7 +558,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 5,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "E",
+        "seat_number": 7,
+        "seat_label": "E7"
       },
       {
         "fixture_id": "FX-09",
@@ -441,7 +570,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 15,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "O",
+        "seat_number": 20,
+        "seat_label": "O20"
       },
       {
         "fixture_id": "FX-10",
@@ -450,7 +582,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 27,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 15,
+        "seat_label": "Z15"
       },
       {
         "fixture_id": "FX-11",
@@ -459,7 +594,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 13,
+        "seat_label": "X13"
       },
       {
         "fixture_id": "FX-12",
@@ -468,7 +606,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 13,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "M",
+        "seat_number": 11,
+        "seat_label": "M11"
       }
     ]
   },
@@ -487,7 +628,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "J",
+        "seat_number": 12,
+        "seat_label": "J12"
       },
       {
         "fixture_id": "FX-02",
@@ -496,7 +640,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 8,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "H",
+        "seat_number": 13,
+        "seat_label": "H13"
       },
       {
         "fixture_id": "FX-03",
@@ -505,7 +652,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 3,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "C",
+        "seat_number": 5,
+        "seat_label": "C5"
       },
       {
         "fixture_id": "FX-04",
@@ -514,7 +664,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 1,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "A",
+        "seat_number": 6,
+        "seat_label": "A6"
       },
       {
         "fixture_id": "FX-05",
@@ -523,7 +676,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 2,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "B",
+        "seat_number": 16,
+        "seat_label": "B16"
       },
       {
         "fixture_id": "FX-06",
@@ -532,7 +688,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 9,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "I",
+        "seat_number": 20,
+        "seat_label": "I20"
       },
       {
         "fixture_id": "FX-07",
@@ -541,7 +700,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 5,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "E",
+        "seat_number": 15,
+        "seat_label": "E15"
       },
       {
         "fixture_id": "FX-08",
@@ -550,7 +712,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 1,
+        "seat_label": "N1"
       },
       {
         "fixture_id": "FX-09",
@@ -559,7 +724,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 5,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "E",
+        "seat_number": 5,
+        "seat_label": "E5"
       },
       {
         "fixture_id": "FX-10",
@@ -568,7 +736,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 5,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "E",
+        "seat_number": 12,
+        "seat_label": "E12"
       },
       {
         "fixture_id": "FX-11",
@@ -577,7 +748,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "K",
+        "seat_number": 13,
+        "seat_label": "K13"
       },
       {
         "fixture_id": "FX-12",
@@ -586,7 +760,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "J",
+        "seat_number": 17,
+        "seat_label": "J17"
       }
     ]
   },
@@ -605,7 +782,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 11,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "K",
+        "seat_number": 16,
+        "seat_label": "K16"
       },
       {
         "fixture_id": "FX-02",
@@ -614,7 +794,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 13,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "M",
+        "seat_number": 5,
+        "seat_label": "M5"
       },
       {
         "fixture_id": "FX-03",
@@ -623,7 +806,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 14,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "N",
+        "seat_number": 15,
+        "seat_label": "N15"
       },
       {
         "fixture_id": "FX-04",
@@ -632,7 +818,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 16,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "P",
+        "seat_number": 4,
+        "seat_label": "P4"
       },
       {
         "fixture_id": "FX-05",
@@ -641,7 +830,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "Z",
+        "seat_number": 17,
+        "seat_label": "Z17"
       },
       {
         "fixture_id": "FX-06",
@@ -650,7 +842,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 19,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "S",
+        "seat_number": 3,
+        "seat_label": "S3"
       },
       {
         "fixture_id": "FX-08",
@@ -659,7 +854,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 27,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 10,
+        "seat_label": "Z10"
       },
       {
         "fixture_id": "FX-09",
@@ -668,7 +866,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 22,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "V",
+        "seat_number": 2,
+        "seat_label": "V2"
       },
       {
         "fixture_id": "FX-10",
@@ -677,7 +878,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 4,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "D",
+        "seat_number": 3,
+        "seat_label": "D3"
       },
       {
         "fixture_id": "FX-11",
@@ -686,7 +890,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 11,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "K",
+        "seat_number": 7,
+        "seat_label": "K7"
       },
       {
         "fixture_id": "FX-12",
@@ -695,7 +902,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 21,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "U",
+        "seat_number": 20,
+        "seat_label": "U20"
       }
     ]
   },
@@ -714,7 +924,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 22,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "V",
+        "seat_number": 2,
+        "seat_label": "V2"
       },
       {
         "fixture_id": "FX-02",
@@ -723,7 +936,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 15,
+        "seat_label": "X15"
       },
       {
         "fixture_id": "FX-03",
@@ -732,7 +948,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 23,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "W",
+        "seat_number": 19,
+        "seat_label": "W19"
       },
       {
         "fixture_id": "FX-05",
@@ -741,7 +960,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 1,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "A",
+        "seat_number": 8,
+        "seat_label": "A8"
       },
       {
         "fixture_id": "FX-06",
@@ -750,7 +972,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 4,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "D",
+        "seat_number": 24,
+        "seat_label": "D24"
       },
       {
         "fixture_id": "FX-07",
@@ -759,7 +984,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 9,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "I",
+        "seat_number": 22,
+        "seat_label": "I22"
       },
       {
         "fixture_id": "FX-08",
@@ -768,7 +996,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 2,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "B",
+        "seat_number": 8,
+        "seat_label": "B8"
       },
       {
         "fixture_id": "FX-10",
@@ -777,7 +1008,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 2,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "B",
+        "seat_number": 15,
+        "seat_label": "B15"
       }
     ]
   },
@@ -796,7 +1030,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 27,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "Z",
+        "seat_number": 18,
+        "seat_label": "Z18"
       },
       {
         "fixture_id": "FX-03",
@@ -805,7 +1042,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 14,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "N",
+        "seat_number": 10,
+        "seat_label": "N10"
       },
       {
         "fixture_id": "FX-04",
@@ -814,7 +1054,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 12,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "L",
+        "seat_number": 11,
+        "seat_label": "L11"
       },
       {
         "fixture_id": "FX-05",
@@ -823,7 +1066,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 23,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "W",
+        "seat_number": 3,
+        "seat_label": "W3"
       },
       {
         "fixture_id": "FX-09",
@@ -832,7 +1078,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 6,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "F",
+        "seat_number": 7,
+        "seat_label": "F7"
       },
       {
         "fixture_id": "FX-10",
@@ -841,7 +1090,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 5,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "E",
+        "seat_number": 11,
+        "seat_label": "E11"
       },
       {
         "fixture_id": "FX-11",
@@ -850,7 +1102,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 16,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "P",
+        "seat_number": 3,
+        "seat_label": "P3"
       },
       {
         "fixture_id": "FX-12",
@@ -859,7 +1114,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 27,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "Z",
+        "seat_number": 19,
+        "seat_label": "Z19"
       }
     ]
   },
@@ -878,7 +1136,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 3,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "C",
+        "seat_number": 19,
+        "seat_label": "C19"
       },
       {
         "fixture_id": "FX-03",
@@ -887,7 +1148,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 27,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 2,
+        "seat_label": "Z2"
       },
       {
         "fixture_id": "FX-04",
@@ -896,7 +1160,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 20,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "T",
+        "seat_number": 12,
+        "seat_label": "T12"
       },
       {
         "fixture_id": "FX-05",
@@ -905,7 +1172,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 23,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "W",
+        "seat_number": 4,
+        "seat_label": "W4"
       },
       {
         "fixture_id": "FX-06",
@@ -914,7 +1184,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 19,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "S",
+        "seat_number": 23,
+        "seat_label": "S23"
       },
       {
         "fixture_id": "FX-07",
@@ -923,7 +1196,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 3,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "C",
+        "seat_number": 6,
+        "seat_label": "C6"
       },
       {
         "fixture_id": "FX-08",
@@ -932,7 +1208,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 3,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "C",
+        "seat_number": 13,
+        "seat_label": "C13"
       },
       {
         "fixture_id": "FX-09",
@@ -941,7 +1220,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "R",
+        "seat_number": 17,
+        "seat_label": "R17"
       },
       {
         "fixture_id": "FX-10",
@@ -950,7 +1232,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 3,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "C",
+        "seat_number": 3,
+        "seat_label": "C3"
       },
       {
         "fixture_id": "FX-11",
@@ -959,7 +1244,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 3,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "C",
+        "seat_number": 10,
+        "seat_label": "C10"
       },
       {
         "fixture_id": "FX-12",
@@ -968,7 +1256,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 27,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "Z",
+        "seat_number": 17,
+        "seat_label": "Z17"
       }
     ]
   },
@@ -987,7 +1278,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 3,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "C",
+        "seat_number": 20,
+        "seat_label": "C20"
       },
       {
         "fixture_id": "FX-02",
@@ -996,7 +1290,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 6,
+        "seat_label": "D6"
       },
       {
         "fixture_id": "FX-03",
@@ -1005,7 +1302,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 4,
+        "seat_label": "Y4"
       },
       {
         "fixture_id": "FX-04",
@@ -1014,7 +1314,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 14,
+        "seat_label": "J14"
       },
       {
         "fixture_id": "FX-05",
@@ -1023,7 +1326,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 3,
+        "seat_label": "D3"
       },
       {
         "fixture_id": "FX-06",
@@ -1032,7 +1338,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 4,
+        "seat_label": "J4"
       },
       {
         "fixture_id": "FX-07",
@@ -1041,7 +1350,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 22,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "V",
+        "seat_number": 23,
+        "seat_label": "V23"
       },
       {
         "fixture_id": "FX-08",
@@ -1050,7 +1362,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 12,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "L",
+        "seat_number": 24,
+        "seat_label": "L24"
       },
       {
         "fixture_id": "FX-09",
@@ -1059,7 +1374,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 20,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "T",
+        "seat_number": 7,
+        "seat_label": "T7"
       },
       {
         "fixture_id": "FX-10",
@@ -1068,7 +1386,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 20,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "T",
+        "seat_number": 14,
+        "seat_label": "T14"
       },
       {
         "fixture_id": "FX-11",
@@ -1077,7 +1398,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 13,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "M",
+        "seat_number": 24,
+        "seat_label": "M24"
       },
       {
         "fixture_id": "FX-12",
@@ -1086,7 +1410,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 3,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "C",
+        "seat_number": 1,
+        "seat_label": "C1"
       }
     ]
   },
@@ -1105,7 +1432,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 14,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "N",
+        "seat_number": 6,
+        "seat_label": "N6"
       },
       {
         "fixture_id": "FX-03",
@@ -1114,7 +1444,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 6,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "F",
+        "seat_number": 13,
+        "seat_label": "F13"
       },
       {
         "fixture_id": "FX-04",
@@ -1123,7 +1456,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 22,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "V",
+        "seat_number": 20,
+        "seat_label": "V20"
       },
       {
         "fixture_id": "FX-05",
@@ -1132,7 +1468,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 16,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "P",
+        "seat_number": 9,
+        "seat_label": "P9"
       },
       {
         "fixture_id": "FX-06",
@@ -1141,7 +1480,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 21,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "U",
+        "seat_number": 7,
+        "seat_label": "U7"
       },
       {
         "fixture_id": "FX-07",
@@ -1150,7 +1492,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 2,
+        "seat_label": "Y2"
       },
       {
         "fixture_id": "FX-08",
@@ -1159,7 +1504,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 24,
+        "seat_label": "N24"
       },
       {
         "fixture_id": "FX-11",
@@ -1168,7 +1516,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 7,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "G",
+        "seat_number": 10,
+        "seat_label": "G10"
       },
       {
         "fixture_id": "FX-12",
@@ -1177,7 +1528,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 14,
+        "seat_label": "N14"
       }
     ]
   },
@@ -1196,7 +1550,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 24,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "X",
+        "seat_number": 13,
+        "seat_label": "X13"
       },
       {
         "fixture_id": "FX-02",
@@ -1205,7 +1562,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 19,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "S",
+        "seat_number": 5,
+        "seat_label": "S5"
       },
       {
         "fixture_id": "FX-03",
@@ -1214,7 +1574,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 12,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "L",
+        "seat_number": 15,
+        "seat_label": "L15"
       },
       {
         "fixture_id": "FX-04",
@@ -1223,7 +1586,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 6,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "F",
+        "seat_number": 4,
+        "seat_label": "F4"
       },
       {
         "fixture_id": "FX-07",
@@ -1232,7 +1598,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 16,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "P",
+        "seat_number": 17,
+        "seat_label": "P17"
       },
       {
         "fixture_id": "FX-08",
@@ -1241,7 +1610,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 24,
+        "seat_label": "X24"
       },
       {
         "fixture_id": "FX-09",
@@ -1250,7 +1622,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 8,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "H",
+        "seat_number": 7,
+        "seat_label": "H7"
       },
       {
         "fixture_id": "FX-10",
@@ -1259,7 +1634,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 2,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "B",
+        "seat_number": 20,
+        "seat_label": "B20"
       },
       {
         "fixture_id": "FX-11",
@@ -1268,7 +1646,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 15,
+        "seat_label": "N15"
       },
       {
         "fixture_id": "FX-12",
@@ -1277,7 +1658,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 21,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "U",
+        "seat_number": 19,
+        "seat_label": "U19"
       }
     ]
   },
@@ -1296,7 +1680,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 19,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "S",
+        "seat_number": 23,
+        "seat_label": "S23"
       },
       {
         "fixture_id": "FX-03",
@@ -1305,7 +1692,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 21,
+        "seat_label": "X21"
       },
       {
         "fixture_id": "FX-04",
@@ -1314,7 +1704,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 11,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "K",
+        "seat_number": 13,
+        "seat_label": "K13"
       },
       {
         "fixture_id": "FX-05",
@@ -1323,7 +1716,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 24,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "X",
+        "seat_number": 11,
+        "seat_label": "X11"
       },
       {
         "fixture_id": "FX-06",
@@ -1332,7 +1728,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 23,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "W",
+        "seat_number": 15,
+        "seat_label": "W15"
       },
       {
         "fixture_id": "FX-07",
@@ -1341,7 +1740,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 23,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "W",
+        "seat_number": 22,
+        "seat_label": "W22"
       },
       {
         "fixture_id": "FX-08",
@@ -1350,7 +1752,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 3,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "C",
+        "seat_number": 17,
+        "seat_label": "C17"
       },
       {
         "fixture_id": "FX-10",
@@ -1359,7 +1764,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 17,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "Q",
+        "seat_number": 18,
+        "seat_label": "Q18"
       },
       {
         "fixture_id": "FX-11",
@@ -1368,7 +1776,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 19,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "S",
+        "seat_number": 7,
+        "seat_label": "S7"
       },
       {
         "fixture_id": "FX-12",
@@ -1377,7 +1788,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 24,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "X",
+        "seat_number": 5,
+        "seat_label": "X5"
       }
     ]
   },
@@ -1396,7 +1810,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 22,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "V",
+        "seat_number": 9,
+        "seat_label": "V9"
       },
       {
         "fixture_id": "FX-06",
@@ -1405,7 +1822,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 14,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "N",
+        "seat_number": 16,
+        "seat_label": "N16"
       },
       {
         "fixture_id": "FX-07",
@@ -1414,7 +1834,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 16,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "P",
+        "seat_number": 5,
+        "seat_label": "P5"
       },
       {
         "fixture_id": "FX-08",
@@ -1423,7 +1846,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 3,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "C",
+        "seat_number": 21,
+        "seat_label": "C21"
       },
       {
         "fixture_id": "FX-09",
@@ -1432,7 +1858,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 27,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 4,
+        "seat_label": "Z4"
       },
       {
         "fixture_id": "FX-10",
@@ -1441,7 +1870,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 11,
-        "purchase_window": "Pro Window"
+        "purchase_window": "Pro Window",
+        "row_letter": "K",
+        "seat_number": 11,
+        "seat_label": "K11"
       },
       {
         "fixture_id": "FX-11",
@@ -1450,7 +1882,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 15,
+        "seat_label": "J15"
       },
       {
         "fixture_id": "FX-12",
@@ -1459,7 +1894,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 20,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "T",
+        "seat_number": 4,
+        "seat_label": "T4"
       }
     ]
   },
@@ -1478,7 +1916,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 4,
+        "seat_label": "D4"
       },
       {
         "fixture_id": "FX-02",
@@ -1487,7 +1928,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 17,
+        "seat_label": "N17"
       },
       {
         "fixture_id": "FX-03",
@@ -1496,7 +1940,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 3,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "C",
+        "seat_number": 15,
+        "seat_label": "C15"
       },
       {
         "fixture_id": "FX-05",
@@ -1505,7 +1952,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 16,
+        "seat_label": "Y16"
       },
       {
         "fixture_id": "FX-08",
@@ -1514,7 +1964,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 8,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "H",
+        "seat_number": 20,
+        "seat_label": "H20"
       },
       {
         "fixture_id": "FX-09",
@@ -1523,7 +1976,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 12,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "L",
+        "seat_number": 15,
+        "seat_label": "L15"
       },
       {
         "fixture_id": "FX-10",
@@ -1532,7 +1988,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "Z",
+        "seat_number": 16,
+        "seat_label": "Z16"
       },
       {
         "fixture_id": "FX-12",
@@ -1541,7 +2000,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 20,
+        "seat_label": "Y20"
       }
     ]
   },
@@ -1560,7 +2022,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 6,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "F",
+        "seat_number": 11,
+        "seat_label": "F11"
       },
       {
         "fixture_id": "FX-02",
@@ -1569,7 +2034,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 6,
+        "seat_label": "J6"
       },
       {
         "fixture_id": "FX-03",
@@ -1578,7 +2046,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 5,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "E",
+        "seat_number": 22,
+        "seat_label": "E22"
       },
       {
         "fixture_id": "FX-05",
@@ -1587,7 +2058,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 14,
+        "seat_label": "X14"
       },
       {
         "fixture_id": "FX-06",
@@ -1596,7 +2070,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 24,
+        "seat_label": "Y24"
       },
       {
         "fixture_id": "FX-07",
@@ -1605,7 +2082,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 22,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "V",
+        "seat_number": 22,
+        "seat_label": "V22"
       },
       {
         "fixture_id": "FX-08",
@@ -1614,7 +2094,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 9,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "I",
+        "seat_number": 14,
+        "seat_label": "I14"
       },
       {
         "fixture_id": "FX-09",
@@ -1623,7 +2106,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 20,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "T",
+        "seat_number": 6,
+        "seat_label": "T6"
       },
       {
         "fixture_id": "FX-10",
@@ -1632,7 +2118,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "X",
+        "seat_number": 1,
+        "seat_label": "X1"
       },
       {
         "fixture_id": "FX-11",
@@ -1641,7 +2130,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 3,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "C",
+        "seat_number": 17,
+        "seat_label": "C17"
       },
       {
         "fixture_id": "FX-12",
@@ -1650,7 +2142,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 22,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "V",
+        "seat_number": 9,
+        "seat_label": "V9"
       }
     ]
   },
@@ -1669,7 +2164,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 24,
+        "seat_label": "J24"
       },
       {
         "fixture_id": "FX-02",
@@ -1678,7 +2176,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 24,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "X",
+        "seat_number": 1,
+        "seat_label": "X1"
       },
       {
         "fixture_id": "FX-03",
@@ -1687,7 +2188,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 4,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "D",
+        "seat_number": 20,
+        "seat_label": "D20"
       },
       {
         "fixture_id": "FX-06",
@@ -1696,7 +2200,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 20,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "T",
+        "seat_number": 3,
+        "seat_label": "T3"
       },
       {
         "fixture_id": "FX-07",
@@ -1705,7 +2212,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 22,
+        "seat_label": "X22"
       },
       {
         "fixture_id": "FX-08",
@@ -1714,7 +2224,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 9,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "I",
+        "seat_number": 8,
+        "seat_label": "I8"
       },
       {
         "fixture_id": "FX-09",
@@ -1723,7 +2236,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 19,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "S",
+        "seat_number": 21,
+        "seat_label": "S21"
       },
       {
         "fixture_id": "FX-12",
@@ -1732,7 +2248,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 21,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "U",
+        "seat_number": 10,
+        "seat_label": "U10"
       }
     ]
   },
@@ -1751,7 +2270,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 17,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "Q",
+        "seat_number": 22,
+        "seat_label": "Q22"
       },
       {
         "fixture_id": "FX-02",
@@ -1760,7 +2282,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 20,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "T",
+        "seat_number": 14,
+        "seat_label": "T14"
       },
       {
         "fixture_id": "FX-03",
@@ -1769,7 +2294,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 21,
+        "seat_label": "D21"
       },
       {
         "fixture_id": "FX-04",
@@ -1778,7 +2306,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 23,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "W",
+        "seat_number": 13,
+        "seat_label": "W13"
       },
       {
         "fixture_id": "FX-05",
@@ -1787,7 +2318,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 17,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Q",
+        "seat_number": 2,
+        "seat_label": "Q2"
       },
       {
         "fixture_id": "FX-06",
@@ -1796,7 +2330,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 5,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "E",
+        "seat_number": 21,
+        "seat_label": "E21"
       },
       {
         "fixture_id": "FX-08",
@@ -1805,7 +2342,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 27,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 22,
+        "seat_label": "Z22"
       },
       {
         "fixture_id": "FX-09",
@@ -1814,7 +2354,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 13,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "M",
+        "seat_number": 11,
+        "seat_label": "M11"
       },
       {
         "fixture_id": "FX-10",
@@ -1823,7 +2366,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 8,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "H",
+        "seat_number": 3,
+        "seat_label": "H3"
       },
       {
         "fixture_id": "FX-12",
@@ -1832,7 +2378,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 15,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "O",
+        "seat_number": 7,
+        "seat_label": "O7"
       }
     ]
   },
@@ -1851,7 +2400,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 7,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "G",
+        "seat_number": 17,
+        "seat_label": "G17"
       },
       {
         "fixture_id": "FX-04",
@@ -1860,7 +2412,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 3,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "C",
+        "seat_number": 12,
+        "seat_label": "C12"
       },
       {
         "fixture_id": "FX-05",
@@ -1869,7 +2424,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 22,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "V",
+        "seat_number": 4,
+        "seat_label": "V4"
       },
       {
         "fixture_id": "FX-06",
@@ -1878,7 +2436,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 8,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "H",
+        "seat_number": 17,
+        "seat_label": "H17"
       },
       {
         "fixture_id": "FX-07",
@@ -1887,7 +2448,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 27,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 9,
+        "seat_label": "Z9"
       },
       {
         "fixture_id": "FX-08",
@@ -1896,7 +2460,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 10,
+        "seat_label": "Y10"
       },
       {
         "fixture_id": "FX-09",
@@ -1905,7 +2472,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 17,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Q",
+        "seat_number": 17,
+        "seat_label": "Q17"
       },
       {
         "fixture_id": "FX-10",
@@ -1914,7 +2484,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "F",
+        "seat_number": 15,
+        "seat_label": "F15"
       },
       {
         "fixture_id": "FX-12",
@@ -1923,7 +2496,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 22,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "V",
+        "seat_number": 22,
+        "seat_label": "V22"
       }
     ]
   },
@@ -1942,7 +2518,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "K",
+        "seat_number": 6,
+        "seat_label": "K6"
       },
       {
         "fixture_id": "FX-02",
@@ -1951,7 +2530,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 3,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "C",
+        "seat_number": 13,
+        "seat_label": "C13"
       },
       {
         "fixture_id": "FX-03",
@@ -1960,7 +2542,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 6,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "F",
+        "seat_number": 5,
+        "seat_label": "F5"
       },
       {
         "fixture_id": "FX-04",
@@ -1969,7 +2554,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 25,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "Y",
+        "seat_number": 21,
+        "seat_label": "Y21"
       },
       {
         "fixture_id": "FX-05",
@@ -1978,7 +2566,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 1,
+        "seat_label": "X1"
       },
       {
         "fixture_id": "FX-07",
@@ -1987,7 +2578,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 26,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 14,
+        "seat_label": "Z14"
       },
       {
         "fixture_id": "FX-08",
@@ -1996,7 +2590,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 8,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "H",
+        "seat_number": 15,
+        "seat_label": "H15"
       },
       {
         "fixture_id": "FX-09",
@@ -2005,7 +2602,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "K",
+        "seat_number": 7,
+        "seat_label": "K7"
       },
       {
         "fixture_id": "FX-10",
@@ -2014,7 +2614,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 23,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "W",
+        "seat_number": 2,
+        "seat_label": "W2"
       },
       {
         "fixture_id": "FX-11",
@@ -2023,7 +2626,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 15,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "O",
+        "seat_number": 9,
+        "seat_label": "O9"
       },
       {
         "fixture_id": "FX-12",
@@ -2032,7 +2638,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 1,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "A",
+        "seat_number": 22,
+        "seat_label": "A22"
       }
     ]
   },
@@ -2051,7 +2660,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 20,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "T",
+        "seat_number": 10,
+        "seat_label": "T10"
       },
       {
         "fixture_id": "FX-02",
@@ -2060,7 +2672,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 8,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "H",
+        "seat_number": 5,
+        "seat_label": "H5"
       },
       {
         "fixture_id": "FX-03",
@@ -2069,7 +2684,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 6,
+        "seat_label": "N6"
       },
       {
         "fixture_id": "FX-04",
@@ -2078,7 +2696,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "J",
+        "seat_number": 1,
+        "seat_label": "J1"
       },
       {
         "fixture_id": "FX-05",
@@ -2087,7 +2708,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 1,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "A",
+        "seat_number": 5,
+        "seat_label": "A5"
       },
       {
         "fixture_id": "FX-06",
@@ -2096,7 +2720,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 13,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "M",
+        "seat_number": 24,
+        "seat_label": "M24"
       },
       {
         "fixture_id": "FX-07",
@@ -2105,7 +2732,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 13,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "M",
+        "seat_number": 7,
+        "seat_label": "M7"
       },
       {
         "fixture_id": "FX-08",
@@ -2114,7 +2744,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 18,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "R",
+        "seat_number": 5,
+        "seat_label": "R5"
       },
       {
         "fixture_id": "FX-09",
@@ -2123,7 +2756,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 13,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "M",
+        "seat_number": 21,
+        "seat_label": "M21"
       },
       {
         "fixture_id": "FX-11",
@@ -2132,7 +2768,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 9,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "I",
+        "seat_number": 16,
+        "seat_label": "I16"
       }
     ]
   },
@@ -2151,7 +2790,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 22,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "V",
+        "seat_number": 17,
+        "seat_label": "V17"
       },
       {
         "fixture_id": "FX-02",
@@ -2160,7 +2802,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 21,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "U",
+        "seat_number": 21,
+        "seat_label": "U21"
       },
       {
         "fixture_id": "FX-03",
@@ -2169,7 +2814,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 20,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "T",
+        "seat_number": 1,
+        "seat_label": "T1"
       },
       {
         "fixture_id": "FX-04",
@@ -2178,7 +2826,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 2,
+        "seat_label": "J2"
       },
       {
         "fixture_id": "FX-05",
@@ -2187,7 +2838,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 19,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "S",
+        "seat_number": 12,
+        "seat_label": "S12"
       },
       {
         "fixture_id": "FX-06",
@@ -2196,7 +2850,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 12,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "L",
+        "seat_number": 22,
+        "seat_label": "L22"
       },
       {
         "fixture_id": "FX-07",
@@ -2205,7 +2862,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 22,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "V",
+        "seat_number": 11,
+        "seat_label": "V11"
       },
       {
         "fixture_id": "FX-08",
@@ -2214,7 +2874,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 27,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "Z",
+        "seat_number": 9,
+        "seat_label": "Z9"
       },
       {
         "fixture_id": "FX-09",
@@ -2223,7 +2886,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 27,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 16,
+        "seat_label": "Z16"
       },
       {
         "fixture_id": "FX-10",
@@ -2232,7 +2898,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 24,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "X",
+        "seat_number": 14,
+        "seat_label": "X14"
       },
       {
         "fixture_id": "FX-11",
@@ -2241,7 +2910,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "R",
+        "seat_number": 3,
+        "seat_label": "R3"
       },
       {
         "fixture_id": "FX-12",
@@ -2250,7 +2922,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 1,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "A",
+        "seat_number": 7,
+        "seat_label": "A7"
       }
     ]
   },
@@ -2269,7 +2944,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 6,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "F",
+        "seat_number": 18,
+        "seat_label": "F18"
       },
       {
         "fixture_id": "FX-03",
@@ -2278,7 +2956,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 9,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "I",
+        "seat_number": 10,
+        "seat_label": "I10"
       },
       {
         "fixture_id": "FX-04",
@@ -2287,7 +2968,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 1,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "A",
+        "seat_number": 17,
+        "seat_label": "A17"
       },
       {
         "fixture_id": "FX-05",
@@ -2296,7 +2980,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 17,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Q",
+        "seat_number": 24,
+        "seat_label": "Q24"
       },
       {
         "fixture_id": "FX-06",
@@ -2305,7 +2992,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 10,
+        "seat_label": "J10"
       },
       {
         "fixture_id": "FX-07",
@@ -2314,7 +3004,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 12,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "L",
+        "seat_number": 23,
+        "seat_label": "L23"
       },
       {
         "fixture_id": "FX-09",
@@ -2323,7 +3016,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 24,
+        "seat_label": "J24"
       },
       {
         "fixture_id": "FX-11",
@@ -2332,7 +3028,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 5,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "E",
+        "seat_number": 16,
+        "seat_label": "E16"
       },
       {
         "fixture_id": "FX-12",
@@ -2341,7 +3040,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "J",
+        "seat_number": 14,
+        "seat_label": "J14"
       }
     ]
   },
@@ -2360,7 +3062,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 7,
+        "seat_label": "J7"
       },
       {
         "fixture_id": "FX-02",
@@ -2369,7 +3074,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 21,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "U",
+        "seat_number": 23,
+        "seat_label": "U23"
       },
       {
         "fixture_id": "FX-03",
@@ -2378,7 +3086,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 11,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "K",
+        "seat_number": 24,
+        "seat_label": "K24"
       },
       {
         "fixture_id": "FX-04",
@@ -2387,7 +3098,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 15,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "O",
+        "seat_number": 19,
+        "seat_label": "O19"
       },
       {
         "fixture_id": "FX-06",
@@ -2396,7 +3110,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 3,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "C",
+        "seat_number": 14,
+        "seat_label": "C14"
       },
       {
         "fixture_id": "FX-07",
@@ -2405,7 +3122,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 10,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "J",
+        "seat_number": 18,
+        "seat_label": "J18"
       },
       {
         "fixture_id": "FX-08",
@@ -2414,7 +3134,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 3,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "C",
+        "seat_number": 4,
+        "seat_label": "C4"
       },
       {
         "fixture_id": "FX-09",
@@ -2423,7 +3146,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 5,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "E",
+        "seat_number": 17,
+        "seat_label": "E17"
       },
       {
         "fixture_id": "FX-10",
@@ -2432,7 +3158,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 21,
+        "seat_label": "D21"
       },
       {
         "fixture_id": "FX-11",
@@ -2441,7 +3170,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 20,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "T",
+        "seat_number": 4,
+        "seat_label": "T4"
       },
       {
         "fixture_id": "FX-12",
@@ -2450,7 +3182,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 25,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "Y",
+        "seat_number": 2,
+        "seat_label": "Y2"
       }
     ]
   },
@@ -2469,7 +3204,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 1,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "A",
+        "seat_number": 5,
+        "seat_label": "A5"
       },
       {
         "fixture_id": "FX-02",
@@ -2478,7 +3216,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 9,
+        "seat_label": "X9"
       },
       {
         "fixture_id": "FX-03",
@@ -2487,7 +3228,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 27,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "Z",
+        "seat_number": 1,
+        "seat_label": "Z1"
       },
       {
         "fixture_id": "FX-04",
@@ -2496,7 +3240,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 17,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Q",
+        "seat_number": 2,
+        "seat_label": "Q2"
       },
       {
         "fixture_id": "FX-06",
@@ -2505,7 +3252,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 9,
+        "seat_label": "Y9"
       },
       {
         "fixture_id": "FX-07",
@@ -2514,7 +3264,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 26,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 19,
+        "seat_label": "Z19"
       },
       {
         "fixture_id": "FX-08",
@@ -2523,7 +3276,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 7,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "G",
+        "seat_number": 17,
+        "seat_label": "G17"
       },
       {
         "fixture_id": "FX-10",
@@ -2532,7 +3288,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 3,
+        "seat_label": "X3"
       },
       {
         "fixture_id": "FX-12",
@@ -2541,7 +3300,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 22,
+        "seat_label": "D22"
       }
     ]
   },
@@ -2560,7 +3322,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 3,
+        "seat_label": "X3"
       },
       {
         "fixture_id": "FX-02",
@@ -2569,7 +3334,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 20,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "T",
+        "seat_number": 22,
+        "seat_label": "T22"
       },
       {
         "fixture_id": "FX-03",
@@ -2578,7 +3346,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "R",
+        "seat_number": 23,
+        "seat_label": "R23"
       },
       {
         "fixture_id": "FX-04",
@@ -2587,7 +3358,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 26,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 6,
+        "seat_label": "Z6"
       },
       {
         "fixture_id": "FX-05",
@@ -2596,7 +3370,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 19,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "S",
+        "seat_number": 16,
+        "seat_label": "S16"
       },
       {
         "fixture_id": "FX-06",
@@ -2605,7 +3382,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 24,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "X",
+        "seat_number": 14,
+        "seat_label": "X14"
       },
       {
         "fixture_id": "FX-07",
@@ -2614,7 +3394,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 9,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "I",
+        "seat_number": 24,
+        "seat_label": "I24"
       },
       {
         "fixture_id": "FX-08",
@@ -2623,7 +3406,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 12,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "L",
+        "seat_number": 16,
+        "seat_label": "L16"
       },
       {
         "fixture_id": "FX-09",
@@ -2632,7 +3418,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 2,
-        "purchase_window": "Plus Window"
+        "purchase_window": "Plus Window",
+        "row_letter": "B",
+        "seat_number": 17,
+        "seat_label": "B17"
       },
       {
         "fixture_id": "FX-10",
@@ -2641,7 +3430,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 6,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "F",
+        "seat_number": 12,
+        "seat_label": "F12"
       },
       {
         "fixture_id": "FX-11",
@@ -2650,7 +3442,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 21,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "U",
+        "seat_number": 16,
+        "seat_label": "U16"
       },
       {
         "fixture_id": "FX-12",
@@ -2659,7 +3454,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 12,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "L",
+        "seat_number": 20,
+        "seat_label": "L20"
       }
     ]
   },
@@ -2678,7 +3476,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 9,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "I",
+        "seat_number": 7,
+        "seat_label": "I7"
       },
       {
         "fixture_id": "FX-02",
@@ -2687,7 +3488,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 22,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "V",
+        "seat_number": 5,
+        "seat_label": "V5"
       },
       {
         "fixture_id": "FX-03",
@@ -2696,7 +3500,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 14,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "N",
+        "seat_number": 12,
+        "seat_label": "N12"
       },
       {
         "fixture_id": "FX-04",
@@ -2705,7 +3512,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 23,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "W",
+        "seat_number": 22,
+        "seat_label": "W22"
       },
       {
         "fixture_id": "FX-05",
@@ -2714,7 +3524,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "F",
+        "seat_number": 2,
+        "seat_label": "F2"
       },
       {
         "fixture_id": "FX-06",
@@ -2723,7 +3536,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 12,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "L",
+        "seat_number": 3,
+        "seat_label": "L3"
       },
       {
         "fixture_id": "FX-07",
@@ -2732,7 +3548,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 2,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "B",
+        "seat_number": 4,
+        "seat_label": "B4"
       },
       {
         "fixture_id": "FX-08",
@@ -2741,7 +3560,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 22,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "V",
+        "seat_number": 23,
+        "seat_label": "V23"
       },
       {
         "fixture_id": "FX-09",
@@ -2750,7 +3572,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 14,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "N",
+        "seat_number": 6,
+        "seat_label": "N6"
       },
       {
         "fixture_id": "FX-10",
@@ -2759,7 +3584,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 21,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "U",
+        "seat_number": 10,
+        "seat_label": "U10"
       },
       {
         "fixture_id": "FX-11",
@@ -2768,7 +3596,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 8,
+        "seat_label": "J8"
       },
       {
         "fixture_id": "FX-12",
@@ -2777,7 +3608,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 2,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "B",
+        "seat_number": 15,
+        "seat_label": "B15"
       }
     ]
   },
@@ -2796,7 +3630,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 8,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "H",
+        "seat_number": 5,
+        "seat_label": "H5"
       },
       {
         "fixture_id": "FX-02",
@@ -2805,7 +3642,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 15,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "O",
+        "seat_number": 9,
+        "seat_label": "O9"
       },
       {
         "fixture_id": "FX-03",
@@ -2814,7 +3654,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 7,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "G",
+        "seat_number": 16,
+        "seat_label": "G16"
       },
       {
         "fixture_id": "FX-04",
@@ -2823,7 +3666,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "R",
+        "seat_number": 8,
+        "seat_label": "R8"
       },
       {
         "fixture_id": "FX-05",
@@ -2832,7 +3678,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 2,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "B",
+        "seat_number": 15,
+        "seat_label": "B15"
       },
       {
         "fixture_id": "FX-06",
@@ -2841,7 +3690,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 13,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "M",
+        "seat_number": 7,
+        "seat_label": "M7"
       },
       {
         "fixture_id": "FX-07",
@@ -2850,7 +3702,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 17,
+        "seat_label": "N17"
       },
       {
         "fixture_id": "FX-08",
@@ -2859,7 +3714,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 18,
+        "seat_label": "D18"
       },
       {
         "fixture_id": "FX-09",
@@ -2868,7 +3726,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 22,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "V",
+        "seat_number": 7,
+        "seat_label": "V7"
       },
       {
         "fixture_id": "FX-10",
@@ -2877,7 +3738,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 19,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "S",
+        "seat_number": 5,
+        "seat_label": "S5"
       },
       {
         "fixture_id": "FX-12",
@@ -2886,7 +3750,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 3,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "C",
+        "seat_number": 12,
+        "seat_label": "C12"
       }
     ]
   },
@@ -2905,7 +3772,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "F",
+        "seat_number": 24,
+        "seat_label": "F24"
       },
       {
         "fixture_id": "FX-02",
@@ -2914,7 +3784,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 18,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "R",
+        "seat_number": 19,
+        "seat_label": "R19"
       },
       {
         "fixture_id": "FX-03",
@@ -2923,7 +3796,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 8,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "H",
+        "seat_number": 20,
+        "seat_label": "H20"
       },
       {
         "fixture_id": "FX-04",
@@ -2932,7 +3808,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 21,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "U",
+        "seat_number": 18,
+        "seat_label": "U18"
       },
       {
         "fixture_id": "FX-05",
@@ -2941,7 +3820,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 9,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "I",
+        "seat_number": 13,
+        "seat_label": "I13"
       },
       {
         "fixture_id": "FX-06",
@@ -2950,7 +3832,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 11,
+        "seat_label": "N11"
       },
       {
         "fixture_id": "FX-07",
@@ -2959,7 +3844,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 25,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "Y",
+        "seat_number": 3,
+        "seat_label": "Y3"
       },
       {
         "fixture_id": "FX-08",
@@ -2968,7 +3856,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 8,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "H",
+        "seat_number": 7,
+        "seat_label": "H7"
       },
       {
         "fixture_id": "FX-09",
@@ -2977,7 +3868,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 3,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "C",
+        "seat_number": 23,
+        "seat_label": "C23"
       },
       {
         "fixture_id": "FX-11",
@@ -2986,7 +3880,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 14,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "N",
+        "seat_number": 15,
+        "seat_label": "N15"
       },
       {
         "fixture_id": "FX-12",
@@ -2995,7 +3892,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 3,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "C",
+        "seat_number": 13,
+        "seat_label": "C13"
       }
     ]
   },
@@ -3014,7 +3914,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 19,
+        "seat_label": "D19"
       },
       {
         "fixture_id": "FX-02",
@@ -3023,7 +3926,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 10,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "J",
+        "seat_number": 20,
+        "seat_label": "J20"
       },
       {
         "fixture_id": "FX-04",
@@ -3032,7 +3938,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 9,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "I",
+        "seat_number": 24,
+        "seat_label": "I24"
       },
       {
         "fixture_id": "FX-05",
@@ -3041,7 +3950,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 20,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "T",
+        "seat_number": 16,
+        "seat_label": "T16"
       },
       {
         "fixture_id": "FX-06",
@@ -3050,7 +3962,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 18,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "R",
+        "seat_number": 17,
+        "seat_label": "R17"
       },
       {
         "fixture_id": "FX-08",
@@ -3059,7 +3974,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 18,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "R",
+        "seat_number": 24,
+        "seat_label": "R24"
       },
       {
         "fixture_id": "FX-10",
@@ -3068,7 +3986,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 26,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 7,
+        "seat_label": "Z7"
       },
       {
         "fixture_id": "FX-11",
@@ -3077,7 +3998,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 2,
+        "seat_label": "N2"
       },
       {
         "fixture_id": "FX-12",
@@ -3086,7 +4010,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 27,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "Z",
+        "seat_number": 24,
+        "seat_label": "Z24"
       }
     ]
   },
@@ -3105,7 +4032,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 3,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "C",
+        "seat_number": 17,
+        "seat_label": "C17"
       },
       {
         "fixture_id": "FX-02",
@@ -3114,7 +4044,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 7,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "G",
+        "seat_number": 12,
+        "seat_label": "G12"
       },
       {
         "fixture_id": "FX-03",
@@ -3123,7 +4056,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 20,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "T",
+        "seat_number": 10,
+        "seat_label": "T10"
       },
       {
         "fixture_id": "FX-04",
@@ -3132,7 +4068,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 11,
+        "seat_label": "J11"
       },
       {
         "fixture_id": "FX-05",
@@ -3141,7 +4080,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 7,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "G",
+        "seat_number": 9,
+        "seat_label": "G9"
       },
       {
         "fixture_id": "FX-07",
@@ -3150,7 +4092,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 3,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "C",
+        "seat_number": 4,
+        "seat_label": "C4"
       },
       {
         "fixture_id": "FX-08",
@@ -3159,7 +4104,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 18,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "R",
+        "seat_number": 8,
+        "seat_label": "R8"
       },
       {
         "fixture_id": "FX-10",
@@ -3168,7 +4116,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 17,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "Q",
+        "seat_number": 12,
+        "seat_label": "Q12"
       },
       {
         "fixture_id": "FX-11",
@@ -3177,7 +4128,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 22,
+        "seat_label": "J22"
       },
       {
         "fixture_id": "FX-12",
@@ -3186,7 +4140,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 2,
+        "seat_label": "Y2"
       }
     ]
   },
@@ -3205,7 +4162,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 12,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "L",
+        "seat_number": 21,
+        "seat_label": "L21"
       },
       {
         "fixture_id": "FX-02",
@@ -3214,7 +4174,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 27,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "Z",
+        "seat_number": 1,
+        "seat_label": "Z1"
       },
       {
         "fixture_id": "FX-03",
@@ -3223,7 +4186,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 20,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "T",
+        "seat_number": 11,
+        "seat_label": "T11"
       },
       {
         "fixture_id": "FX-04",
@@ -3232,7 +4198,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 16,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "P",
+        "seat_number": 6,
+        "seat_label": "P6"
       },
       {
         "fixture_id": "FX-05",
@@ -3241,7 +4210,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 3,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "C",
+        "seat_number": 22,
+        "seat_label": "C22"
       },
       {
         "fixture_id": "FX-10",
@@ -3250,7 +4222,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 5,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "E",
+        "seat_number": 11,
+        "seat_label": "E11"
       },
       {
         "fixture_id": "FX-11",
@@ -3259,7 +4234,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 13,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "M",
+        "seat_number": 18,
+        "seat_label": "M18"
       },
       {
         "fixture_id": "FX-12",
@@ -3268,7 +4246,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 13,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "M",
+        "seat_number": 1,
+        "seat_label": "M1"
       }
     ]
   },
@@ -3287,7 +4268,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 24,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "X",
+        "seat_number": 10,
+        "seat_label": "X10"
       },
       {
         "fixture_id": "FX-02",
@@ -3296,7 +4280,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 13,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "M",
+        "seat_number": 8,
+        "seat_label": "M8"
       },
       {
         "fixture_id": "FX-05",
@@ -3305,7 +4292,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 17,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Q",
+        "seat_number": 3,
+        "seat_label": "Q3"
       },
       {
         "fixture_id": "FX-06",
@@ -3314,7 +4304,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 12,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "L",
+        "seat_number": 19,
+        "seat_label": "L19"
       },
       {
         "fixture_id": "FX-07",
@@ -3323,7 +4316,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "Z",
+        "seat_number": 20,
+        "seat_label": "Z20"
       },
       {
         "fixture_id": "FX-09",
@@ -3332,7 +4328,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "F",
+        "seat_number": 15,
+        "seat_label": "F15"
       },
       {
         "fixture_id": "FX-10",
@@ -3341,7 +4340,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 25,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "Y",
+        "seat_number": 7,
+        "seat_label": "Y7"
       },
       {
         "fixture_id": "FX-11",
@@ -3350,7 +4352,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 21,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "U",
+        "seat_number": 2,
+        "seat_label": "U2"
       }
     ]
   },
@@ -3369,7 +4374,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 2,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "B",
+        "seat_number": 17,
+        "seat_label": "B17"
       },
       {
         "fixture_id": "FX-02",
@@ -3378,7 +4386,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 5,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "E",
+        "seat_number": 9,
+        "seat_label": "E9"
       },
       {
         "fixture_id": "FX-04",
@@ -3387,7 +4398,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 8,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "H",
+        "seat_number": 1,
+        "seat_label": "H1"
       },
       {
         "fixture_id": "FX-05",
@@ -3396,7 +4410,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 16,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "P",
+        "seat_number": 8,
+        "seat_label": "P8"
       },
       {
         "fixture_id": "FX-06",
@@ -3405,7 +4422,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 13,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "M",
+        "seat_number": 6,
+        "seat_label": "M6"
       },
       {
         "fixture_id": "FX-07",
@@ -3414,7 +4434,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 25,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "Y",
+        "seat_number": 1,
+        "seat_label": "Y1"
       },
       {
         "fixture_id": "FX-08",
@@ -3423,7 +4446,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 5,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "E",
+        "seat_number": 20,
+        "seat_label": "E20"
       },
       {
         "fixture_id": "FX-09",
@@ -3432,7 +4458,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 21,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "U",
+        "seat_number": 3,
+        "seat_label": "U3"
       },
       {
         "fixture_id": "FX-10",
@@ -3441,7 +4470,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 27,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Z",
+        "seat_number": 4,
+        "seat_label": "Z4"
       },
       {
         "fixture_id": "FX-11",
@@ -3450,7 +4482,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 6,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "F",
+        "seat_number": 20,
+        "seat_label": "F20"
       },
       {
         "fixture_id": "FX-12",
@@ -3459,7 +4494,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 12,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "L",
+        "seat_number": 21,
+        "seat_label": "L21"
       }
     ]
   },
@@ -3478,7 +4516,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 13,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "M",
+        "seat_number": 3,
+        "seat_label": "M3"
       },
       {
         "fixture_id": "FX-02",
@@ -3487,7 +4528,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 14,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "N",
+        "seat_number": 13,
+        "seat_label": "N13"
       },
       {
         "fixture_id": "FX-04",
@@ -3496,7 +4540,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 22,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "V",
+        "seat_number": 20,
+        "seat_label": "V20"
       },
       {
         "fixture_id": "FX-05",
@@ -3505,7 +4552,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 1,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "A",
+        "seat_number": 12,
+        "seat_label": "A12"
       },
       {
         "fixture_id": "FX-06",
@@ -3514,7 +4564,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 14,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "N",
+        "seat_number": 10,
+        "seat_label": "N10"
       },
       {
         "fixture_id": "FX-07",
@@ -3523,7 +4576,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "F",
+        "seat_number": 17,
+        "seat_label": "F17"
       },
       {
         "fixture_id": "FX-08",
@@ -3532,7 +4588,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 12,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "L",
+        "seat_number": 18,
+        "seat_label": "L18"
       },
       {
         "fixture_id": "FX-09",
@@ -3541,7 +4600,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 19,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "S",
+        "seat_number": 22,
+        "seat_label": "S22"
       },
       {
         "fixture_id": "FX-10",
@@ -3550,7 +4612,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 2,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "B",
+        "seat_number": 2,
+        "seat_label": "B2"
       },
       {
         "fixture_id": "FX-11",
@@ -3559,7 +4624,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 14,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "N",
+        "seat_number": 21,
+        "seat_label": "N21"
       }
     ]
   },
@@ -3578,7 +4646,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 18,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "R",
+        "seat_number": 19,
+        "seat_label": "R19"
       },
       {
         "fixture_id": "FX-02",
@@ -3587,7 +4658,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "K",
+        "seat_number": 5,
+        "seat_label": "K5"
       },
       {
         "fixture_id": "FX-03",
@@ -3596,7 +4670,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "D",
+        "seat_number": 15,
+        "seat_label": "D15"
       },
       {
         "fixture_id": "FX-04",
@@ -3605,7 +4682,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 4,
+        "seat_label": "N4"
       },
       {
         "fixture_id": "FX-05",
@@ -3614,7 +4694,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 23,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "W",
+        "seat_number": 14,
+        "seat_label": "W14"
       },
       {
         "fixture_id": "FX-07",
@@ -3623,7 +4706,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 22,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "V",
+        "seat_number": 18,
+        "seat_label": "V18"
       },
       {
         "fixture_id": "FX-08",
@@ -3632,7 +4718,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 23,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "W",
+        "seat_number": 4,
+        "seat_label": "W4"
       },
       {
         "fixture_id": "FX-09",
@@ -3641,7 +4730,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "K",
+        "seat_number": 23,
+        "seat_label": "K23"
       },
       {
         "fixture_id": "FX-10",
@@ -3650,7 +4742,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 18,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "R",
+        "seat_number": 3,
+        "seat_label": "R3"
       },
       {
         "fixture_id": "FX-11",
@@ -3659,7 +4754,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 1,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "A",
+        "seat_number": 7,
+        "seat_label": "A7"
       },
       {
         "fixture_id": "FX-12",
@@ -3668,7 +4766,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 1,
-        "purchase_window": "Core Window"
+        "purchase_window": "Core Window",
+        "row_letter": "A",
+        "seat_number": 14,
+        "seat_label": "A14"
       }
     ]
   },
@@ -3687,7 +4788,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 23,
+        "seat_label": "K23"
       },
       {
         "fixture_id": "FX-02",
@@ -3696,7 +4800,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 6,
+        "seat_label": "K6"
       },
       {
         "fixture_id": "FX-03",
@@ -3705,7 +4812,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 13,
+        "seat_label": "K13"
       },
       {
         "fixture_id": "FX-04",
@@ -3714,7 +4824,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 20,
+        "seat_label": "K20"
       },
       {
         "fixture_id": "FX-05",
@@ -3723,7 +4836,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 3,
+        "seat_label": "K3"
       },
       {
         "fixture_id": "FX-06",
@@ -3732,7 +4848,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 10,
+        "seat_label": "K10"
       },
       {
         "fixture_id": "FX-07",
@@ -3741,7 +4860,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 17,
+        "seat_label": "K17"
       },
       {
         "fixture_id": "FX-08",
@@ -3750,7 +4872,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 24,
+        "seat_label": "K24"
       },
       {
         "fixture_id": "FX-09",
@@ -3759,7 +4884,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 7,
+        "seat_label": "K7"
       },
       {
         "fixture_id": "FX-10",
@@ -3768,7 +4896,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 14,
+        "seat_label": "K14"
       },
       {
         "fixture_id": "FX-11",
@@ -3777,7 +4908,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 21,
+        "seat_label": "K21"
       },
       {
         "fixture_id": "FX-12",
@@ -3786,7 +4920,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 11,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "K",
+        "seat_number": 4,
+        "seat_label": "K4"
       }
     ]
   },
@@ -3805,7 +4942,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 9,
+        "seat_label": "F9"
       },
       {
         "fixture_id": "FX-02",
@@ -3814,7 +4954,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 16,
+        "seat_label": "F16"
       },
       {
         "fixture_id": "FX-03",
@@ -3823,7 +4966,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 23,
+        "seat_label": "F23"
       },
       {
         "fixture_id": "FX-04",
@@ -3832,7 +4978,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 6,
+        "seat_label": "F6"
       },
       {
         "fixture_id": "FX-05",
@@ -3841,7 +4990,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 13,
+        "seat_label": "F13"
       },
       {
         "fixture_id": "FX-06",
@@ -3850,7 +5002,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 20,
+        "seat_label": "F20"
       },
       {
         "fixture_id": "FX-07",
@@ -3859,7 +5014,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 3,
+        "seat_label": "F3"
       },
       {
         "fixture_id": "FX-08",
@@ -3868,7 +5026,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 10,
+        "seat_label": "F10"
       },
       {
         "fixture_id": "FX-09",
@@ -3877,7 +5038,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 17,
+        "seat_label": "F17"
       },
       {
         "fixture_id": "FX-10",
@@ -3886,7 +5050,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 24,
+        "seat_label": "F24"
       },
       {
         "fixture_id": "FX-11",
@@ -3895,7 +5062,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 7,
+        "seat_label": "F7"
       },
       {
         "fixture_id": "FX-12",
@@ -3904,7 +5074,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 6,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "F",
+        "seat_number": 14,
+        "seat_label": "F14"
       }
     ]
   },
@@ -3923,7 +5096,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 10,
+        "seat_label": "N10"
       },
       {
         "fixture_id": "FX-02",
@@ -3932,7 +5108,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 17,
+        "seat_label": "N17"
       },
       {
         "fixture_id": "FX-03",
@@ -3941,7 +5120,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 24,
+        "seat_label": "N24"
       },
       {
         "fixture_id": "FX-04",
@@ -3950,7 +5132,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 7,
+        "seat_label": "N7"
       },
       {
         "fixture_id": "FX-05",
@@ -3959,7 +5144,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 14,
+        "seat_label": "N14"
       },
       {
         "fixture_id": "FX-06",
@@ -3968,7 +5156,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 21,
+        "seat_label": "N21"
       },
       {
         "fixture_id": "FX-07",
@@ -3977,7 +5168,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 4,
+        "seat_label": "N4"
       },
       {
         "fixture_id": "FX-08",
@@ -3986,7 +5180,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 11,
+        "seat_label": "N11"
       },
       {
         "fixture_id": "FX-09",
@@ -3995,7 +5192,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 18,
+        "seat_label": "N18"
       },
       {
         "fixture_id": "FX-10",
@@ -4004,7 +5204,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 1,
+        "seat_label": "N1"
       },
       {
         "fixture_id": "FX-11",
@@ -4013,7 +5216,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 8,
+        "seat_label": "N8"
       },
       {
         "fixture_id": "FX-12",
@@ -4022,7 +5228,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 14,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "N",
+        "seat_number": 15,
+        "seat_label": "N15"
       }
     ]
   },
@@ -4041,7 +5250,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 23,
+        "seat_label": "Z23"
       },
       {
         "fixture_id": "FX-02",
@@ -4050,7 +5262,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 6,
+        "seat_label": "Z6"
       },
       {
         "fixture_id": "FX-03",
@@ -4059,7 +5274,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 13,
+        "seat_label": "Z13"
       },
       {
         "fixture_id": "FX-04",
@@ -4068,7 +5286,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 20,
+        "seat_label": "Z20"
       },
       {
         "fixture_id": "FX-05",
@@ -4077,7 +5298,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 3,
+        "seat_label": "Z3"
       },
       {
         "fixture_id": "FX-06",
@@ -4086,7 +5310,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 10,
+        "seat_label": "Z10"
       },
       {
         "fixture_id": "FX-07",
@@ -4095,7 +5322,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 17,
+        "seat_label": "Z17"
       },
       {
         "fixture_id": "FX-08",
@@ -4104,7 +5334,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 24,
+        "seat_label": "Z24"
       },
       {
         "fixture_id": "FX-09",
@@ -4113,7 +5346,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 7,
+        "seat_label": "Z7"
       },
       {
         "fixture_id": "FX-10",
@@ -4122,7 +5358,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 14,
+        "seat_label": "Z14"
       },
       {
         "fixture_id": "FX-11",
@@ -4131,7 +5370,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 21,
+        "seat_label": "Z21"
       },
       {
         "fixture_id": "FX-12",
@@ -4140,7 +5382,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 26,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "Z",
+        "seat_number": 4,
+        "seat_label": "Z4"
       }
     ]
   },
@@ -4159,7 +5404,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 6,
+        "seat_label": "D6"
       },
       {
         "fixture_id": "FX-02",
@@ -4168,7 +5416,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 13,
+        "seat_label": "D13"
       },
       {
         "fixture_id": "FX-03",
@@ -4177,7 +5428,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 20,
+        "seat_label": "D20"
       },
       {
         "fixture_id": "FX-04",
@@ -4186,7 +5440,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 3,
+        "seat_label": "D3"
       },
       {
         "fixture_id": "FX-05",
@@ -4195,7 +5452,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 10,
+        "seat_label": "D10"
       },
       {
         "fixture_id": "FX-06",
@@ -4204,7 +5464,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 17,
+        "seat_label": "D17"
       },
       {
         "fixture_id": "FX-07",
@@ -4213,7 +5476,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 24,
+        "seat_label": "D24"
       },
       {
         "fixture_id": "FX-08",
@@ -4222,7 +5488,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 7,
+        "seat_label": "D7"
       },
       {
         "fixture_id": "FX-09",
@@ -4231,7 +5500,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 14,
+        "seat_label": "D14"
       },
       {
         "fixture_id": "FX-10",
@@ -4240,7 +5512,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 21,
+        "seat_label": "D21"
       },
       {
         "fixture_id": "FX-11",
@@ -4249,7 +5524,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 4,
+        "seat_label": "D4"
       },
       {
         "fixture_id": "FX-12",
@@ -4258,7 +5536,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 4,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "D",
+        "seat_number": 11,
+        "seat_label": "D11"
       }
     ]
   },
@@ -4277,7 +5558,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 19,
+        "seat_label": "P19"
       },
       {
         "fixture_id": "FX-02",
@@ -4286,7 +5570,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 2,
+        "seat_label": "P2"
       },
       {
         "fixture_id": "FX-03",
@@ -4295,7 +5582,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 9,
+        "seat_label": "P9"
       },
       {
         "fixture_id": "FX-04",
@@ -4304,7 +5594,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 16,
+        "seat_label": "P16"
       },
       {
         "fixture_id": "FX-05",
@@ -4313,7 +5606,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 23,
+        "seat_label": "P23"
       },
       {
         "fixture_id": "FX-06",
@@ -4322,7 +5618,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 6,
+        "seat_label": "P6"
       },
       {
         "fixture_id": "FX-07",
@@ -4331,7 +5630,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 13,
+        "seat_label": "P13"
       },
       {
         "fixture_id": "FX-08",
@@ -4340,7 +5642,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 20,
+        "seat_label": "P20"
       },
       {
         "fixture_id": "FX-09",
@@ -4349,7 +5654,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 3,
+        "seat_label": "P3"
       },
       {
         "fixture_id": "FX-10",
@@ -4358,7 +5666,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 10,
+        "seat_label": "P10"
       },
       {
         "fixture_id": "FX-11",
@@ -4367,7 +5678,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 17,
+        "seat_label": "P17"
       },
       {
         "fixture_id": "FX-12",
@@ -4376,7 +5690,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 16,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "P",
+        "seat_number": 24,
+        "seat_label": "P24"
       }
     ]
   },
@@ -4395,7 +5712,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 20,
+        "seat_label": "X20"
       },
       {
         "fixture_id": "FX-02",
@@ -4404,7 +5724,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 3,
+        "seat_label": "X3"
       },
       {
         "fixture_id": "FX-03",
@@ -4413,7 +5736,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 10,
+        "seat_label": "X10"
       },
       {
         "fixture_id": "FX-04",
@@ -4422,7 +5748,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 17,
+        "seat_label": "X17"
       },
       {
         "fixture_id": "FX-05",
@@ -4431,7 +5760,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 24,
+        "seat_label": "X24"
       },
       {
         "fixture_id": "FX-06",
@@ -4440,7 +5772,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 7,
+        "seat_label": "X7"
       },
       {
         "fixture_id": "FX-07",
@@ -4449,7 +5784,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 14,
+        "seat_label": "X14"
       },
       {
         "fixture_id": "FX-08",
@@ -4458,7 +5796,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 21,
+        "seat_label": "X21"
       },
       {
         "fixture_id": "FX-09",
@@ -4467,7 +5808,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 4,
+        "seat_label": "X4"
       },
       {
         "fixture_id": "FX-10",
@@ -4476,7 +5820,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 11,
+        "seat_label": "X11"
       },
       {
         "fixture_id": "FX-11",
@@ -4485,7 +5832,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 18,
+        "seat_label": "X18"
       },
       {
         "fixture_id": "FX-12",
@@ -4494,7 +5844,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U2",
         "row_number": 24,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "X",
+        "seat_number": 1,
+        "seat_label": "X1"
       }
     ]
   },
@@ -4513,7 +5866,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 3,
+        "seat_label": "R3"
       },
       {
         "fixture_id": "FX-02",
@@ -4522,7 +5878,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 10,
+        "seat_label": "R10"
       },
       {
         "fixture_id": "FX-03",
@@ -4531,7 +5890,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 17,
+        "seat_label": "R17"
       },
       {
         "fixture_id": "FX-04",
@@ -4540,7 +5902,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 24,
+        "seat_label": "R24"
       },
       {
         "fixture_id": "FX-05",
@@ -4549,7 +5914,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 7,
+        "seat_label": "R7"
       },
       {
         "fixture_id": "FX-06",
@@ -4558,7 +5926,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 14,
+        "seat_label": "R14"
       },
       {
         "fixture_id": "FX-07",
@@ -4567,7 +5938,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 21,
+        "seat_label": "R21"
       },
       {
         "fixture_id": "FX-08",
@@ -4576,7 +5950,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 4,
+        "seat_label": "R4"
       },
       {
         "fixture_id": "FX-09",
@@ -4585,7 +5962,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 11,
+        "seat_label": "R11"
       },
       {
         "fixture_id": "FX-10",
@@ -4594,7 +5974,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 18,
+        "seat_label": "R18"
       },
       {
         "fixture_id": "FX-11",
@@ -4603,7 +5986,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 1,
+        "seat_label": "R1"
       },
       {
         "fixture_id": "FX-12",
@@ -4612,7 +5998,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 18,
-        "purchase_window": "Season Card Allocation"
+        "purchase_window": "Season Card Allocation",
+        "row_letter": "R",
+        "seat_number": 8,
+        "seat_label": "R8"
       }
     ]
   },
@@ -4631,7 +6020,10 @@
         "stand": "South Stand",
         "block_id": "SS-D1",
         "row_number": 2,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "B",
+        "seat_number": 4,
+        "seat_label": "B4"
       }
     ]
   },
@@ -4650,7 +6042,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 19,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "S",
+        "seat_number": 8,
+        "seat_label": "S8"
       },
       {
         "fixture_id": "FX-08",
@@ -4659,7 +6054,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 10,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "J",
+        "seat_number": 12,
+        "seat_label": "J12"
       },
       {
         "fixture_id": "FX-12",
@@ -4668,7 +6066,10 @@
         "stand": "North River Stand",
         "block_id": "NR-U1",
         "row_number": 25,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Y",
+        "seat_number": 16,
+        "seat_label": "Y16"
       }
     ]
   },
@@ -4696,7 +6097,10 @@
         "stand": "West Stand",
         "block_id": "WS-C2",
         "row_number": 18,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "R",
+        "seat_number": 7,
+        "seat_label": "R7"
       }
     ]
   },
@@ -4715,7 +6119,10 @@
         "stand": "North River Stand",
         "block_id": "NR-V1",
         "row_number": 14,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "N",
+        "seat_number": 20,
+        "seat_label": "N20"
       }
     ]
   },
@@ -4734,7 +6141,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 17,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Q",
+        "seat_number": 6,
+        "seat_label": "Q6"
       },
       {
         "fixture_id": "FX-06",
@@ -4743,7 +6153,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 12,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "L",
+        "seat_number": 22,
+        "seat_label": "L22"
       },
       {
         "fixture_id": "FX-08",
@@ -4752,7 +6165,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 19,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "S",
+        "seat_number": 2,
+        "seat_label": "S2"
       },
       {
         "fixture_id": "FX-09",
@@ -4761,7 +6177,10 @@
         "stand": "East Stand",
         "block_id": "ES-B4",
         "row_number": 9,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "I",
+        "seat_number": 3,
+        "seat_label": "I3"
       }
     ]
   },
@@ -4780,7 +6199,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L3",
         "row_number": 7,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "G",
+        "seat_number": 1,
+        "seat_label": "G1"
       }
     ]
   },
@@ -4799,7 +6221,10 @@
         "stand": "South Stand",
         "block_id": "SS-D1",
         "row_number": 11,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "K",
+        "seat_number": 14,
+        "seat_label": "K14"
       }
     ]
   },
@@ -4818,7 +6243,10 @@
         "stand": "North River Stand",
         "block_id": "NR-L4",
         "row_number": 17,
-        "purchase_window": "Ticket Exchange / General Resale"
+        "purchase_window": "Ticket Exchange / General Resale",
+        "row_letter": "Q",
+        "seat_number": 9,
+        "seat_label": "Q9"
       }
     ]
   },
