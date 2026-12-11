@@ -1,3 +1,33 @@
+const SEGMENT_LABELS = {
+  home_supporter: "Home Supporter",
+  international: "International",
+  non_season_card_regular: "Non-Season-Card Regular",
+  recurring_single_fixture: "Recurring Single-Fixture Buyer",
+  season_card_holder: "Season Card Holder",
+  single_or_rare_buyer: "Single or Rare Buyer",
+};
+
+const TIER_LABELS = {
+  season_card: "Season Card",
+  pro: "Pro",
+  plus: "Plus",
+  core: "Core",
+  basic: "Basic",
+  junior: "Junior",
+  international: "International",
+};
+
+function formatSegmentLabel(code) {
+  if (!code) return "Unknown";
+  if (code === "All") return "All";
+  return SEGMENT_LABELS[code] || code.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+function formatTierLabel(code) {
+  if (!code) return "-";
+  return TIER_LABELS[code] || code.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
 let blocksData = [];
 let segmentsData = [];
 let briefData = {};
@@ -50,24 +80,82 @@ async function loadDashboard() {
 }
 
 function renderKPIs(blocks, brief) {
-  const affectedBlocks = blocks.filter((b) => b.affected_by_away_change);
-  const missedRegulars = affectedBlocks.reduce(
-    (sum, b) => sum + (b.hidden_regular_supporters ?? 0),
+  const standFilter = document.getElementById("stand-filter")?.value || "ALL";
+  const affectedEl =
+    document.getElementById("affected-only-toggle") ||
+    document.getElementById("affected-only");
+  const affectedOnly = affectedEl ? affectedEl.checked : false;
+
+  const isFiltered = standFilter !== "ALL" || affectedOnly;
+
+  const scopedBlocks = blocks.filter((b) => {
+    const matchesStand = standFilter === "ALL" || b.stand === standFilter;
+    const matchesAffected =
+      !affectedOnly || (b.is_away_change_affected ?? b.affected_by_away_change);
+    return matchesStand && matchesAffected;
+  });
+
+  const affectedScoped = scopedBlocks.filter(
+    (b) => b.is_away_change_affected ?? b.affected_by_away_change
+  );
+
+  const missedRegulars = isFiltered
+    ? affectedScoped.reduce((sum, b) => sum + (b.hidden_regular_supporters ?? 0), 0)
+    : (brief.consultation_handoff?.estimated_missed_supporters_if_season_card_only ??
+        affectedScoped.reduce((sum, b) => sum + (b.hidden_regular_supporters ?? 0), 0));
+
+  const companionGroups = isFiltered
+    ? affectedScoped.reduce(
+        (sum, b) => sum + (b.hidden_regular_companion_groups ?? 0),
+        0
+      )
+    : (brief.consultation_handoff?.recurring_companion_groups_to_preserve ??
+        affectedScoped.reduce(
+          (sum, b) => sum + (b.hidden_regular_companion_groups ?? 0),
+          0
+        ));
+
+  const peakWait = scopedBlocks.length
+    ? Math.max(...scopedBlocks.map((b) => b.ht_womens_est_wait_mins ?? 0))
+    : 0;
+
+  const rivalCount = isFiltered
+    ? scopedBlocks.reduce(
+        (sum, b) => sum + (b.single_fixture_rival_buyers ?? 0),
+        0
+      )
+    : (brief.audience_hygiene_handoff?.count ??
+        brief.crm_inputs?.audience_hygiene_and_bot_flagging?.count ??
+        scopedBlocks.reduce(
+          (sum, b) => sum + (b.single_fixture_rival_buyers ?? 0),
+          0
+        ));
+
+  const totalSegOptIns = Array.isArray(segmentsData)
+    ? segmentsData.reduce(
+        (sum, s) => sum + (Number(s.opt_in_group_referrals) || 0),
+        0
+      )
+    : 0;
+  const totalSupporters = Array.isArray(segmentsData)
+    ? segmentsData.reduce((sum, s) => sum + (Number(s.supporters) || 0), 0)
+    : 0;
+  const scopedCap = scopedBlocks.reduce(
+    (sum, b) => sum + (Number(b.capacity) || 0),
     0
   );
-  const companionGroups = affectedBlocks.reduce(
-    (sum, b) => sum + (b.hidden_regular_companion_groups ?? 0),
-    0
-  );
-  const peakWait = Math.max(
-    ...blocks.map((b) => b.ht_womens_est_wait_mins ?? 0)
-  );
-  const rivalCount =
-    brief.crm_inputs?.audience_hygiene_and_bot_flagging?.count ??
-    blocks.reduce((sum, b) => sum + (b.single_fixture_rival_buyers ?? 0), 0);
-  const groupOptIns =
+  const allCap = blocks.reduce((sum, b) => sum + (Number(b.capacity) || 0), 0);
+
+  const baseOptIns =
+    brief.supporter_group_referrals?.opted_in_records_exported ??
+    brief.supporter_group_referrals?.opted_in_supporters_count ??
+    brief.supporter_group_handoff?.opted_in_supporters_count ??
     brief.crm_inputs?.supporter_group_referral_list?.opted_in_supporters_count ??
-    0;
+    totalSegOptIns;
+
+  const groupOptIns = isFiltered
+    ? (allCap > 0 ? Math.round(baseOptIns * (scopedCap / allCap)) : 0)
+    : baseOptIns;
 
   const setKPI = (ids, val) => {
     for (const id of ids) {
@@ -78,13 +166,21 @@ function renderKPIs(blocks, brief) {
       }
     }
   };
-  setKPI(["kpi-overlooked-regulars", "kpi-missed-regulars"], missedRegulars);
-  setKPI(["kpi-companion-groups"], companionGroups);
+  setKPI(["kpi-overlooked-regulars", "kpi-missed-regulars"], missedRegulars.toLocaleString());
+  setKPI(["kpi-companion-groups"], companionGroups.toLocaleString());
+  const compCard = document.getElementById("kpi-companion-groups")?.closest(".kpi-card");
+  const compDetail = compCard?.querySelector(".kpi-detail");
+  if (compDetail) {
+    if (standFilter === "ALL" || standFilter === "North River Stand") {
+      compDetail.textContent = "Linked matchday clusters in NR-U1/U2/V1";
+    } else {
+      compDetail.textContent = `Linked matchday clusters in ${standFilter}`;
+    }
+  }
   setKPI(["kpi-peak-wait", "kpi-womens-wait"], `${peakWait.toFixed(1)} mins`);
-  setKPI(["kpi-rival-buyers"], rivalCount);
-  setKPI(["kpi-consented-referrals", "kpi-group-optins"], groupOptIns);
+  setKPI(["kpi-rival-buyers"], rivalCount.toLocaleString());
+  setKPI(["kpi-consented-referrals", "kpi-group-optins"], groupOptIns.toLocaleString());
 }
-
 function renderBlocksTable(blocks) {
   const standFilter = document.getElementById("stand-filter").value;
   const affectedEl = document.getElementById("affected-only-toggle") || document.getElementById("affected-only");
@@ -92,7 +188,7 @@ function renderBlocksTable(blocks) {
 
   const filtered = blocks.filter((b) => {
     const matchesStand = standFilter === "ALL" || b.stand === standFilter;
-    const matchesAffected = !affectedOnly || b.affected_by_away_change;
+    const matchesAffected = !affectedOnly || (b.is_away_change_affected ?? b.affected_by_away_change);
     return matchesStand && matchesAffected;
   });
 
@@ -124,7 +220,7 @@ function renderBlocksTable(blocks) {
         : "Existing concourse adequate";
 
       return `
-        <tr class="${b.affected_by_away_change ? "row-highlight" : ""}">
+        <tr class="${(b.is_away_change_affected ?? b.affected_by_away_change) ? "row-highlight" : ""}">
           <td><strong>${b.block_id}</strong></td>
           <td>${b.stand} (${b.tier_level})</td>
           <td>${(b.avg_season_card_attendees ?? 0).toFixed(1)}</td>
@@ -147,12 +243,11 @@ function renderSegmentsTable(segments) {
     .map(
       (s) => `
       <tr>
-        <td><strong>${s.supporter_segment}</strong></td>
-        <td>${s.membership_tier}</td>
+        <td><strong>${formatSegmentLabel(s.supporter_segment)}</strong></td>
+        <td>${formatTierLabel(s.membership_tier)}</td>
         <td>${s.supporters}</td>
         <td>${(s.avg_matches ?? 0).toFixed(1)}</td>
-        <td>${(s.avg_consultation_weight ?? 0).toFixed(2)}</td>
-        <td>${s.opt_in_group_referrals}</td>
+        <td>${s.opt_in_group_referrals ?? 0}</td>
       </tr>
     `
     )
@@ -174,6 +269,7 @@ function renderBrief(brief) {
     brief.crm_inputs?.audience_hygiene_and_bot_flagging ||
     {};
   const g =
+    brief.supporter_group_referrals ||
     brief.supporter_group_handoff ||
     brief.crm_inputs?.supporter_group_referral_list ||
     {};
@@ -189,7 +285,13 @@ function renderBrief(brief) {
   const rivalAction = h.recommended_crm_input_action || "N/A";
 
   const consentGate = g.consent_gate || "Explicit opt-in required prior to handoff";
-  const optedInCount = g.opted_in_supporters_count ?? 0;
+  const rawOptedIn =
+    g.opted_in_records_exported ??
+    g.opted_in_supporters_count ??
+    (Array.isArray(segmentsData)
+      ? segmentsData.reduce((sum, s) => sum + (Number(s.opt_in_group_referrals) || 0), 0)
+      : 0);
+  const optedInCount = Number(rawOptedIn || 0).toLocaleString();
   const exportFile = g.export_file || "briefs/supporter_group_referrals_opted_in.csv";
 
   container.innerHTML = `
@@ -234,7 +336,7 @@ function renderSupporterLookup(profiles) {
   selectEl.innerHTML = list
     .map(
       (p) =>
-        `<option value="${p.supporter_id}">${p.supporter_id} (${p.membership_tier} · ${p.supporter_segment})</option>`
+        `<option value="${p.supporter_id}">${p.supporter_id} (${formatTierLabel(p.membership_tier)} · ${formatSegmentLabel(p.supporter_segment)})</option>`
     )
     .join("");
 
@@ -242,8 +344,8 @@ function renderSupporterLookup(profiles) {
     const profile = list.find((p) => p.supporter_id === supporterId) || list[0];
     if (badgesEl) {
       badgesEl.innerHTML = `
-        <span class="badge">Tier: ${profile.membership_tier || "-"}</span>
-        <span class="badge">Segment: ${profile.supporter_segment || "-"}</span>
+        <span class="badge">Tier: ${formatTierLabel(profile.membership_tier)}</span>
+        <span class="badge">Segment: ${formatSegmentLabel(profile.supporter_segment)}</span>
         <span class="badge">Preferred Block: ${profile.preferred_block_id || "-"}</span>
         <span class="badge">Matches: ${profile.matches_attended ?? 0}</span>
         <span class="badge">Resale Purchases: ${profile.resale_purchases ?? 0}</span>
@@ -298,7 +400,7 @@ function renderStandChart(blocks) {
       0
     );
     const affectedCount = sb.filter(
-      (b) => b.affected_by_away_change ?? b.away_change_affected
+      (b) => (b.is_away_change_affected ?? b.affected_by_away_change) ?? b.away_change_affected
     ).length;
     return { stand, capacity, avgWait, missedRegulars, affectedCount, blocks: sb };
   });
@@ -338,8 +440,8 @@ function renderStandChart(blocks) {
     standChartMetric === "wait" ||
     standChartMetric === "missed" ||
     standChartSelected === "North River Stand";
-  const accentPrimary = isAlertAccent ? "#b91c1c" : "#15803d";
-  const accentTint = isAlertAccent ? "#fef2f2" : "#f0fdf4";
+  const accentPrimary = isAlertAccent ? "#b91c1c" : "#b91c1c";
+  const accentTint = isAlertAccent ? "#fef2f2" : "#fef2f2";
 
   const pills = ["All Stands", ...standNames].map((label) => {
     const shortLabel = label.replace(/ Stand$/i, "");
@@ -376,14 +478,14 @@ function renderStandChart(blocks) {
         standChartMetric === "wait"
           ? st.avgWait >= 4.0
             ? "#b91c1c"
-            : "#15803d"
+            : "#b91c1c"
           : standChartMetric === "missed"
           ? st.missedRegulars > 0
             ? "#b91c1c"
-            : "#15803d"
+            : "#b91c1c"
           : st.stand === "North River Stand"
           ? "#b91c1c"
-          : "#15803d";
+          : "#b91c1c";
 
       return `
         <div style="display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;min-width:72px;opacity:${
@@ -411,7 +513,7 @@ function renderStandChart(blocks) {
           <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">AVG HT WAIT (MINS)</div>
           <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryAvgWait.toFixed(1)} min</div>
         </button>
-        <button type="button" data-metric="seats" style="${cardStyle("seats", "#15803d", "#f0fdf4")}">
+        <button type="button" data-metric="seats" style="${cardStyle("seats", "#b91c1c", "#fef2f2")}">
           <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;">TOTAL CAPACITY</div>
           <div style="font-size:1.25rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${summaryCapacity.toLocaleString()}</div>
         </button>
@@ -523,11 +625,11 @@ function renderSegmentChart(segments) {
   const pills = ["All", ...allSegmentNames].map((name) => {
     const active = segChartFilter === name;
     const isAlert = name.includes("single") || name.includes("rival");
-    const borderCol = active ? (isAlert ? "#b91c1c" : "#15803d") : "#e5e7eb";
-    const bgCol = active ? (isAlert ? "#fef2f2" : "#f0fdf4") : "#f3f4f6";
+    const borderCol = active ? (isAlert ? "#b91c1c" : "#b91c1c") : "#e5e7eb";
+    const bgCol = active ? (isAlert ? "#fef2f2" : "#fef2f2") : "#f3f4f6";
     return `<button type="button" data-seg-filter="${name}" style="padding:6px 12px;border-radius:999px;border:1.5px solid ${borderCol};background:${bgCol};color:#111827;font-weight:${
       active ? "600" : "500"
-    };cursor:pointer;font-size:0.8rem;">${name}</button>`;
+    };cursor:pointer;font-size:0.8rem;">${formatSegmentLabel(name)}</button>`;
   });
 
   const maxVal = Math.max(0.1, ...rows.map((r) => metricVal(r)));
@@ -536,18 +638,18 @@ function renderSegmentChart(segments) {
       const val = metricVal(r);
       const pct = Math.max(4, Math.min(100, Math.round((val / maxVal) * 100)));
       const isAlert = r.label.includes("single") || r.label.includes("rival");
-      const barColor = isAlert ? "#b91c1c" : "#15803d";
+      const barColor = "#b91c1c";
       const labelText =
         segChartMode === "matches"
           ? `${val.toFixed(1)} matches`
           : val.toLocaleString();
       return `
-        <div style="display:grid;grid-template-columns:165px 1fr 84px;gap:10px;align-items:center;margin:8px 0;">
-          <span style="font-size:0.82rem;color:#1f2937;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${r.label}</span>
+        <div style="display:grid;grid-template-columns:165px 1fr 108px;gap:10px;align-items:center;margin:8px 0;">
+          <span style="font-size:0.82rem;color:#1f2937;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${formatSegmentLabel(r.label)}</span>
           <div style="background:#f3f4f6;border-radius:999px;height:14px;overflow:hidden;">
             <div style="width:${pct}%;height:100%;background:${barColor};border-radius:999px;transition:width 0.2s ease;"></div>
           </div>
-          <span style="font-size:0.8rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#374151;text-align:right;">${labelText}</span>
+          <span style="font-size:0.8rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#374151;text-align:right;white-space:nowrap;">${labelText}</span>
         </div>
       `;
     })
@@ -555,8 +657,8 @@ function renderSegmentChart(segments) {
 
   const segCardStyle = (modeKey) =>
     `text-align:left;padding:10px 12px;border-radius:10px;border:1.5px solid ${
-      segChartMode === modeKey ? "#15803d" : "transparent"
-    };background:${segChartMode === modeKey ? "#f0fdf4" : "rgba(255,255,255,0.6)"};cursor:pointer;transition:all 0.15s ease;`;
+      segChartMode === modeKey ? "#b91c1c" : "transparent"
+    };background:${segChartMode === modeKey ? "#fef2f2" : "rgba(255,255,255,0.6)"};cursor:pointer;transition:all 0.15s ease;`;
 
   container.innerHTML = `
     <div style="background:#f5f6f8;border-radius:14px;padding:14px 16px;margin-bottom:14px;">
@@ -574,7 +676,7 @@ function renderSegmentChart(segments) {
           <div style="font-size:1.2rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#111827;margin-top:2px;">${weightedMatches.toFixed(1)}</div>
         </button>
       </div>
-      <p style="margin:8px 0 0;font-size:0.82rem;color:#4b5563;min-height:2.4em;display:flex;align-items:center;">Click any summary tile or pill above to switch metrics; green shows regular supporter volume and opt-ins, red highlights one-off rival fixture patterns.</p>
+      <p style="margin:8px 0 0;font-size:0.82rem;color:#4b5563;min-height:2.4em;display:flex;align-items:center;">Click any summary tile or filter pill above to compare supporter volume, fan-group opt-ins, and average attendance by segment.</p>
     </div>
 
     <div style="font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:#6b7280;margin-bottom:6px;">SELECT METRIC</div>
@@ -601,7 +703,7 @@ function renderSegmentChart(segments) {
       ${pills.join("")}
     </div>
 
-    <div>${bars || "<p class='muted'>No segments match filter.</p>"}</div>
+    <div style="min-height:220px;">${bars || "<p class='muted'>No segments match filter.</p>"}</div>
   `;
 
   container.querySelectorAll("[data-seg-mode]").forEach((btn) => {
@@ -622,10 +724,10 @@ function renderSegmentChart(segments) {
 document.addEventListener("DOMContentLoaded", () => {
   document
     .getElementById("stand-filter")
-    ?.addEventListener("change", () => { renderBlocksTable(blocksData); renderStandChart(blocksData); });
+    ?.addEventListener("change", () => { renderKPIs(blocksData, briefData); renderBlocksTable(blocksData); renderStandChart(blocksData); });
   document
     .getElementById("affected-only")
-    ?.addEventListener("change", () => { renderBlocksTable(blocksData); renderStandChart(blocksData); });
+    ?.addEventListener("change", () => { renderKPIs(blocksData, briefData); renderBlocksTable(blocksData); renderStandChart(blocksData); });
 
   loadDashboard();
 });

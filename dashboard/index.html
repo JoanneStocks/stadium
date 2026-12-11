@@ -41,6 +41,30 @@
       <strong>Prototype &amp; Synthetic Data Notice:</strong> This dashboard illustrates a selection of analytical considerations and decision outputs that could be included in a supporter-intelligence view—not a final design or a complete picture of everything a production dashboard would contain. Built with simulated stadium stands (<em>North River Stand</em> blocks <code>NR-U1</code>, <code>NR-U2</code>, <code>NR-V1</code>, <code>NR-L3</code>, <code>NR-L4</code> alongside West, East, and South Stands) and standardised tiers (<code>Season Card</code>, <code>Pro</code>, <code>Plus</code>, <code>Core</code>, <code>Basic</code>, <code>Junior</code>, <code>International</code>).
     </section>
 
+    <section class="controls-bar">
+      <div class="control-group">
+        <label for="stand-filter">Filter by Stand</label>
+        <select id="stand-filter">
+          <option value="ALL">All Stands (4-Stand View)</option>
+          <option value="North River Stand">North River Stand (Consultation Focus)</option>
+          <option value="West Stand">West Stand (Modern Benchmark)</option>
+          <option value="East Stand">East Stand</option>
+          <option value="South Stand">South Stand</option>
+        </select>
+      </div>
+      <div class="control-group checkbox-group">
+        <label>
+          <input type="checkbox" id="affected-only-toggle" />
+          Show away-change affected blocks only
+        </label>
+      </div>
+      <div class="control-group" id="capacity-summary" style="margin-left:auto; text-align:right;">
+        <span class="kpi-label" id="capacity-label">Stadium Sample Capacity</span>
+        <strong id="capacity-value" style="display:block; font-size:1.05rem;">6,000 seats</strong>
+        <span class="kpi-detail" id="capacity-detail">North 1,000 · South 1,000 · East 2,000 · West 2,000 (1,309 fan-group opt-ins)</span>
+      </div>
+    </section>
+
     <section class="kpi-grid" id="kpi-grid">
       <div class="kpi-card">
         <span class="kpi-label">Overlooked Regulars (Affected Blocks)</span>
@@ -67,33 +91,7 @@
         <strong class="kpi-value" id="kpi-consented-referrals">—</strong>
         <span class="kpi-detail">Explicit opt-in only for CRM/community handoff</span>
       </div>
-    </section>
-
-    <section class="controls-bar">
-      <div class="control-group">
-        <label for="stand-filter">Filter by Stand</label>
-        <select id="stand-filter">
-          <option value="ALL">All Stands (4-Stand View)</option>
-          <option value="North River Stand">North River Stand (Consultation Focus)</option>
-          <option value="West Stand">West Stand (Modern Benchmark)</option>
-          <option value="East Stand">East Stand</option>
-          <option value="South Stand">South Stand</option>
-        </select>
-      </div>
-      <div class="control-group checkbox-group">
-        <label>
-          <input type="checkbox" id="affected-only-toggle" />
-          Show away-change affected blocks only
-        </label>
-      </div>
-      <div class="control-group" id="capacity-summary" style="margin-left:auto; text-align:right;">
-        <span class="kpi-label" id="capacity-label">Stadium Sample Capacity</span>
-        <strong id="capacity-value" style="display:block; font-size:1.05rem;">6,000 seats</strong>
-        <span class="kpi-detail" id="capacity-detail">North 1,000 · South 1,000 · East 2,000 · West 2,000 (1,309 fan-group opt-ins)</span>
-      </div>
-    </section>
-
-    <section class="wide-split">
+    </section>    <section class="wide-split">
       <div class="panel">
         <div class="panel-header">
           <h2>1. Block-Level Consultation Gap, Sightline &amp; Half-Time Facility Pressure</h2>
@@ -125,12 +123,7 @@
           <h2>Interactive Stand &amp; Block Visual</h2>
           <p>Toggle metrics or click a stand bar to cross-filter the dashboard.</p>
         </div>
-        <div class="chart-controls">
-          <button type="button" class="chart-pill active" data-stand-metric="capacity">Seat Capacity</button>
-          <button type="button" class="chart-pill" data-stand-metric="wait">Avg HT Wait (mins)</button>
-          <button type="button" class="chart-pill" data-stand-metric="regulars">Missed Regulars (8+)</button>
-        </div>
-        <div id="stand-bar-chart"></div>
+                <div id="stand-bar-chart"></div>
         <div id="stand-chart-readout" class="chart-readout">
           Hover over a bar for stand details, or click a stand to filter the table and KPIs.
         </div>
@@ -164,12 +157,7 @@
           <h2>Interactive Supporter Mix Visual</h2>
           <p>Compare supporter volume, fan-group opt-ins, and average attendance by segment.</p>
         </div>
-        <div class="chart-controls">
-          <button type="button" class="chart-pill seg-pill active" data-seg-metric="supporters">Supporters</button>
-          <button type="button" class="chart-pill seg-pill" data-seg-metric="opt_ins">Fan Group Opt-Ins</button>
-          <button type="button" class="chart-pill seg-pill" data-seg-metric="avg_matches">Avg Matches</button>
-        </div>
-        <div id="segment-bar-chart"></div>
+                <div id="segment-bar-chart"></div>
         <div id="segment-chart-readout" class="chart-readout">
           Hover over a segment bar to inspect supporter count, attendance frequency, and opt-ins.
         </div>
