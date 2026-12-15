@@ -284,7 +284,7 @@ function renderBrief(brief) {
   const rivalCohort = h.cohort || "Single-fixture rival pattern";
   const rivalAction = h.recommended_crm_input_action || "N/A";
 
-  const consentGate = g.consent_gate || "Explicit opt-in required prior to handoff";
+  const consentGate = g.consent_gate || "Explicit unbundled UK GDPR opt-in required prior to handoff (never used for protected-characteristic targeting)";
   const rawOptedIn =
     g.opted_in_records_exported ??
     g.opted_in_supporters_count ??
@@ -315,6 +315,12 @@ function renderBrief(brief) {
       <h3>GDPR-Gated Supporter Group Handoff</h3>
       <p><strong>Consent Gate:</strong> ${consentGate}</p>
       <p><strong>Verified Opt-Ins:</strong> ${optedInCount} supporters (${exportFile})</p>
+    </div>
+    <div class="brief-item">
+      <h3>Cross-Sport Affinity &amp; Youth Pathway (Women's Football &amp; Netball)</h3>
+      <p><strong>Cohort &amp; Signal:</strong> Junior accounts and family/companion clusters showing cross-sport attendance or interest in women's football and netball alongside home match engagement.</p>
+      <p><strong>Action:</strong> Surface cross-sport discovery opportunities introducing young girls and family households to affiliated women's teams without relying on demographic inference alone.</p>
+      <p><strong>Governance:</strong> Route under-18 / Junior engagement through linked parent or guardian consent and explicit marketing preferences under UK GDPR.</p>
     </div>
   `;
 }
