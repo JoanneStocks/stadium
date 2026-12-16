@@ -13,11 +13,11 @@
     <span style="display:block;font-size:0.8rem;margin-top:4px;">Click to open live prototype (stadium.joannestocks.com)</span>
   </a>
 
-  <p>When organisations plan seating changes, stand reconfigurations, or facility improvements, consultation and audience segmentation often lean heavily on static account labels—such as who holds a Season Card in a given block or what membership tier sits on a profile. That misses a lot of real-world nuance.</p>
+  <p>When organisations plan seating changes, stand reconfigurations, or facility improvements, consultation and audience segmentation often lean heavily on static account labels, such as who holds a Season Card in a given block or what membership tier sits on a profile. That misses a lot of real-world nuance.</p>
 
-  <p>In practice, a supporter who buys match-by-match across most of a season in a specific upper block—often alongside the same friends or family—can be just as affected by seat or stand changes as a Season Card holder, yet never appear on a season-ticket consultation list. Conversely, a free or Basic account used once a season for a specific high-profile fixture (such as a local resident buying solely when a visiting rival team from their childhood town comes to play) looks very different in behaviour from a committed home regular, and treating both identically can skew consultation weighting or CRM journeys.</p>
+  <p>In practice, a supporter who buys match-by-match across most of a season in a specific upper block, often alongside the same friends or family, can be just as affected by seat or stand changes as a Season Card holder, yet never appear on a season-ticket consultation list. Conversely, a free or Basic account used once a season for a specific high-profile fixture (such as a local resident buying solely when a visiting rival team from their childhood town comes to play) looks very different in behaviour from a committed home regular, and treating both identically can skew consultation weighting or CRM journeys.</p>
 
-  <p>There is also an operational and supporter-experience dimension that rarely gets joined up with audience data. Older stands often come with trade-offs around roof shelter, safe standing, unobstructed sightlines (such as front-row views blocked by goal netting or lower-tier steward and camera operator positioning), and concourse or toilet bottlenecks. Legacy stands can have limited women's toilet facilities with recurring out-of-service issues, creating longer half-time queues than in newer stands. Joining seat and block attributes with attendance helps surface where temporary relief—such as portable units near a nearby gate or fan zone—could ease pressure, alongside an explicit opt-in for supporters who welcome updates from affiliated supporter communities.</p>
+  <p>There is also an operational and supporter-experience dimension that rarely gets joined up with audience data. Older stands often come with trade-offs around roof shelter, safe standing, unobstructed sightlines (such as front-row views blocked by goal netting or lower-tier steward and camera operator positioning), and concourse or toilet bottlenecks. Legacy stands can have limited women's toilet facilities with recurring out-of-service issues, creating longer half-time queues than in newer stands. Joining seat and block attributes with attendance helps surface where temporary relief, such as portable units near a nearby gate or fan zone, could ease pressure, alongside an explicit opt-in for supporters who welcome updates from affiliated supporter communities.</p>
 
   <div style="clear:both;"></div>
 </div>
@@ -30,13 +30,13 @@
 
 ## How This Feeds the CRM & Digital Manager
 
-This project is deliberately scoped to the fan intelligence, segmentation logic, measurement guardrails, and decision-handoff layer—the inputs a CRM & Digital Manager needs—rather than building campaign calendars, email/push copy, or marketing automation journeys.
+This project is deliberately scoped to the fan intelligence, segmentation logic, measurement guardrails, and decision-handoff layer, the inputs a CRM & Digital Manager needs, rather than building campaign calendars, email/push copy, or marketing automation journeys.
 
 - **Consultation & relocation insight:** Highlights non-season-card regulars (8+ matches) and recurring companion groups in affected upper blocks (`NR-U1`, `NR-U2`, `NR-V1`), alongside shelter and sightline trade-offs when proposed moves point toward uncovered lower-tier blocks (`NR-L3`, `NR-L4`).
 - **Audience hygiene signals:** Flags single-fixture Basic rival buyers and low-attendance remote accounts so CRM and consultation workflows can separate one-off fixture demand from regular home supporter engagement.
 - **Facility & matchday pressure estimates:** Models half-time women's toilet demand, out-of-service risk, and queue wait times under legacy capacity, pairing high-pressure blocks with nearby gate or fan-zone mitigation alternatives.
 - **Handoff briefs & consent-gated referrals:** Exports structured briefs (`briefs/crm_activation_brief.json` and `briefs/crm_activation_brief.md`) with A/B holdout measurement notes for CRM/Digital teams, plus a consent-gated export (`briefs/supporter_group_referrals_opted_in.csv`) limited to supporters where `consent_supporter_groups == True`.
-- **Cross-sport & youth affinity clustering (production extension):** Connects men's match attendance with women's football and netball attendance/engagement to identify Junior and family clusters—such as young girls and households—who may welcome introductions to affiliated women's teams, governed by guardian consent and explicit marketing opt-ins under UK GDPR.
+- **Cross-sport & youth affinity clustering (production extension):** Connects men's match attendance with women's football and netball attendance/engagement to identify Junior and family clusters, such as young girls and households, who may welcome introductions to affiliated women's teams, governed by guardian consent and explicit marketing opt-ins under UK GDPR.
 
 ## Live Dashboard & Repository Structure
 
